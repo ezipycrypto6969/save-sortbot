@@ -2,7 +2,7 @@
   "id": "2026-11-27-1-one-file",
   "post_at": "2026-11-27T03:00:00+08:00",
   "format": "privacy",
-  "status": "queued",
+  "status": "skipped",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -166,5 +166,6 @@
     },
     "url": "https://www.tiktok.com/@aisavesort/video/7712555904603835654",
     "message": ""
-  }
+  },
+  "skip_reason": "Instagram missed it (26-29 Nov: ffmpeg install broke the IG step). Already on YouTube and TikTok; skipped on IG so Instagram doesn't get a 10-reel catch-up burst."
 }

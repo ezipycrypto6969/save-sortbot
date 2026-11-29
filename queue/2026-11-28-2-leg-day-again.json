@@ -2,7 +2,7 @@
   "id": "2026-11-28-2-leg-day-again",
   "post_at": "2026-11-28T07:00:00+08:00",
   "format": "funny-ad",
-  "status": "queued",
+  "status": "skipped",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -166,5 +166,6 @@
     },
     "url": "https://www.tiktok.com/@aisavesort/video/7712988950209531157",
     "message": ""
-  }
+  },
+  "skip_reason": "Instagram missed it (26-29 Nov: ffmpeg install broke the IG step). Already on YouTube and TikTok; skipped on IG so Instagram doesn't get a 10-reel catch-up burst."
 }

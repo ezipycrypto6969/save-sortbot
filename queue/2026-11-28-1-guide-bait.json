@@ -2,7 +2,7 @@
   "id": "2026-11-28-1-guide-bait",
   "post_at": "2026-11-28T03:00:00+08:00",
   "format": "scam-watch",
-  "status": "queued",
+  "status": "skipped",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -162,5 +162,6 @@
     },
     "url": "https://www.tiktok.com/@aisavesort/video/7712926638928940296",
     "message": ""
-  }
+  },
+  "skip_reason": "Instagram missed it (26-29 Nov: ffmpeg install broke the IG step). Already on YouTube and TikTok; skipped on IG so Instagram doesn't get a 10-reel catch-up burst."
 }

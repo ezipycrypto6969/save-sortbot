@@ -49,3 +49,9 @@ Data: `stats/summary.md` (27 Nov 17:00 Perth) + queue `stats`. Last 14 days: 34 
 - What worked: a story (stakes, question, twist, rehook), 8 moving Kling 3 Pro clips from our Sorty stills (about 4,000 credits), real SaveSort screens as the twist, one-word captions, cool light for the problem and gold for the win, Sorty's usual voice; build with `episodes/tools/build_ep01b.py` + `node render.mjs`.
 - Music: the owner's own track ("reel sound ai", the bluewatercandy sound). Never someone else's sound.
 - Never stills with zoom ("AI slop"). Episodes need the claims check (owner can approve in chat). Add `"duration"` to episode queue files.
+
+## AI video reels (Higgsfield / Seedance, owner, 29 Nov 2026)
+- Every AI reel prompt asks for **hard cuts between 5-6 camera angles**, opening on a **wide establishing shot** of the whole setting. Never one continuous zoomed shot (owner rejected "Nice rental" v1 for this).
+- Look: **3D game-engine render** (GTA 6 style with a PS2-era character look), not 2D/illustrated. Owner says the valet version still wasn't 3D enough: push harder on real 3D render next script.
+- Flow: Nano Banana Pro wide shot + character close-up as references → Seedance 2.5, 15 s, 9:16, native voices → our edit (subtitles, HUD, real SaveSort phone insert, retro end card).
+- Post AI reels through this repo's queue (Instagram + YouTube main accounts). Upload-Post is only for TikTok; its "savesort" profile is linked to the gym IG/YouTube.

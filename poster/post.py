@@ -32,6 +32,7 @@ def call(method, url, params=None, data=None, headers=None, soft=False):
 def ig_ready(src, dst):
     """Re-mux to Instagram's Reels spec: AAC 128 kbps / 48 kHz, no MP4 edit lists, moov atom first."""
     if subprocess.run(["which", "ffmpeg"], capture_output=True).returncode:
+        subprocess.run(["sudo", "apt-get", "update", "-qq"], check=True)  # runner images no longer ship ffmpeg; install fails without a fresh package list
         subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-map", "0:v:0", "-map", "0:a:0", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-use_editlist", "0",
