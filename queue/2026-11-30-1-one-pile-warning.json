@@ -2,7 +2,7 @@
   "id": "2026-11-30-1-one-pile-warning",
   "post_at": "2026-11-30T03:00:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -151,5 +151,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 3165,
-  "duration": 30.411
+  "duration": 30.411,
+  "posted_at": "2026-11-29T18:56:45+00:00",
+  "media_id": "18042786944849171",
+  "permalink": "https://www.instagram.com/reel/DgVhhV-BTKm/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "KwVsPksCMzY",
+    "url": "https://youtube.com/shorts/KwVsPksCMzY",
+    "posted_at": "2026-11-29T18:56:48+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "ad9252f92b1144f2b746da138f867fc7",
+    "submitted_at": "2026-11-29T18:56:57+00:00",
+    "sound": {
+      "id": "7080646813753083905",
+      "title": "Time Back",
+      "artist": "Sinny & 7vvch",
+      "rank": 5,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7713669403908394247",
+    "message": ""
+  }
 }
