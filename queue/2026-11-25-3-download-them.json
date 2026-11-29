@@ -178,7 +178,7 @@
   "stats": {
     "instagram": {
       "views": 6,
-      "reach": 4,
+      "reach": 5,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -187,12 +187,12 @@
     },
     "youtube": {
       "views": 12,
-      "likes": 1,
+      "likes": 2,
       "comments": 0
     },
     "tiktok": {},
     "total_views": 18,
-    "total_engagement": 2,
-    "updated": "2026-11-28T08:23:12+00:00"
+    "total_engagement": 3,
+    "updated": "2026-11-29T07:54:36+00:00"
   }
 }
