@@ -2,7 +2,7 @@
   "id": "2026-11-30-2-folders-for-saves",
   "post_at": "2026-11-30T07:00:00+08:00",
   "format": "question",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -147,5 +147,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 3167,
-  "duration": 31.305
+  "duration": 31.305,
+  "posted_at": "2026-11-29T22:57:12+00:00",
+  "media_id": "18103633181389076",
+  "permalink": "https://www.instagram.com/reel/DgV9CGxTxfY/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "rah1a-ZyG_Y",
+    "url": "https://youtube.com/shorts/rah1a-ZyG_Y",
+    "posted_at": "2026-11-29T22:57:14+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "d031cd7483d447c8802ba3f0065e91ba",
+    "submitted_at": "2026-11-29T22:57:23+00:00",
+    "sound": {
+      "id": "7521888697513396241",
+      "title": "Self Aware",
+      "artist": "Mark Allan Wolfe",
+      "rank": 3,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7713731363572043028",
+    "message": ""
+  }
 }
