@@ -1,0 +1,150 @@
+{
+  "id": "2026-11-30-2-folders-for-saves",
+  "post_at": "2026-11-30T07:00:00+08:00",
+  "format": "question",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Question",
+  "hook_score": 81.4,
+  "fx": {
+    "hook": "FOLDERS? KIND OF."
+  },
+  "yt_title": "How to put Instagram saved posts in folders",
+  "yt_description": "Instagram's folders are called Collections, and you add each saved post to one yourself.\nFree, in your browser: savesortai.com\n\nFor a big pile, sort everything by topic first with SaveSort.\nDownload your Instagram data, tick only Saved, drop the zip in. Nothing uploaded.\n\n#Shorts #savedreels #instagramtips #howto",
+  "caption": "Folders for your 500 saved reels?\n\nInstagram's folders are Collections. They work, but you add each post yourself.\n\nGot 500 saves? SaveSort sorts the whole pile by topic in one go, in your browser.\n\nGet your saves in topics free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #howto #productivity #savesort",
+  "tiktok_caption": "Folders for your 500 saved reels?\n\nInstagram's folders are called Collections, and you add each saved post to one yourself.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #howto #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Folders for\n*your saves?*",
+      "vo": "Folders for your 500 saved reels?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Does Instagram\n*even do that?*",
+      "vo": "Does Instagram even do folders? Real question. Let's check.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "First, download your saves from Instagram. Drop the zip in."
+    },
+    {
+      "type": "title",
+      "text": "Instagram calls them\n*Collections.*",
+      "vo": "Instagram has folders, technically. They're called Collections.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "The catch?\n*You file each one.*",
+      "vo": "The catch? You add every post yourself. One by one.",
+      "mood": "shocked"
+    },
+    {
+      "type": "talk",
+      "text": "500 saves?\n*See you in 2028.*",
+      "vo": "500 saves, one at a time? See you in 2028.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "So what's\n*the fast way?*",
+      "vo": "So what's the fast way to get folders?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "SaveSort sorts every save by topic. All at once."
+    },
+    {
+      "type": "talk",
+      "text": "Not folders.\n*Topics.*",
+      "vo": "Not Instagram folders. Topics. No filing. No thumb cramp.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "AI & TOOLS",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-AI.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap AI and tools. Like a folder, minus the filing.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 464.3
+        }
+      ],
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "Instant topics.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Get your saves into topics free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.38,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3167,
+  "duration": 31.305
+}

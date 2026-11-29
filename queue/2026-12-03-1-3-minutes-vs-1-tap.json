@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-03-1-3-minutes-vs-1-tap",
+  "post_at": "2026-12-03T03:00:00+08:00",
+  "format": "before-after",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "exp-before-after",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "Before and After",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "BEFORE: 3 MINUTES"
+  },
+  "yt_title": "How to find one saved reel without scrolling",
+  "yt_description": "Sort your saves by topic first, then tap the topic instead of scrolling the whole saved tab.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser. Nothing uploaded.\n\n#Shorts #savedreels #beforeandafter #instagramtips",
+  "caption": "Before: 3 minutes scrolling for 1 save. After: one tap to the right pile.\n\nHow to find one saved reel without scrolling: sort your saves by topic first, then tap the topic.\n\nSee your after free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #beforeandafter #instagramtips #productivity #savesort",
+  "tiktok_caption": "Before: 3 minutes scrolling for 1 save.\n\nSort your saves by topic first, then tap the topic instead of scrolling the whole saved tab.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #beforeandafter #instagramtips #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Before:\n*3 minutes. 1 save.*",
+      "vo": "Before: 3 minutes scrolling for 1 save.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "hook",
+      "lines": [
+        "Scroll. Scroll.",
+        "*Still scrolling.*"
+      ],
+      "vo": "Where is it? Scroll. A dog. A recipe.",
+      "min": 3.1
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Minute 3. Thumb's gone. Reel's still missing. Now the after.",
+      "min": 4.0
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "After. Every save, sorted by topic. Same pile. Different life.",
+      "min": 4.2
+    },
+    {
+      "type": "talk",
+      "text": "Wait. That\n*was fast.*",
+      "vo": "Wait. That was fast. Suspiciously fast. Do it again.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "No more\n*thumb cardio.*",
+      "vo": "No more thumb cardio. Your thumb can retire.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "But where's\n*that one reel?*",
+      "vo": "But where's that one reel you were looking for?",
+      "mood": "shocked"
+    },
+    {
+      "type": "title",
+      "text": "So how long\n*now?*",
+      "vo": "So how long does finding it take now?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "One tap.\n*Right pile.*",
+      "vo": "One tap to the right pile. No scrolling marathon.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Learning. 12 saves, not the whole tab. There.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.7
+    },
+    {
+      "type": "end",
+      "line": "Your after.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "See your own after shot, free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3049,
+  "duration": 31.203
+}

@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-04-2-morning-routines",
+  "post_at": "2026-12-04T07:00:00+08:00",
+  "format": "funny-ad",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "funny-ad",
+  "cta": "link",
+  "hook_type": "confession",
+  "opening": "concrete",
+  "hook_formula": "The Confession",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "112 ROUTINES. 1 SNOOZE."
+  },
+  "yt_title": "How to stick to a morning routine you saved",
+  "yt_description": "Sort your saves by topic and open Mindset & motivation instead of scrolling the whole saved tab.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser. Nothing uploaded.\n\n#Shorts #savedreels #morningroutine #motivation",
+  "caption": "112 morning routines saved. You woke at 11.\n\nHow to find saved morning routine reels: sort your saves by topic, open Mindset & motivation, pick one.\n\nSaveSort runs in your browser. Nothing uploaded.\n\nFind yours free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #morningroutine #motivation #instagramtips #savesort",
+  "tiktok_caption": "112 morning routines saved. You woke at 11.\n\nSort your saves by topic and open Mindset & motivation instead of scrolling the whole saved tab.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #morningroutine #motivation #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "112 routines.\n*Woke at 11.*",
+      "vo": "112 morning routines saved. You woke at 11.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Which routine\n*was that?*",
+      "vo": "Which routine was that? The 11 AM one? Classic.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Let's find them all. Drop your saves into SaveSort.",
+      "min": 2.83
+    },
+    {
+      "type": "title",
+      "text": "5am. Cold plunge.\n*Journal. Matcha.*",
+      "vo": "5 AM. Cold plunge. Journal. Matcha. Gratitude list.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Your actual morning:\n*snooze x4.*",
+      "vo": "Your actual morning? Snooze, times 4. Then panic.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. Not one endless grid. Finally.",
+      "min": 3.63
+    },
+    {
+      "type": "talk",
+      "text": "I do 5am.\n*Don't ask how.*",
+      "vo": "I do 5 AM. Don't ask how. Don't ask why.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "So where are\n*your routines?*",
+      "vo": "So where are all your saved routines hiding?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Lower the bar.\n*One routine.*",
+      "vo": "Lower the bar. One routine. Not 112.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "MINDSET",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MIND.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Mindset and motivation. One pile. Pick one routine.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 728.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.53
+    },
+    {
+      "type": "end",
+      "line": "One routine.\n*Tomorrow.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find yours free. Try one tomorrow. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.0,
+    "rounds": 1
+  },
+  "cover_offset_ms": 4385,
+  "duration": 31.143
+}

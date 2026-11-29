@@ -16,7 +16,24 @@ Per the 7 Nov brief (D2: the backlog is all AI/money). Each is a "lost saved ree
 - The side hustle idea you saved at 2am (Business & side hustles topic; be careful flags the hype) [used 2026-11-15]
 - The travel spot you saved for "one day" (no travel topic: show sorted by topic only) [used 2026-11-15]
 - The cleaning hack you saved and never tried (no topic claim; worth doing tab)
+- The morning routines you saved and never did (Mindset & motivation topic) [used 2026-12-04]
+- The AI apps you saved and never opened (AI & tools topic, 33 in our sample) [used 2026-12-04]
 - New year, same saved tab: sort before January (seasonal, late Dec) [used 2026-11-23]
+
+## Saves questions people search (added 29 Nov 2026, from the 28 Nov brief)
+Each answers one real question about Instagram saves. Only use an answer you can confirm on Instagram's own pages (help.instagram.com, about.instagram.com) or two current walkthroughs; otherwise swap the question.
+- Can you put saved posts in folders? (Collections, filed by hand) [used 2026-11-30]
+- Who can see your saved collections? (only you, unless shared) [used 2026-12-02]
+- Where are saved posts on Instagram? (profile → menu → Saved) [used 2026-12-04]
+- What's in your Instagram data download? (saved_posts.html) [used 2026-12-01]
+- What to do while you wait for Instagram's email (40-save sample) [used 2026-12-03]
+- Can you see saved posts on a computer? (instagram.com → profile → Saved) [used 2026-12-05]
+- Is it safe to sort saves online? (no login, nothing uploaded) [used 2026-12-02]
+- Can you search inside Saved? (seo-log 15 Nov says no; confirm on a primary source first)
+- What happens to a save when the creator deletes the reel? (unconfirmed on Instagram's pages; don't use until it is)
+- Do saves move to a new phone? (they're on your account; find a citable source first)
+- Can you share a collection with a friend? (collaborative collections; help.instagram.com/iphone-app/3129045784070725)
+- Does the creator get notified when you save? (no; creators see a count only)
 
 ## 000 · AI & tools · breakdown
 **Claim in the reel:** Harvey: a free, open-source Claude Code agent that finds leads (via OpenStreetMap), scores them, drafts personalised cold emails and runs your sales pipeline. Every email waits for your approval.

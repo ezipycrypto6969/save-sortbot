@@ -1,0 +1,159 @@
+{
+  "id": "2026-12-05-1-caption-says-nothing",
+  "post_at": "2026-12-05T03:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Question",
+  "hook_score": 77.8,
+  "fx": {
+    "hook": "65 SAID NOTHING"
+  },
+  "yt_title": "How to find a saved reel with no caption",
+  "yt_description": "SaveSort sorts every save and marks the ones whose caption says nothing as Watch it, so you know to open the video.\nFree, in your browser: savesortai.com\n\nIn our sample report, 65 of 156 saves were Watch it.\nDownload your Instagram data, tick only Saved, drop the zip in. Nothing uploaded.\n\n#Shorts #savedreels #instagramtips #organization",
+  "caption": "No caption. No clue. Sound familiar?\n\nYour saves with no caption? You can't tell what they're about.\n\nSaveSort marks them Watch it: the info is in the video, not the caption.\n\nIn our sample report, 65 of 156 saves were Watch it.\n\nFind yours free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #organization #productivity #savesort",
+  "tiktok_caption": "No caption. No clue. Sound familiar?\n\nSaveSort sorts every save and marks the ones whose caption says nothing as Watch it, so you know to open the video.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #organization #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "No caption.\n*No clue.*",
+      "vo": "No caption. No clue. Sound familiar?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "What was\n*that one about?*",
+      "vo": "So what was that one even about? No idea?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves into SaveSort. Let's find the quiet ones.",
+      "min": 4.2
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic first. Then the quiet ones.",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "\"Wait for it\"\n*...for what?*",
+      "vo": "Caption says: wait for it. For what?",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "No steps.\n*Just vibes.*",
+      "vo": "No steps. Just vibes and a voiceover.",
+      "mood": "smug"
+    },
+    {
+      "type": "stat",
+      "value": 65,
+      "label": "Watch it, of 156",
+      "color": "warn",
+      "vo": "Our sample: 65 of 156 said nothing.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "So how do you\n*find yours?*",
+      "vo": "So how do you find yours in the pile?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Watch it means\n*open the video.*",
+      "vo": "Watch it means: the info's in the video.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Learning. 12 saves. Open those videos first.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "payoff": true,
+      "min": 4.18
+    },
+    {
+      "type": "end",
+      "line": "Find the quiet ones.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your quiet ones free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3001,
+  "duration": 31.215
+}

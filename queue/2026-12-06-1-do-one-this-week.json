@@ -1,0 +1,160 @@
+{
+  "id": "2026-12-06-1-do-one-this-week",
+  "post_at": "2026-12-06T03:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "stakes",
+  "opening": "concrete",
+  "hook_formula": "The Challenge",
+  "hook_score": 81.4,
+  "fx": {
+    "hook": "ONE THING. THIS WEEK."
+  },
+  "yt_title": "How to turn saved reels into a weekly plan",
+  "yt_description": "Sort your saves, open the Do it ones and pick one to do this week.\nFree, in your browser: savesortai.com\n\nIn our sample report, 30 of 156 saves were Do it.\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort. Nothing uploaded.\n\n#Shorts #savedreels #weeklyplan #productivity",
+  "caption": "This week, do 1 thing you saved. Just 1.\n\nHow to turn saved reels into a weekly plan: sort them, start with the Do it pile, pick one.\n\nIn our sample report, 30 of 156 saves were Do it.\n\nPick yours free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #weeklyplan #productivity #instagramtips #savesort",
+  "tiktok_caption": "This week, do 1 thing you saved.\n\nSort your saves, open the Do it ones and pick one to do this week.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #weeklyplan #productivity #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Do 1 save\n*this week.*",
+      "vo": "This week, do 1 thing you saved.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Just 1?\n*Which one?*",
+      "vo": "Just 1? Fine. But which one? There's hundreds.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves into SaveSort. Sunday plan starts here.",
+      "min": 4.2
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Sorted by topic. Not a pile anymore. A menu.",
+      "min": 4.2
+    },
+    {
+      "type": "talk",
+      "text": "You didn't save it.\n*You abandoned it.*",
+      "vo": "You didn't save it. You abandoned it.",
+      "mood": "smug"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "Our sample: 30 of 156 were Do it.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Not 30.\n*Just 1.*",
+      "vo": "You don't need 30. Just 1 this week.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "So which one\n*is this week's?*",
+      "vo": "So which one is this week's one?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Pick Sunday.\n*Do by Saturday.*",
+      "vo": "Pick it Sunday. Do it by Saturday.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Learning. Pick one. Do it by Saturday.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "payoff": true,
+      "min": 4.2
+    },
+    {
+      "type": "end",
+      "line": "Do 1.\n*This week.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Pick your one free, this Sunday. Link in bio.",
+      "min": 3.0
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.25,
+    "rounds": 2
+  },
+  "cover_offset_ms": 2692,
+  "duration": 31.183
+}

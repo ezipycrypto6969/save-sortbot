@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-06-3-one-pile-tonight",
+  "post_at": "2026-12-06T19:30:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "Stop Doing This",
+  "hook_score": 83.2,
+  "fx": {
+    "hook": "ONE PILE. TONIGHT."
+  },
+  "yt_title": "Best way to organise Instagram saved reels",
+  "yt_description": "Sort the whole pile by topic, then go through one topic a night.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #organization #instagramtips",
+  "caption": "Don't sort 500 saves. 1 pile tonight.\n\nDon't try to sort 500 saves at once. Do 1 pile tonight.\n\nBest way to organise Instagram saved reels: let SaveSort sort them by topic, then go through one topic a night.\n\nStart your first pile free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #organization #instagramtips #productivity #savesort",
+  "tiktok_caption": "Don't sort 500 saves. 1 pile tonight.\n\nSort the whole pile by topic, then go through one topic a night.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #organization #instagramtips #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Don't sort 500.\n*1 pile.*",
+      "vo": "Don't sort 500 saves. 1 pile tonight.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Only 1?\n*Is that enough?*",
+      "vo": "Only 1 pile? Is that really enough? Yes.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "One answer to every saves question. Drop it in.",
+      "min": 4.15
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. Those are your piles.",
+      "min": 4.15
+    },
+    {
+      "type": "talk",
+      "text": "500 at once?\n*You're cooked.*",
+      "vo": "500 at once? You're cooked by 9 PM.",
+      "mood": "shocked"
+    },
+    {
+      "type": "title",
+      "text": "1 topic.\n*1 night.*",
+      "vo": "1 topic. 1 night. That's the whole system.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "1 pile a night.\n*Done by New Year.*",
+      "vo": "1 pile a night. 10 topics. Done by New Year.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "So which pile\n*tonight?*",
+      "vo": "So which pile is tonight's? Pick it now.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "The small one.\n*Start there.*",
+      "vo": "Start with a small one. Easy win. Momentum.",
+      "bg": "paper"
+    },
+    {
+      "type": "screen",
+      "label": "TECH & PRIVACY",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-TECH.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Tech and privacy. 7 saves. Done before bed.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 1080.3
+        }
+      ],
+      "payoff": true,
+      "min": 4.2
+    },
+    {
+      "type": "end",
+      "line": "One pile.\n*Tonight.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sorted. Now go do one. Free, link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.25,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3398,
+  "duration": 31.158
+}

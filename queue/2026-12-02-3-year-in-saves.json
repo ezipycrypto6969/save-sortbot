@@ -1,0 +1,160 @@
+{
+  "id": "2026-12-02-3-year-in-saves",
+  "post_at": "2026-12-02T19:30:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "The Contrarian",
+  "hook_score": 87.0,
+  "fx": {
+    "hook": "YOUR YEAR-END RECAP"
+  },
+  "yt_title": "How to see what you saved on Instagram this year",
+  "yt_description": "Your saved tab is a recap of your year; sort it by topic to see what you actually saved.\nFree, in your browser: savesortai.com\n\nOur sample report: 156 saves, 30 Do it, 65 Watch it, 10 Skip it, 22 Locked.\nDownload your Instagram data, tick only Saved, drop the zip in. Nothing uploaded.\n\n#Shorts #savedreels #recap #yearinreview",
+  "caption": "2026 recap: your saves never lie.\n\nSort them by topic and see what your year was really about.\n\nOur sample report: 156 saves. 30 Do it, 65 Watch it, 10 Skip it, 22 Locked.\n\nSend this to the friend with the biggest saved tab.\n\nGet your own recap free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #recap #yearinreview #instagramtips #savesort",
+  "tiktok_caption": "2026 recap: your saves never lie.\n\nYour saved tab is a recap of your year; sort it by topic to see what you actually saved.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #recap #yearinreview #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "2026 recap:\n*your saves.*",
+      "vo": "2026 recap: your saves never lie.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "So what was\n*your year about?*",
+      "vo": "So what was your year actually about? Really.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves in. Get your year-end recap."
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Your whole year, sorted by topic. In seconds."
+    },
+    {
+      "type": "stat",
+      "value": 156,
+      "label": "saves in our sample report",
+      "color": "go",
+      "vo": "Our sample report: 156 saves. One saved tab.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      }
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "Only 30 were Do it. 30. Out of 156.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      }
+    },
+    {
+      "type": "talk",
+      "text": "And the rest?\n*65 Watch it.*",
+      "vo": "The rest? 65 Watch it, 10 Skip it, 22 Locked.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "So what's\n*your* top topic?",
+      "vo": "So what's your top topic of 2026? Guess first.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Don't say\n*AI tools.*",
+      "vo": "Don't say AI tools. It's always AI tools.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "AI & TOOLS",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-AI.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap AI and tools. Your year, right there. Called it.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 464.3
+        }
+      ],
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "Your recap.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Get your own saves recap, free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 4081,
+  "duration": 31.61
+}

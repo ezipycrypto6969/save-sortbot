@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-05-2-laptop-sort",
+  "post_at": "2026-12-05T07:00:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "Stop Doing This",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "BIG SCREEN. BIG PILE."
+  },
+  "yt_title": "How to see Instagram saved posts on a computer",
+  "yt_description": "On a computer, open instagram.com, go to your profile and open Saved.\nFree, in your browser: savesortai.com\n\nTo sort the whole pile by topic, drop your Instagram download into SaveSort in any browser.\nNothing uploaded.\n\n#Shorts #savedreels #instagramtips #laptop",
+  "caption": "Stop squinting at 500 saves. Use your laptop.\n\nYes: on a computer, open instagram.com, your profile, then Saved.\n\nTo sort the pile, SaveSort runs in any browser, laptop included. Drop your Instagram download in, every save sorted by topic. Nothing uploaded.\n\nSort yours on your laptop, free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #laptop #productivity #savesort",
+  "tiktok_caption": "Stop squinting at 500 saves. Use your laptop.\n\nOn a computer, open instagram.com, go to your profile and open Saved.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #laptop #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Stop squinting.\n*Use your laptop.*",
+      "vo": "Stop squinting at 500 saves. Use your laptop.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Wait. Saves on\n*a laptop?*",
+      "vo": "Wait. Do your saves even work on a laptop? Really?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Any browser works. Laptop, phone, whatever. Drop the zip in.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Yes.\n*instagram.com.*",
+      "vo": "Yes. instagram.com, your profile, then Saved. All there.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Big screen. Every save, sorted by topic. Easier on eyes.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "Your thumb\n*thanks you.*",
+      "vo": "Your thumb thanks you. It's been through a lot.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "500 in one grid?\n*Even big?*",
+      "vo": "But 500 in one grid? Even on a big screen?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "Nothing\n*uploaded.*",
+      "vo": "Still nothing uploaded. Even on the big screen.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Big screen.\n*Big pile.*",
+      "vo": "Big screen. Big pile. Bigger thumb break.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "ECOMMERCE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-ECOM.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap E-commerce. One pile, not 500. Much better.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 992.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.5
+    },
+    {
+      "type": "end",
+      "line": "Laptop works.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort yours on your laptop, free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3756,
+  "duration": 31.181
+}

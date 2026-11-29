@@ -1,0 +1,153 @@
+{
+  "id": "2026-11-30-3-pov-one-night",
+  "post_at": "2026-11-30T19:30:00+08:00",
+  "format": "pov",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "exp-pov",
+  "cta": "link",
+  "hook_type": "pov",
+  "opening": "concrete",
+  "hook_formula": "POV",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "ONE NIGHT. ALL OF THEM."
+  },
+  "yt_title": "How to go through hundreds of saved reels quickly",
+  "yt_description": "Sort them by topic first, then go through one topic at a time instead of scrolling the whole pile.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nIt sorts in your browser. Nothing uploaded.\n\n#Shorts #savedreels #pov #productivity",
+  "caption": "POV: 500 saves and only 1 night.\n\nHow to go through hundreds of saved reels quickly: sort by topic first, then one topic at a time.\n\nDownload your Instagram data, tick only Saved, drop the zip in. Runs in your browser, nothing uploaded.\n\nGet through yours tonight, free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #pov #productivity #instagramtips #savesort",
+  "tiktok_caption": "POV: 500 saves and only 1 night.\n\nSort them by topic first, then go through one topic at a time instead of scrolling the whole pile.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #pov #productivity #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "POV: 500 saves.\n*1 night.*",
+      "vo": "POV: 500 saves and only 1 night.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Where do you\n*even start?*",
+      "vo": "Where do you even start? Top? Bottom? The middle?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "You download your saves. You drop the zip in.",
+      "min": 3.9
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Your pile, sorted by topic, in seconds. You stare.",
+      "min": 3.9
+    },
+    {
+      "type": "talk",
+      "text": "That's\n*your* pile.",
+      "vo": "All of that is yours. You did this. Every one.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "You don't scroll\n*all 500.*",
+      "vo": "You don't scroll all 500. You pick one topic.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "But which one\n*first?*",
+      "vo": "But which one first? You hover. You panic. Slightly.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "You go with\n*the gym.*",
+      "vo": "You go with the gym pile first. Bold choice.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Character\n*development.*",
+      "vo": "Character development, honestly. Look at you go.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "HEALTH & LIFESTYLE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LIFE.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "You tap Health and lifestyle. Just those saves. Done tonight.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 904.3
+        }
+      ],
+      "payoff": true,
+      "min": 4.0
+    },
+    {
+      "type": "end",
+      "line": "One topic\n*tonight.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Start your pile tonight. Free, link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.38,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3427,
+  "duration": 31.194
+}

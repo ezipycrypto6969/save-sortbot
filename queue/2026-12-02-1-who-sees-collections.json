@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-02-1-who-sees-collections",
+  "post_at": "2026-12-02T03:00:00+08:00",
+  "format": "question",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Question",
+  "hook_score": 77.8,
+  "fx": {
+    "hook": "WHO'S LOOKING?"
+  },
+  "yt_title": "Who can see your saved collections on Instagram",
+  "yt_description": "Only you can see what you've saved, unless you add people to a shared collection.\nFree, in your browser: savesortai.com\n\nPeople you add to a shared collection can see what's in it.\nSort your own saves privately: SaveSort runs in your browser, nothing uploaded.\n\n#Shorts #savedreels #instagramtips #privacy",
+  "caption": "Who sees your collections? Let's check.\n\nWho can see your saved collections on Instagram? Only you, unless you add people to a shared collection.\n\nSort yours privately: SaveSort runs in your browser. Nothing uploaded.\n\nSort yours privately, free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #privacy #productivity #savesort",
+  "tiktok_caption": "Who sees your collections? Let's check.\n\nOnly you can see what you've saved, unless you add people to a shared collection.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #privacy #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Who sees your\n*collections?*",
+      "vo": "Who sees your collections? Let's check.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Your followers?\n*Your ex?*",
+      "vo": "Your followers? Your ex? Your boss? Your mum?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "STAYS ON YOUR DEVICE",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "First, your saves. Sorted right here. Nothing uploaded.",
+      "min": 3.93
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. On your device.",
+      "min": 3.83
+    },
+    {
+      "type": "talk",
+      "text": "Your 2am saves.\n*Lowkey a risk.*",
+      "vo": "Your 2am saves. Lowkey a risk if anyone sees.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "Your saves:\n*only you.*",
+      "vo": "Here's the answer. Only you can see what you've saved.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Unless...",
+      "vo": "Unless you shared a collection with someone. Then it changes.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "So who sees\n*a shared one?*",
+      "vo": "So who exactly sees a shared collection?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "The people\n*you added.*",
+      "vo": "The people you added to it. Only them.",
+      "bg": "paper"
+    },
+    {
+      "type": "screen",
+      "label": "TECH & PRIVACY",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-TECH.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Tech and privacy. Sorted. Seen by one person: you.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 1080.3
+        }
+      ],
+      "payoff": true,
+      "min": 4.2
+    },
+    {
+      "type": "end",
+      "line": "Sort them.\n*Privately.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort yours privately, on your device, free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.38,
+    "rounds": 2
+  },
+  "cover_offset_ms": 2761,
+  "duration": 31.088
+}

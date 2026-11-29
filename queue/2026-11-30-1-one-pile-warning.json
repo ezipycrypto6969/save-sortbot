@@ -1,0 +1,154 @@
+{
+  "id": "2026-11-30-1-one-pile-warning",
+  "post_at": "2026-11-30T03:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "exp-crazy-hook",
+  "cta": "link",
+  "hook_type": "crazy-warning",
+  "opening": "concrete",
+  "hook_formula": "The Warning",
+  "hook_score": 81.4,
+  "fx": {
+    "hook": "WHY YOU CAN'T FIND IT"
+  },
+  "yt_title": "Why are Instagram saved posts so hard to find",
+  "yt_description": "Instagram drops every save into one All posts pile unless you file each one into a collection yourself.\nFree, in your browser: savesortai.com\n\nSort the whole pile by topic first, then open one topic at a time.\nDownload your Instagram data, tick only Saved, drop the zip in. Nothing uploaded.\n\n#Shorts #savedreels #instagramtips #organization",
+  "caption": "Warning: your 500 saves are one pile.\n\nInstagram puts every save in one pile (All posts) unless you file each one into a collection yourself.\n\nSaveSort sorts the whole pile by topic in your browser. Nothing uploaded.\n\nSort yours by topic free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #organization #productivity #savesort",
+  "tiktok_caption": "Warning: your 500 saves are one pile.\n\nInstagram drops every save into one All posts pile unless you file each one into a collection yourself.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #organization #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Warning:\n*500 saves. One pile.*",
+      "vo": "Warning: your 500 saves are one pile.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "So why can't you\n*find anything?*",
+      "vo": "So why can't you find anything in there?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "The fix first. Grab your saves. Drop your zip in.",
+      "min": 3.03
+    },
+    {
+      "type": "title",
+      "text": "Instagram:\n*one big pile.*",
+      "vo": "Instagram puts every save in one pile. All posts. Forever.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Unless you file\n*every single one.*",
+      "vo": "Unless you file each one into a collection. By hand.",
+      "mood": "sad"
+    },
+    {
+      "type": "talk",
+      "text": "You won't.\n*Nobody does.*",
+      "vo": "You won't. Nobody does. Your thumb would quit.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "SaveSort sorts the whole pile by topic. Every save.",
+      "min": 3.23
+    },
+    {
+      "type": "title",
+      "text": "Still can't\n*find it?*",
+      "vo": "Still looking for that one reel from March? Watch this.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "500 deep.\n*Seen worse. Barely.*",
+      "vo": "One pile. 500 deep. I've seen worse. Barely.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Learning. 12 saves instead of 156. Found it.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "payoff": true,
+      "min": 4.13
+    },
+    {
+      "type": "end",
+      "line": "One pile?\n*Not anymore.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Turn your pile into topics. Free, link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "hook_source": "content/hookgen.py + team/tools/hookscore.py",
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3165,
+  "duration": 30.411
+}

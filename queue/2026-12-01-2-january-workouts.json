@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-01-2-january-workouts",
+  "post_at": "2026-12-01T07:00:00+08:00",
+  "format": "funny-ad",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "funny-ad",
+  "cta": "link",
+  "hook_type": "confession",
+  "opening": "concrete",
+  "hook_formula": "The Confession",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "JANUARY YOU IS BUSY"
+  },
+  "yt_title": "How to make a workout plan from saved reels",
+  "yt_description": "Pull your saved workouts out of the pile first, then pick one for week one.\nFree, in your browser: savesortai.com\n\nSaveSort sorts your saves by topic; your workouts sit under Health & lifestyle.\nDownload your Instagram data, tick only Saved, drop the zip in. Nothing uploaded.\n\n#Shorts #savedreels #newyear #workout",
+  "caption": "37 workouts saved. All booked for January.\n\nHow to use saved workout reels for a new year plan: pull them out of the pile first. SaveSort sorts your saves by topic, in your browser.\n\nFind your workouts free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #newyear #workout #instagramtips #savesort",
+  "tiktok_caption": "37 workouts saved. January, apparently.\n\nPull your saved workouts out of the pile first, then pick one for week one.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #newyear #workout #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "37 workouts saved.\n*January, apparently.*",
+      "vo": "37 workouts saved. January, apparently.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Which January\n*though?*",
+      "vo": "Which January, though? 2027? 2031? Be specific.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Let's find them before January does. Drop your saves in."
+    },
+    {
+      "type": "title",
+      "text": "Abs. Glutes.\n*Abs again.*",
+      "vo": "Abs. Glutes. Abs again. A 75-day challenge. Another one.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Your saves have\n*more reps than you.*",
+      "vo": "Your saves have done more reps than you.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. Workouts in one place."
+    },
+    {
+      "type": "title",
+      "text": "January you\n*is busy.*",
+      "vo": "January you has a lot on. Poor guy. Rough month.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "So which one\n*is week 1?*",
+      "vo": "So which one is week 1? Pick one.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "talk",
+      "text": "Just one.\n*Not 37.*",
+      "vo": "Just one. Not 37. One is a plan.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "HEALTH & LIFESTYLE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LIFE.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Health and lifestyle. One pile. Pick one, week 1.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 904.3
+        }
+      ],
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "Week 1.\n*Sorted.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your workouts free before January. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "gym",
+  "review": {
+    "avg": 8.38,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3761,
+  "duration": 31.895
+}

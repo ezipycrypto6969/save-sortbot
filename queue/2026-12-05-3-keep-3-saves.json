@@ -1,0 +1,160 @@
+{
+  "id": "2026-12-05-3-keep-3-saves",
+  "post_at": "2026-12-05T19:30:00+08:00",
+  "format": "challenge",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "exp-crazy-hook",
+  "cta": "link",
+  "hook_type": "crazy-challenge",
+  "opening": "concrete",
+  "hook_formula": "The Challenge",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "ONLY 3 MAKE IT"
+  },
+  "yt_title": "How to decide which Instagram saves to keep",
+  "yt_description": "Sort your saves by topic, start with the Do it ones, and keep only the few you'll actually do.\nFree, in your browser: savesortai.com\n\nIn our sample report, 30 of 156 saves were Do it.\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort. Nothing uploaded.\n\n#Shorts #savedreels #challenge #newyear",
+  "caption": "Challenge: keep only 3 saves for 2027.\n\nHow to decide which Instagram saves to keep: sort by topic, start with the Do it pile, pick 3.\n\nIn our sample report, 30 of 156 saves were Do it.\n\nFind your 3 free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #challenge #newyear #instagramtips #savesort",
+  "tiktok_caption": "Challenge: keep only 3 saves for 2027.\n\nSort your saves by topic, start with the Do it ones, and keep only the few you'll actually do.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #challenge #newyear #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Keep 3 saves.\n*Only 3.*",
+      "vo": "Challenge: keep only 3 saves for 2027.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Only 3?\n*From all that?*",
+      "vo": "Only 3? From all of that? That's brutal.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves into SaveSort. The game starts now.",
+      "min": 3.02
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. Contestants, please, get ready.",
+      "min": 3.72
+    },
+    {
+      "type": "talk",
+      "text": "Okay.\n*Let's see the damage.*",
+      "vo": "Okay. Deep breath. Let's see the damage.",
+      "mood": "smug"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "Our sample: 30 of 156 were Do it.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 3.32
+    },
+    {
+      "type": "title",
+      "text": "Do it pile\n*down to 3.*",
+      "vo": "Yours? Get the Do it pile down to 3.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "Which 3\n*make it?*",
+      "vo": "So which 3 make it all the way to 2027?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "One per topic.\n*The rest go home.*",
+      "vo": "One per topic. The rest go home.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "MONEY & FINANCE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MONEY.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Money and finance. Pick 1. 2 to go.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 1168.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.02
+    },
+    {
+      "type": "end",
+      "line": "Find your 3.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your 3 for 2027, free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "hook_source": "content/hookgen.py + team/tools/hookscore.py",
+  "review": {
+    "avg": 8.25,
+    "rounds": 2
+  },
+  "cover_offset_ms": 4183,
+  "duration": 31.213
+}

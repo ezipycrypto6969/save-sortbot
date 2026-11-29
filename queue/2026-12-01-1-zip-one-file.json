@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-01-1-zip-one-file",
+  "post_at": "2026-12-01T03:00:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "The Contrarian",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "THE ONLY FILE YOU NEED"
+  },
+  "yt_title": "What's in your Instagram data download",
+  "yt_description": "Your Instagram download is a zip of the information you ticked; for saves, the file that matters is saved_posts.html.\nFree, in your browser: savesortai.com\n\nTick only Saved and the zip stays small.\nDrop the zip into SaveSort as is. It opens only that one file, on your device.\n\n#Shorts #savedreels #instagramtips #datadownload",
+  "caption": "Instagram emailed you a zip. Now what?\n\nWhat's in your Instagram data download? The information you ticked. For saves, one file matters: saved_posts.html.\n\nDrop the zip into SaveSort as is. It opens only that file, on your device. Nothing uploaded.\n\nDrop yours in free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #datadownload #productivity #savesort",
+  "tiktok_caption": "Instagram emailed you a zip. Now what?\n\nYour Instagram download is a zip of the information you ticked; for saves, the file that matters is saved_posts.html.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #datadownload #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Instagram emailed\n*you a zip.*",
+      "vo": "Instagram emailed you a zip. Now what?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Loads of folders.\n*Which one matters?*",
+      "vo": "Loads of folders inside. Which one matters?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP AS IS",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Got it? Don't unzip it yet. Just leave it zipped.",
+      "min": 3.47
+    },
+    {
+      "type": "title",
+      "text": "Tick only\n*Saved.*",
+      "vo": "It holds whatever you ticked. Tick only Saved.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Tick everything?\n*Fridge-sized zip.*",
+      "vo": "Tick everything? Enjoy a zip the size of a fridge.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "So which file\n*matters?*",
+      "vo": "So which file inside actually matters for your saves?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "saved_posts\n*.html*",
+      "vo": "The saved posts file. That's the one. Just that.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Everything else?\n*Untouched.*",
+      "vo": "SaveSort opens only that file. Nothing else. Nothing uploaded.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save inside it, sorted by topic. In seconds.",
+      "min": 3.77
+    },
+    {
+      "type": "screen",
+      "label": "MARKETING & ADS",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MKT.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "That one file, sorted. Tap Marketing and ads. There.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 552.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.67
+    },
+    {
+      "type": "end",
+      "line": "One file.\n*Sorted.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Drop your zip in free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3020,
+  "duration": 31.134
+}

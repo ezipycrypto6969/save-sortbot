@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-01-3-31-days-to-2027",
+  "post_at": "2026-12-01T19:30:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "stakes",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "31 DAYS. ONE TAB."
+  },
+  "yt_title": "How to clean up Instagram saves before the new year",
+  "yt_description": "Sort your saves by topic first, keep the Do it ones, and clear the rest before January.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #newyear #declutter",
+  "caption": "31 days to 2027. Your saved tab is coming with you.\n\nHow to clean up Instagram saves before the new year: sort by topic, keep the Do it ones, clear the rest.\n\nIn our sample report, 30 of 156 saves were Do it.\n\nSort yours before January, free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #newyear #declutter #instagramtips #savesort",
+  "tiktok_caption": "31 days to 2027. Saved tab ready?\n\nSort your saves by topic first, keep the Do it ones, and clear the rest before January.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #newyear #declutter #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "31 days to 2027.\n*Ready?*",
+      "vo": "31 days to 2027. Saved tab ready?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Or is it coming\n*with you?*",
+      "vo": "Or is all of it coming with you? Again?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "31 days left. One zip. Drop your saves in."
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save you made this year, sorted by topic. Seconds."
+    },
+    {
+      "type": "talk",
+      "text": "Okay.\n*Let's see the damage.*",
+      "vo": "Okay. Deep breath. Let's see the damage.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "Keep the real ones.\n*Leave the 2am ones.*",
+      "vo": "Keep the real ones. Leave the 2am ones in 2026.",
+      "bg": "ink"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "Our sample: 30 of 156 were Do it.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      }
+    },
+    {
+      "type": "title",
+      "text": "Which of yours\n*make 2027?*",
+      "vo": "So which of yours make it to 2027?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Start with\n*one topic.*",
+      "vo": "Start with one topic. Tonight. Not all of them.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "MINDSET",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MIND.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Mindset and motivation. These ones come to 2027.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 728.3
+        }
+      ],
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "2027-ready.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort yours before January. Free, link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.38,
+    "rounds": 2
+  },
+  "cover_offset_ms": 4561,
+  "duration": 32.177
+}

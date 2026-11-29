@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-06-2-before-you-unsave",
+  "post_at": "2026-12-06T07:00:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "warning",
+  "opening": "concrete",
+  "hook_formula": "The Warning",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "DON'T UNSAVE YET"
+  },
+  "yt_title": "How to clear out old Instagram saves and keep the good ones",
+  "yt_description": "Sort your saves first so you can see the good ones, then unsave the rest.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #declutter #instagramtips",
+  "caption": "Unsave 100? Keep the good ones first.\n\nBefore you unsave 100, sort them first.\n\nHow to clear out old Instagram saves and keep the good ones: see every save by topic, keep the Do it ones, then clear the rest.\n\nSort yours before you clear them, free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #declutter #instagramtips #productivity #savesort",
+  "tiktok_caption": "Unsave 100? Keep the good ones first.\n\nSort your saves first so you can see the good ones, then unsave the rest.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #declutter #instagramtips #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Unsave 100?\n*Keep the good.*",
+      "vo": "Unsave 100? Keep the good ones first.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Unsave all?\n*Risky.*",
+      "vo": "Unsave everything? Bold. What if one was good?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Sort first, unsave second. Drop your saves in.",
+      "min": 4.0
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. Now you can see them.",
+      "min": 4.0
+    },
+    {
+      "type": "title",
+      "text": "Mass unsave\n*= regret.*",
+      "vo": "Mass unsaving blind? That's how regret starts.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "RIP that one\n*good reel.*",
+      "vo": "RIP that one good reel. Good luck finding it.",
+      "mood": "sad"
+    },
+    {
+      "type": "title",
+      "text": "So which ones\n*stay?*",
+      "vo": "So which ones should actually stay? Good question.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "Keep the\n*Do it ones.*",
+      "vo": "Keep the Do it ones. Clear the rest.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Then unsave.\n*Guilt-free.*",
+      "vo": "Then unsave the rest. Guilt-free. Clean tab.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "SIDE HUSTLES",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-BIZ.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap a topic. Keep the real ones. Unsave the rest.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 816.3
+        }
+      ],
+      "payoff": true,
+      "min": 4.0
+    },
+    {
+      "type": "end",
+      "line": "Sort first.\n*Then clear.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort yours before you clear them. Free, link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3364,
+  "duration": 31.25
+}

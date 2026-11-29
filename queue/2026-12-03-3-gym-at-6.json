@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-03-3-gym-at-6",
+  "post_at": "2026-12-03T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "story",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "6PM. WHICH WORKOUT?"
+  },
+  "yt_title": "How to find a saved workout fast",
+  "yt_description": "Sort your saves by topic and open Health & lifestyle instead of scrolling the whole saved tab.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #gym #workout",
+  "caption": "Gym at 6pm. 40 saved workouts. Which one?\n\nHow to find a saved workout fast: sort your saves by topic, open Health & lifestyle.\n\nSend this to your gym buddy.\n\nFind yours free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #gym #workout #instagramtips #savesort",
+  "tiktok_caption": "Gym at 6pm. 40 saved workouts.\n\nSort your saves by topic and open Health & lifestyle instead of scrolling the whole saved tab.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #gym #workout #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Gym at 6.\n*40 workouts.*",
+      "vo": "Gym at 6 PM. 40 saved workouts.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "It's 5:40.\n*Which one?*",
+      "vo": "It's 5:40. Which one are you doing? Clock's running.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "You drop your saves into SaveSort. Clock's ticking. Loudly.",
+      "min": 3.4
+    },
+    {
+      "type": "title",
+      "text": "5:45.\n*Still scrolling.*",
+      "vo": "5:45. Still scrolling. Past a pasta recipe. And a dog.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "That's not\n*a workout.*",
+      "vo": "That's not a workout. That's carbs. Keep going.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "5:47. Every save sorted by topic. One pile per thing.",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Twist: half are\n*smoothies.*",
+      "vo": "Twist: half your workout saves are smoothie recipes.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "So where\n*are they?*",
+      "vo": "So where are the actual workouts hiding?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "5:50.\n*One tap.*",
+      "vo": "5:50. Ten minutes left. One tap.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "HEALTH & LIFESTYLE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LIFE.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Health and lifestyle. Your workouts. Pick one. Go.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 904.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.1
+    },
+    {
+      "type": "end",
+      "line": "Find it\n*by 6.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your workout before 6. Free, link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "gym",
+  "review": {
+    "avg": 8.38,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3346,
+  "duration": 31.086
+}

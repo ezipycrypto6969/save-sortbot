@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-03-2-waiting-on-email",
+  "post_at": "2026-12-03T07:00:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "save",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Question",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "WHILE YOU WAIT"
+  },
+  "yt_title": "What to do while you wait for your Instagram data",
+  "yt_description": "Instagram emails you when your download is ready; while you wait, you can try SaveSort on a sample of 40 real saves.\nFree, in your browser: savesortai.com\n\nRequest it: Accounts Center, Download your information, tick only Saved.\nThen drop the zip in. Sorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #instagramtips #howto",
+  "caption": "Still waiting on Instagram's email?\n\nInstagram emails you when your download is ready. Meanwhile, tap Load the 40-save sample on savesortai.com: 40 real saves, sorted.\n\nSave this for when your zip arrives.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #howto #productivity #savesort",
+  "tiktok_caption": "Still waiting on Instagram's email? Try 40 saves.\n\nInstagram emails you when your download is ready; while you wait, you can try SaveSort on a sample of 40 real saves.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #howto #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Waiting on\n*Instagram's email?*",
+      "vo": "Still waiting on Instagram's email? Try 40 saves.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "So what\n*do you do?*",
+      "vo": "So what do you do while you wait?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "TRY IT NOW",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Here's the plan while you wait for that email.",
+      "min": 3.87
+    },
+    {
+      "type": "title",
+      "text": "Instagram\n*emails you.*",
+      "vo": "Instagram emails you when it's ready. Then you download it.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Refreshing your inbox\n*won't help.*",
+      "vo": "Refreshing your inbox won't help. Your thumb disagrees.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "Meanwhile:\n*the sample.*",
+      "vo": "Meanwhile, go to SaveSort. Tap Load the 40-save sample.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "40 real saves.\n*Sorted.*",
+      "vo": "40 real saves. Sorted. See how it works.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "And when\n*the zip lands?*",
+      "vo": "And when your zip finally lands in your inbox?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop it in as is. Yours, sorted by topic.",
+      "min": 3.87
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Zip lands. Tap Learning. Your saves, ready to open.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.97
+    },
+    {
+      "type": "end",
+      "line": "Save this.\n*For later.*",
+      "pill": "Save for later →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Save this for when your zip arrives."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3671,
+  "duration": 31.21
+}

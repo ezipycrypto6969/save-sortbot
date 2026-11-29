@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-04-3-where-are-saves",
+  "post_at": "2026-12-04T19:30:00+08:00",
+  "format": "question",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Question",
+  "hook_score": 81.4,
+  "fx": {
+    "hook": "WHERE THEY ACTUALLY ARE"
+  },
+  "yt_title": "Where to find saved posts on Instagram",
+  "yt_description": "Go to your profile, tap the menu (three lines) and tap Saved.\nFree, in your browser: savesortai.com\n\nThey're all there in one pile. To sort them by topic, download your saves and drop the zip into SaveSort.\nRuns in your browser. Nothing uploaded.\n\n#Shorts #savedreels #instagramtips #howto",
+  "caption": "Where are your saved posts on Instagram? Profile, tap the menu (three lines), tap Saved.\n\nThen what? It's one big pile. SaveSort sorts it by topic, in your browser.\n\nSort yours free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #howto #productivity #savesort",
+  "tiktok_caption": "Where are your saved posts on Instagram?\n\nGo to your profile, tap the menu (three lines) and tap Saved.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #howto #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Where are\n*your saved posts?*",
+      "vo": "Where are your saved posts on Instagram?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Gone?\n*Hiding?*",
+      "vo": "Gone? Hiding? Deleted? Let's find them. Two ways.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "THE FAST WAY",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Two answers. Instagram's way, then the fast way.",
+      "min": 3.32
+    },
+    {
+      "type": "title",
+      "text": "Your profile.\n*Then the menu.*",
+      "vo": "Instagram's way: your profile. Tap the menu.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "Tap\n*Saved.*",
+      "vo": "Tap Saved. There they are. All 500. One pile.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Found them.\n*Now find one.*",
+      "vo": "Found them. Now find one specific reel. Good luck.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "The fast way. Download your saves. Drop the zip in.",
+      "min": 3.32
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. In seconds. Not one grid.",
+      "min": 3.92
+    },
+    {
+      "type": "talk",
+      "text": "Now we're\n*locked in.*",
+      "vo": "Now we're locked in. One tap, one reel.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SIDE HUSTLES",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-BIZ.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Business and side hustles. 9 saves. It's there.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 816.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.62
+    },
+    {
+      "type": "end",
+      "line": "Found.\n*Then sorted.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort yours free, in your browser. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 2887,
+  "duration": 31.195
+}

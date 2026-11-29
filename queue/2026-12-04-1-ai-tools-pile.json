@@ -1,0 +1,159 @@
+{
+  "id": "2026-12-04-1-ai-tools-pile",
+  "post_at": "2026-12-04T03:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "confession",
+  "opening": "concrete",
+  "hook_formula": "The Confession",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "SAVED TOOLS. 0 USED."
+  },
+  "yt_title": "How to find AI apps you saved on Instagram",
+  "yt_description": "Sort your saves by topic and open AI & tools; every AI tool you saved sits in one pile.\nFree, in your browser: savesortai.com\n\nIn our sample report, 33 of 156 saves were AI & tools.\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort. Nothing uploaded.\n\n#Shorts #savedreels #aitools #productivity",
+  "caption": "All those AI tools you saved. Used: 0.\n\nHow to find the AI tools you saved on Instagram: sort your saves by topic, open AI & tools.\n\nIn our sample report, 33 of 156 saves were AI & tools.\n\nFind yours free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #aitools #productivity #instagramtips #savesort",
+  "tiktok_caption": "All those AI tools you saved. Used: 0.\n\nSort your saves by topic and open AI & tools; every AI tool you saved sits in one pile.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #aitools #productivity #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "AI tools saved.\n*Used: 0.*",
+      "vo": "All those AI tools you saved. Used: 0.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "The email one?\n*Which one?*",
+      "vo": "The one that writes your emails? Which one?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves into SaveSort. Let's find out which.",
+      "min": 3.12
+    },
+    {
+      "type": "title",
+      "text": "New tool.\n*Newer tool.*",
+      "vo": "New tool. Newer tool. Newest tool. Still unopened.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "They multiply\n*overnight.*",
+      "vo": "They multiply overnight. Like laundry. Or browser tabs.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save, sorted by topic. The AI pile is huge.",
+      "min": 3.42
+    },
+    {
+      "type": "stat",
+      "value": 33,
+      "label": "AI & tools, of 156",
+      "color": "go",
+      "vo": "Our sample: 33 of 156 were AI and tools.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "So which one\n*do you try?*",
+      "vo": "So which one do you actually try first? Just one.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "One tool.\n*This week.*",
+      "vo": "One tool. This week. Not the whole pile.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "AI & TOOLS",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-AI.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap AI and tools. One pile. Try one tonight.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 464.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.12
+    },
+    {
+      "type": "end",
+      "line": "Try one.\n*Free.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your AI tools pile free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3340,
+  "duration": 31.13
+}

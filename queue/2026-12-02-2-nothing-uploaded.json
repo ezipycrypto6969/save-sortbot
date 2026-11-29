@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-02-2-nothing-uploaded",
+  "post_at": "2026-12-02T07:00:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "warning",
+  "opening": "concrete",
+  "hook_formula": "The Warning",
+  "hook_score": 81.4,
+  "fx": {
+    "hook": "WHERE DO YOUR SAVES GO?"
+  },
+  "yt_title": "Is it safe to sort Instagram saves online",
+  "yt_description": "It is with SaveSort: it opens only your saved posts file, in your browser, with no login and nothing uploaded.\nFree, in your browser: savesortai.com\n\nYou use Instagram's own download, not your password.\nDrop the zip in. The sorting happens on your device.\n\n#Shorts #savedreels #privacy #instagramtips",
+  "caption": "Don't upload your 500 saves anywhere. Do this.\n\nIs it safe to sort Instagram saves online? Don't hand over your login.\n\nSaveSort uses Instagram's own download. No login, nothing uploaded. It opens only your saved posts file, in your browser.\n\nSort yours on your device, free, link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #privacy #instagramtips #productivity #savesort",
+  "tiktok_caption": "Don't upload your 500 saves anywhere. Do this.\n\nIt is with SaveSort: it opens only your saved posts file, in your browser, with no login and nothing uploaded.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #privacy #instagramtips #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Don't upload\n*your saves.*",
+      "vo": "Don't upload your 500 saves anywhere. Do this.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Wait. Then how\n*do you sort them?*",
+      "vo": "Wait. Then how do you sort them at all?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "STAYS ON YOUR DEVICE",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "You drop the zip in. It stays on your device.",
+      "min": 3.67
+    },
+    {
+      "type": "title",
+      "text": "No login.\n*No password.*",
+      "vo": "No Instagram login. No password. Ever. Not once.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "If anything asks\n*for your password...*",
+      "vo": "A sorter wants your password? That's a burglar.",
+      "mood": "shocked"
+    },
+    {
+      "type": "title",
+      "text": "Only 1 file\n*gets opened.*",
+      "vo": "SaveSort opens only your saved posts file. Nothing else.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "So is it\n*actually safe?*",
+      "vo": "So is it actually safe? Check what it asks for.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Sorted by topic. Right there in your own browser.",
+      "min": 3.67
+    },
+    {
+      "type": "title",
+      "text": "Just the zip.\n*No login.*",
+      "vo": "It never asks for a login. Just the zip.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "TECH & PRIVACY",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-TECH.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap a topic. Tech and privacy. All on your device.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 1080.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.77
+    },
+    {
+      "type": "end",
+      "line": "Your saves.\n*Your device.*",
+      "pill": "Link in bio →",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort yours on your device, free. Link in bio."
+    }
+  ],
+  "campaign": "Your saves questions, answered: 31 days to 2027",
+  "niche": "general",
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3568,
+  "duration": 31.23
+}
