@@ -2,7 +2,7 @@
   "id": "2026-11-29-3-done-by-tonight",
   "post_at": "2026-11-29T19:30:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -151,5 +151,28 @@
     "avg": 8.0,
     "rounds": 2
   },
-  "checked_at": "2026-11-22T15:13:06+08:00"
+  "checked_at": "2026-11-22T15:13:06+08:00",
+  "posted_at": "2026-11-29T11:27:01+00:00",
+  "media_id": "18148431208581411",
+  "permalink": "https://www.instagram.com/reel/DgUuCbkJpgm/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "GBcDo_KxqpM",
+    "url": "https://youtube.com/shorts/GBcDo_KxqpM",
+    "posted_at": "2026-11-29T11:27:03+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "1164669b8145441095b774d48f0022e4",
+    "submitted_at": "2026-11-29T11:27:11+00:00",
+    "sound": {
+      "id": "7080646813753083905",
+      "title": "Time Back",
+      "artist": "Sinny & 7vvch",
+      "rank": 5,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7713553529444633876",
+    "message": ""
+  }
 }
