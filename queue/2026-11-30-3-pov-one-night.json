@@ -2,7 +2,7 @@
   "id": "2026-11-30-3-pov-one-night",
   "post_at": "2026-11-30T19:30:00+08:00",
   "format": "pov",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -150,5 +150,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 3427,
-  "duration": 31.194
+  "duration": 31.194,
+  "posted_at": "2026-11-30T11:26:58+00:00",
+  "media_id": "18156588610545059",
+  "permalink": "https://www.instagram.com/reel/DgXS1iMBDPu/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "OmBiAjPkoBQ",
+    "url": "https://youtube.com/shorts/OmBiAjPkoBQ",
+    "posted_at": "2026-11-30T11:27:00+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "a42e13faa8ee411c955cf02753534089",
+    "submitted_at": "2026-11-30T11:27:08+00:00",
+    "sound": {
+      "id": "7584037896080902145",
+      "title": "Sunset in Girona",
+      "artist": "Noah Preminger & Max Light",
+      "rank": 1,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7713924609170492680",
+    "message": ""
+  }
 }
