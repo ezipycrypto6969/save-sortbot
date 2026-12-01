@@ -179,11 +179,11 @@
     "instagram": {
       "views": 7,
       "reach": 5,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.3
+      "avg_watch_s": 5.8
     },
     "youtube": {
       "views": 15,
@@ -192,7 +192,7 @@
     },
     "tiktok": {},
     "total_views": 22,
-    "total_engagement": 3,
-    "updated": "2026-11-30T08:56:32+00:00"
+    "total_engagement": 4,
+    "updated": "2026-12-01T16:35:19+00:00"
   }
 }

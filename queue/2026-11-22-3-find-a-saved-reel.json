@@ -246,30 +246,30 @@
     "instagram": {
       "views": 10,
       "reach": 9,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 3.5
+      "avg_watch_s": 3.3
     },
     "youtube": {
-      "views": 52,
+      "views": 55,
       "likes": 2,
       "comments": 0
     },
     "tiktok": {
-      "views": 226,
+      "views": 247,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "new_followers": 0,
       "profile_views": 0,
-      "avg_watch_s": 2.24,
-      "full_watch_rate": 0.0078
+      "avg_watch_s": 1.6,
+      "full_watch_rate": 0.0072
     },
-    "total_views": 288,
-    "total_engagement": 4,
-    "updated": "2026-11-30T08:56:32+00:00"
+    "total_views": 312,
+    "total_engagement": 5,
+    "updated": "2026-12-01T16:35:19+00:00"
   }
 }

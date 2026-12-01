@@ -173,5 +173,35 @@
     },
     "url": "https://www.tiktok.com/@aisavesort/video/7713924609170492680",
     "message": ""
+  },
+  "stats": {
+    "instagram": {
+      "views": 46,
+      "reach": 37,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 5.7
+    },
+    "youtube": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    "tiktok": {
+      "views": 84,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "new_followers": 0,
+      "profile_views": 0,
+      "avg_watch_s": 1.66,
+      "full_watch_rate": 0
+    },
+    "total_views": 131,
+    "total_engagement": 4,
+    "updated": "2026-12-01T16:35:19+00:00"
   }
 }
