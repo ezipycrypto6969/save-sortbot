@@ -2,7 +2,7 @@
   "id": "2026-12-02-1-who-sees-collections",
   "post_at": "2026-12-02T03:00:00+08:00",
   "format": "question",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -150,5 +150,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 2761,
-  "duration": 31.088
+  "duration": 31.088,
+  "posted_at": "2026-12-01T18:56:43+00:00",
+  "media_id": "17958535164037580",
+  "permalink": "https://www.instagram.com/reel/DgarGjPCz_F/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "G39nsU3HNEI",
+    "url": "https://youtube.com/shorts/G39nsU3HNEI",
+    "posted_at": "2026-12-01T18:56:45+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "4bdd61dd404e4cec8a72a29fbcc100f2",
+    "submitted_at": "2026-12-01T18:57:15+00:00",
+    "sound": {
+      "id": "7521888697513396241",
+      "title": "Self Aware",
+      "artist": "Mark Allan Wolfe",
+      "rank": 3,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7714411680326978817",
+    "message": ""
+  }
 }
