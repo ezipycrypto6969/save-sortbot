@@ -2,7 +2,7 @@
   "id": "2026-12-03-1-3-minutes-vs-1-tap",
   "post_at": "2026-12-03T03:00:00+08:00",
   "format": "before-after",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -153,5 +153,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 3049,
-  "duration": 31.203
+  "duration": 31.203,
+  "posted_at": "2026-12-02T18:57:01+00:00",
+  "media_id": "18038696126856010",
+  "permalink": "https://www.instagram.com/reel/DgdP74ChauQ/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "vn1hqRonWQo",
+    "url": "https://youtube.com/shorts/vn1hqRonWQo",
+    "posted_at": "2026-12-02T18:57:03+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "a2a6a04f3674406d855519e49dbdd157",
+    "submitted_at": "2026-12-02T18:57:32+00:00",
+    "sound": {
+      "id": "7361125304804542465",
+      "title": "Prisoner",
+      "artist": "DIDKER",
+      "rank": 5,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7714782840440868117",
+    "message": ""
+  }
 }
