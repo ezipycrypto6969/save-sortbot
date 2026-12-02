@@ -2,7 +2,7 @@
   "id": "2026-12-03-2-waiting-on-email",
   "post_at": "2026-12-03T07:00:00+08:00",
   "format": "how-to",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -150,5 +150,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 3671,
-  "duration": 31.21
+  "duration": 31.21,
+  "posted_at": "2026-12-02T22:56:45+00:00",
+  "media_id": "18350435983286079",
+  "permalink": "https://www.instagram.com/reel/DgdrW7UhUD4/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "OBL1UoAgguc",
+    "url": "https://youtube.com/shorts/OBL1UoAgguc",
+    "posted_at": "2026-12-02T22:56:48+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "b3b4fcff0c2f4169af1229cbaf4751c4",
+    "submitted_at": "2026-12-02T22:56:55+00:00",
+    "sound": {
+      "id": "7234215160234854402",
+      "title": "Vacuum cleaner, vacuum, sucking sound, buzz(1434918)",
+      "artist": "Yoh",
+      "rank": 2,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7714844489692548358",
+    "message": ""
+  }
 }
