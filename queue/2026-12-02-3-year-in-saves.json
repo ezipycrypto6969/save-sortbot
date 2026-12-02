@@ -2,7 +2,7 @@
   "id": "2026-12-02-3-year-in-saves",
   "post_at": "2026-12-02T19:30:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -157,5 +157,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 4081,
-  "duration": 31.61
+  "duration": 31.61,
+  "posted_at": "2026-12-02T11:26:59+00:00",
+  "media_id": "17974545102180520",
+  "permalink": "https://www.instagram.com/reel/DgccY6JiRA0/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "4zTJBokk2Jc",
+    "url": "https://youtube.com/shorts/4zTJBokk2Jc",
+    "posted_at": "2026-12-02T11:27:03+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "8548e8fd02694732a3e855da32bb4076",
+    "submitted_at": "2026-12-02T11:27:12+00:00",
+    "sound": {
+      "id": "7584037896080902145",
+      "title": "Sunset in Girona",
+      "artist": "Noah Preminger & Max Light",
+      "rank": 1,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7714666804488047893",
+    "message": ""
+  }
 }
