@@ -2,7 +2,7 @@
   "id": "2026-12-03-3-gym-at-6",
   "post_at": "2026-12-03T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -150,5 +150,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 3346,
-  "duration": 31.086
+  "duration": 31.086,
+  "posted_at": "2026-12-03T11:26:57+00:00",
+  "media_id": "18088855223719590",
+  "permalink": "https://www.instagram.com/reel/DgfBNv_qEwv/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "ESYDA_vdRkA",
+    "url": "https://youtube.com/shorts/ESYDA_vdRkA",
+    "posted_at": "2026-12-03T11:27:00+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "c67cf44e719a4bfda3f9da26728d40fe",
+    "submitted_at": "2026-12-03T11:27:45+00:00",
+    "sound": {
+      "id": "7080646813753083905",
+      "title": "Time Back",
+      "artist": "Sinny & 7vvch",
+      "rank": 3,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7715038012136066305",
+    "message": ""
+  }
 }
