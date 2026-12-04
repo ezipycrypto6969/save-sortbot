@@ -2,7 +2,7 @@
   "id": "2026-12-04-3-where-are-saves",
   "post_at": "2026-12-04T19:30:00+08:00",
   "format": "question",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -160,5 +160,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 2887,
-  "duration": 31.195
+  "duration": 31.195,
+  "posted_at": "2026-12-04T11:20:35+00:00",
+  "media_id": "17938368561142358",
+  "permalink": "https://www.instagram.com/reel/DghlScSCJng/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "6kRvIgcsKLk",
+    "url": "https://youtube.com/shorts/6kRvIgcsKLk",
+    "posted_at": "2026-12-04T11:20:38+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "f498b6d2c94440b08eb2933e58161517",
+    "submitted_at": "2026-12-04T11:20:44+00:00",
+    "sound": {
+      "id": "7363314838511175697",
+      "title": "Ok I Like It",
+      "artist": "Milky Chance",
+      "rank": 4,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7715407294619503892",
+    "message": ""
+  }
 }
