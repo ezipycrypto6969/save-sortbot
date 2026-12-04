@@ -2,7 +2,7 @@
   "id": "2026-12-05-1-caption-says-nothing",
   "post_at": "2026-12-05T03:00:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -156,5 +156,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 3001,
-  "duration": 31.215
+  "duration": 31.215,
+  "posted_at": "2026-12-04T18:58:15+00:00",
+  "media_id": "17944726362400076",
+  "permalink": "https://www.instagram.com/reel/DgiZpuaBnT3/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "RMFCd_NriAk",
+    "url": "https://youtube.com/shorts/RMFCd_NriAk",
+    "posted_at": "2026-12-04T18:58:18+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "b02e2fe222934c0c9fba263f02e704f8",
+    "submitted_at": "2026-12-04T18:58:27+00:00",
+    "sound": {
+      "id": "6877432066993031169",
+      "title": "Crystal Music Box",
+      "artist": "瓜瓜龙儿歌",
+      "rank": 5,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7715525252872277255",
+    "message": ""
+  }
 }
