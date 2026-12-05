@@ -2,7 +2,7 @@
   "id": "2026-12-06-1-do-one-this-week",
   "post_at": "2026-12-06T03:00:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -157,5 +157,28 @@
     "rounds": 2
   },
   "cover_offset_ms": 2692,
-  "duration": 31.183
+  "duration": 31.183,
+  "posted_at": "2026-12-05T18:56:44+00:00",
+  "media_id": "18069032123629937",
+  "permalink": "https://www.instagram.com/reel/Dgk-R22vwu8/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "WS44_46oUh8",
+    "url": "https://youtube.com/shorts/WS44_46oUh8",
+    "posted_at": "2026-12-05T18:56:46+00:00"
+  },
+  "tiktok": {
+    "status": "posted",
+    "request_id": "94064df6157444cdaa1673c17f457036",
+    "submitted_at": "2026-12-05T18:56:52+00:00",
+    "sound": {
+      "id": "7363314838511175697",
+      "title": "Ok I Like It",
+      "artist": "Milky Chance",
+      "rank": 3,
+      "volume": 0
+    },
+    "url": "https://www.tiktok.com/@aisavesort/video/7715895935779228946",
+    "message": ""
+  }
 }
