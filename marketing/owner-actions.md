@@ -1,31 +1,33 @@
-# Owner to-do, week of Mon 30 Nov 2026 (from the marketing council, Sat 28 Nov)
+# Owner to-do, week of Mon 7 Dec 2026 (from the marketing council, Sat 5 Dec)
 
-At most 5 items. The 4 still open from earlier weeks come first (last week's #5, the Sun 22 reel, is closed: it posted). **If you only do one thing, do #5: Instagram has posted nothing since 26 Nov.**
+At most 5 items. All 5 are still open from earlier weeks (last week's poster fix is done: Instagram has posted again since 29 Nov). **If you only do one thing, do #1: every reel is showing the old label names on screen while the voice says "Do it".**
 
-1. **Still open (since 14 Nov): say yes or no to the label clean-up, and settle Pro.** (3 min to reply)
-   Why: `AGENT.md` (stamp examples), `CHECKER.md` line 11, `content/sorty.md`, `accounts/hypecheck.md` and the site headline ("30 worth doing") still use the old names while every reel says Do it. `PRODUCT.md` says Pro is live at A$1.99 a week; `AGENT.md`/`CHECKER.md` say it isn't launched and prices must be USD.
-   Steps: read `marketing/drafts/2026-11-28/site-copy.md` (3 edits, cut down from last week's 8) and reply to Claude "yes, rename the labels and apply the site copy", plus one line: "Pro is live, mention it in A$/USD" or "don't mention Pro".
+1. **Still open (since 13 Nov): re-capture the sorter screens with your real export.** (10 min)
+   Why: `engine/screens/` is still the 16 Nov capture. The chips, stat tiles and cards say "worth doing / need the video / be careful / Gated guides", and `hero.png` shows "312 reels / 21 worth doing", which aren't our numbers. Every reel from 29 Nov on used these, so the picture contradicts the voice. This week's writer can only use 3 safe shot types until it's done.
+   Steps: run `node engine/capture/capture_site.js <site> <fonts> engine/screens <path to your saved_posts.html>` (or put the file where Sunday's writer can reach it and say "re-capture the screens"). Delete `hero.png` afterwards or ask Claude to.
 
-2. **Still open (since 7 Nov): profile and link, now YouTube first.** (8 min)
-   Why: YouTube is where the views are now (median 41 a reel, our best ever 442), and a Short's viewer can reach the sorter through the channel's links. The Instagram bio and pins are still undone too.
-   Steps: YouTube Studio → Customisation → Basic info: paste the channel description and add the link `savesortai.com/#try` (both in `drafts/2026-11-28/yt-channel.md`). Pin the comment from the same file on `pov-never-opened` and `forgot-why`. Then Instagram → Edit profile: bio and link from `drafts/2026-11-21/site-copy.md`; pin Ep 1 and Ep 2 on Instagram and TikTok.
+2. **Still open (since 14 Nov): say yes or no to the label clean-up, and settle Pro.** (3 min to reply)
+   Why: `CHECKER.md` rule 1, `content/sorty.md` (Sorty's stamp lines) and `accounts/hypecheck.md` still use the old names, and the site headline still says "30 worth doing". `PRODUCT.md` says Pro is live at A$1.99 a week and the site sells it; `AGENT.md` and `CHECKER.md` say it isn't launched and prices must be USD. The claims checker is working from rules that disagree.
+   Steps: read `marketing/drafts/2026-11-28/site-copy.md` (3 small edits) and reply to Claude: "yes, rename the labels everywhere and apply the site copy", plus one line: "Pro is live, mention it in A$/USD" or "don't mention Pro".
 
-3. **Still open (since 13 Nov): re-capture the sorter screens with your real export.** (10 min)
-   Why: `engine/screens/` is still the 16 Nov capture showing "worth doing / need the video / be careful / Gated guides", so no reel can show the product's best moment: one save marked Do it.
-   Steps: run `node engine/capture/capture_site.js <site> <fonts> engine/screens <path to your saved_posts.html>` (or put the file where Sunday's writer can reach it). Optional: ask Claude to add a Watch it filter shot and a single-save-card shot (details in `drafts/2026-11-28/product-notes.md`).
+3. **Still open (since 28 Nov): fix the stats, and check Instagram's Account Status.** (5 min)
+   Why: 10 reels from 26–29 Nov are live on YouTube and TikTok but the stats skip them (they're marked `skipped`), so three styles can't be judged. Weeks are also compared at different ages, which made YouTube look like it collapsed (49 → 8) when most of that is age. And we still don't know whether Instagram is limiting the account (median ~7–11 views, but stories reach 100+).
+   Steps: (a) reply to Claude: **"yes, fix the stats"**: count a reel when any platform posted it, save each reel's views at 72 hours, add YouTube viewed-vs-swiped, and fix the >100% watched and 0-length glitches. (b) Instagram app → Settings → Account Status: tell Claude whether anything is flagged under recommendations.
 
-4. **Still open (since 11 Nov): connect Google Search Console.** (5 min)
-   Why: search is now our main way to strangers, and there are 6 blog posts (one more coming Sunday) whose traffic nobody can see.
+4. **Still open (since 7 Nov): profile, link and pins.** (8 min)
+   Why: 0 followers and 0 TikTok profile views: people who like a reel have nowhere obvious to go.
+   Steps: YouTube Studio → Customisation → Basic info: paste the channel description and add `savesortai.com/#try` (both in `drafts/2026-11-28/yt-channel.md`). Instagram → Edit profile: bio and link from `drafts/2026-11-21/site-copy.md`. Pin `gym-at-6` ("How to find a saved workout fast") and `nice-rental` on Instagram and TikTok, plus Ep 1.
+
+5. **Still open (since 11 Nov): connect Google Search Console.** (5 min)
+   Why: there are 7 blog posts (an 8th comes Sunday, on saved workout reels) and nobody can see whether anyone finds them.
    Steps: search.google.com/search-console → Add property → Domain `savesortai.com` → add the TXT record at your domain host → Verify → Sitemaps → submit `sitemap.xml`.
 
-5. **New, most urgent: get Instagram posting again, without a flood of old reels.** (5 min)
-   Why: every Instagram run since 26 Nov 03:00 fails at `sudo apt-get install ffmpeg` (404s on the new ubuntu-26.04 runner, because the package list is never updated). 8 reels from 26–28 Nov went to YouTube/TikTok only. Fix just the install and the poster will post all 8 backed-up reels oldest-first, one per run, up to 6 a day (AGENT.md allows 3). Separately, Instagram reach fell 75% from 20 Nov in every slot and style, and the stats skip those 8 reels.
-   Steps: (a) reply to Claude: **"yes, fix the poster and the stats"**. That means: add `sudo apt-get update` before the install; give Instagram the same 3-day lateness cap YouTube has, so the stale 26–28 Nov reels are skipped on Instagram (they're already on YouTube/TikTok); count a reel in the stats when any platform posted it; add YouTube watch time. Exact change in `drafts/2026-11-28/poster-fix.md`. (b) In the Instagram app: Settings → Account Status. Note whether anything is flagged under recommendations and tell Claude what it says.
-
 **When you have time (not this week):**
-- Set the repo variable `TIKTOK_SOUND=off` (1 min). Every TikTok post 24–28 Nov had someone else's trending track attached at volume 0 ("Self Aware", "Time Back"...), against "everything ours".
-- Post one community answer (privacy question) from `drafts/2026-11-28/community.md`: find a real, recent thread first and follow that community's rules.
-- Paste the text of real comments and DMs into a note each week. Both best reels got 0 comments; the team still has no real viewer words.
-- Tracking idea (your call): count page loads, sample loads and finished sorts on our own Worker, no third-party script (`drafts/2026-11-28/product-notes.md`).
-- The niche accounts: create gym / kitchen / hype check on IG, TikTok and YouTube and connect the Upload-Post profiles `savesort-gym`, `savesort-kitchen`, `savesort-hypecheck`.
-- Older notes (3am slot, Ep 2 title, YouTube Series) are still in `drafts/2026-11-21/`.
+- Set the repo variable `TIKTOK_SOUND=off` (1 min): TikTok posts attach other people's trending tracks.
+- AI reels: change "GTA 6 style" in `content/lessons.md` and your prompts to "3D game-engine render", with no GTA-like HUD, logo or font (a look isn't copyrightable, but naming the game invites lookalike trouble). Keep AI labels on. `nice-rental` ran 18.6 s, under your 30 s rule.
+- Before the niche accounts connect: `poster/post_niche.py` sends `auto_add_music=true` and turns the AI label off on slideshows. Check music rights and the label.
+- Sorter topics: there's no topic for recipes, travel, gifts or home, and "workout" or "budget" alone don't match. The piles our reels talk about land in "Everything else". Ideas in `drafts/2026-12-05/product-notes.md`.
+- TikTok captions get "How many saved reels have you got? 👇" added automatically: a comment ask that gives the viewer nothing (your 1 Nov rule). Your call to remove it.
+- Clock sound: `engine/build.py` only ticks on `stat` scenes, so "Clock's ticking" plays with no tick. Optional: add a tick to clock title cards.
+- Post the community answer (`drafts/2026-11-28/community.md`) and, if you like it, the creator note in `drafts/2026-12-05/outreach.md`. Both you send yourself.
+- Paste real comments and DMs into a note each week: the team still has no real viewer words.
