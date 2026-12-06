@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-07-3-unsave-gone",
+  "post_at": "2026-12-07T19:30:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Verbatim Question",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "UNSAVE IT. GONE?"
+  },
+  "yt_title": "What happens when you unsave a post on Instagram",
+  "yt_description": "Unsaving takes it out of your Saved. The reel itself stays up on Instagram, and the creator can't tell you saved it.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #instagramtips #unsave",
+  "caption": "You unsave a reel. Is it gone forever?\n\nUnsaving takes it out of your Saved. The reel itself stays up on Instagram, and the creator can't tell you saved it.\n\nSo check what's worth keeping before you unsave.\n\nSort yours before you unsave, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #unsave #howto #savesort",
+  "tiktok_caption": "You unsave a reel. Is it gone forever?\n\nUnsaving takes it out of your Saved. The reel itself stays up on Instagram, and the creator can't tell you saved it.\n\nSo check what's worth keeping before you unsave.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #unsave #howto #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Unsave it.\n*Gone forever?*",
+      "vo": "You unsave 200 saved reels. Gone forever?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Gone from Saved.\n*Deleted?*",
+      "vo": "It vanishes from your saved reels. But is it actually deleted?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SORT FIRST",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "First, see the pile. SaveSort sorts every save by topic.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Unsaved.\n*Step 1 done.*",
+      "vo": "Unsave it, and it leaves your Saved tab. That's all it does.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "Deleted?\n*No. Still up.*",
+      "vo": "Gone forever? No. The reel stays up. You just lose it.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "They can't tell.\n*Secret's safe.*",
+      "vo": "And the creator can't see who saved it. Your 2am secret's safe.",
+      "mood": "smug"
+    },
+    {
+      "type": "talk",
+      "text": "Unsaving to\n*feel lighter?*",
+      "vo": "Unsaving to feel lighter? You might bin the good ones too.",
+      "mood": "shocked"
+    },
+    {
+      "type": "talk",
+      "text": "Unsaved one\n*by mistake?*",
+      "vo": "Unsaved the wrong one? It's not gone. Here's how back.",
+      "mood": "shocked"
+    },
+    {
+      "type": "title",
+      "text": "Their page.\n*Usually still there.*",
+      "vo": "Go to the creator's page. Unless they deleted it, it's still there.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "Keep the good ones.\n*Then unsave.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Keep the good ones before you unsave. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "how-to",
+  "ig_caption": "You unsave a reel. Is it gone forever?\n\nUnsaving takes it out of your Saved. The reel itself stays up on Instagram, and the creator can't tell you saved it.\n\nSo check what's worth keeping before you unsave.\n\nSort yours before you unsave, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #unsave #howto #savesort",
+  "cover_offset_ms": 3686,
+  "duration": 31.126,
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  }
+}

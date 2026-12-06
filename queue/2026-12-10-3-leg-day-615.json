@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-10-3-leg-day-615",
+  "post_at": "2026-12-10T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "story",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "5:50. WHICH LEG DAY?"
+  },
+  "yt_title": "How to find a leg day workout you saved",
+  "yt_description": "Sort your saves by topic, skip the smoothies, open Health & lifestyle.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #legday #workout",
+  "caption": "Leg day, 6:15 AM. 40 saved workouts. Which one?\n\nSort your saves by topic, skip the smoothies, open Health & lifestyle.\n\nSend this to the friend who saves 10 workouts a day and does none.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #legday #workout #instagramtips #savesort",
+  "tiktok_caption": "Leg day, 6:15 AM. 40 saved workouts. Which one?\n\nSort your saves by topic, skip the smoothies, open Health & lifestyle.\n\nSend this to the friend who saves 10 workouts a day and does none.\n\nFree at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #legday #workout #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Leg day.\n*6:15 AM.*",
+      "vo": "Leg day, 6:15. 40 saved workouts.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "It's 5:50.\n*Which one?*",
+      "vo": "It's 5:50. Which of your saved reels was leg day?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "5:55. Drop your saved reels in. Sorted in your browser.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "6:00.\n*Still scrolling.*",
+      "vo": "6:00. Still scrolling. A candle haul. Someone's wedding.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "That's not legs.\n*That's a wedding.*",
+      "vo": "That's not leg day. That's someone's wedding. Keep going.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "6:05. Every save sorted by topic. Not one grid.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Twist: half are\n*smoothies.*",
+      "vo": "Twist: half your workout saves are smoothies.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "So where's\n*leg day?*",
+      "vo": "So where's the actual leg day hiding?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "6:10.\n*One tap.*",
+      "vo": "6:10. Five minutes left. One tap.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "HEALTH & LIFESTYLE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LIFE.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Health and lifestyle. Your workouts. Pick one. Squat.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 904.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Find it\n*by 6:15.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find it by 6:15. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "gym",
+  "ig_caption": "Leg day, 6:15 AM. 40 saved workouts. Which one?\n\nSort your saves by topic, skip the smoothies, open Health & lifestyle.\n\nSend this to the friend who saves 10 workouts a day and does none.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #legday #workout #instagramtips #savesort",
+  "cover_offset_ms": 3441,
+  "duration": 31.609,
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  }
+}

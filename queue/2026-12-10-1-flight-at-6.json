@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-10-1-flight-at-6",
+  "post_at": "2026-12-10T03:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "stakes",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "FLIGHT AT 6. WHERE'S THE LIST?"
+  },
+  "yt_title": "Packing list reel saved somewhere? Find it fast",
+  "yt_description": "Sort your saves by topic and go through one sorted list, not the whole grid.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #packinglist #travel",
+  "caption": "Flight at 6 AM. The packing list is in your saves.\n\nSort your saves by topic and go through one sorted list, not the whole grid.\n\nFind the list before your flight, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #packinglist #travel #instagramtips #savesort",
+  "tiktok_caption": "Flight at 6 AM. The packing list is in your saves.\n\nSort your saves by topic and go through one sorted list, not the whole grid.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #packinglist #travel #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Flight at 6.\n*Packed?*",
+      "vo": "6 AM flight. Your packing list is lost.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "It's 11 PM.\n*Where's the list?*",
+      "vo": "It's 11 PM. Which of your saved reels was it?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves into SaveSort. Sorted in your browser.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "11:30.\n*Still scrolling.*",
+      "vo": "11:30. Still scrolling. A beach. A different beach.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "That's not packing.\n*That's a wish list.*",
+      "vo": "That's not a packing list. That's a wish list.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "11:40. Every save sorted by topic. Piles, not a grid.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "11:50.\n*Socks? Charger?*",
+      "vo": "11:50. Socks. Charger. Passport. Which reel said it?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Five minutes.\n*Then bed.*",
+      "vo": "Five minutes to find it. Then bed. Alarm's at 4.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "START HERE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "11:55. Everything else: 48 to check, not 156.",
+      "min": 3.8,
+      "payoff": true,
+      "highlights": [
+        {
+          "x": 60,
+          "y": 340,
+          "w": 660,
+          "h": 70,
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "line": "Packed\n*by midnight.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find the list before midnight. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "trips",
+  "ig_caption": "Flight at 6 AM. The packing list is in your saves.\n\nSort your saves by topic and go through one sorted list, not the whole grid.\n\nFind the list before your flight, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #packinglist #travel #instagramtips #savesort",
+  "cover_offset_ms": 3132,
+  "duration": 30.833,
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  }
+}

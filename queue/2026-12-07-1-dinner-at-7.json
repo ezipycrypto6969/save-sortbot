@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-07-1-dinner-at-7",
+  "post_at": "2026-12-07T03:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "stakes",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 81.4,
+  "fx": {
+    "hook": "DINNER AT 7. WHICH RECIPE?"
+  },
+  "yt_title": "Where is that recipe reel I saved",
+  "yt_description": "Sort every save by topic, then go through one sorted list instead of an endless grid.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #recipes #dinnerideas",
+  "caption": "Dinner at 7. The recipe's somewhere in your saved reels.\n\nSort every save by topic, then go through one sorted list instead of an endless grid.\n\nFind dinner faster, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #recipes #dinnerideas #instagramtips #savesort",
+  "tiktok_caption": "Dinner at 7. The recipe's somewhere in your saved reels.\n\nSort every save by topic, then go through one sorted list instead of an endless grid.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #recipes #dinnerideas #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Dinner's in here.\n*Somewhere.*",
+      "vo": "Dinner at 7. It's in your saved reels.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "It's 6:30.\n*Which recipe?*",
+      "vo": "It's 6:30. Which saved recipe was it? Think fast.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "ALL SORTED",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "SaveSort sorts every save by topic. Our sample: all 156.",
+      "min": 3.8,
+      "highlights": [
+        {
+          "x": 60,
+          "y": 266,
+          "w": 660,
+          "h": 60,
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "text": "6:40.\n*Still scrolling.*",
+      "vo": "6:40. Still scrolling. A dog. A gym bro. Another dog.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "That's not dinner.\n*That's a retriever.*",
+      "vo": "That's not dinner. That's a golden retriever. Keep going.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "6:45.\n*Piles, not a grid.*",
+      "vo": "6:45. Workouts, money, mindset: each in its own pile.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "How? Download your Instagram data. Drop the zip in.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "6:50.\n*One list.*",
+      "vo": "6:50. One sorted list, not one endless grid.",
+      "bg": "paper"
+    },
+    {
+      "type": "screen",
+      "label": "START HERE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "6:55. Not in a topic? Everything else. Pasta's in reach.",
+      "min": 3.8,
+      "payoff": true,
+      "highlights": [
+        {
+          "x": 60,
+          "y": 340,
+          "w": 660,
+          "h": 70,
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "line": "Dinner\n*by 7.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find dinner by 7. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "kitchen",
+  "test": "result-first",
+  "ig_caption": "Dinner at 7. The recipe's somewhere in your saved reels.\n\nSort every save by topic, then go through one sorted list instead of an endless grid.\n\nFind dinner faster, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #recipes #dinnerideas #instagramtips #savesort",
+  "cover_offset_ms": 2992,
+  "duration": 31.929,
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  }
+}

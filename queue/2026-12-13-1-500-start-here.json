@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-13-1-500-start-here",
+  "post_at": "2026-12-13T03:00:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "stakes",
+  "opening": "concrete",
+  "hook_formula": "If This, Then Watch",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "500 SAVES. START HERE."
+  },
+  "yt_title": "How to start sorting hundreds of saved reels",
+  "yt_description": "1. Sort the whole pile by topic.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #declutter #organization",
+  "caption": "500 saves and no idea where to start? Start here.\n\n1. Sort the whole pile by topic.\n2. Leave the biggest pile for last.\n3. Start with the pile that has a deadline.\n\nFind your deadline pile, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #declutter #organization #instagramtips #savesort",
+  "tiktok_caption": "500 saves and no idea where to start? Start here.\n\n1. Sort the whole pile by topic.\n2. Leave the biggest pile for last.\n3. Start with the pile that has a deadline.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #declutter #organization #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "500 saves.\n*Start here.*",
+      "vo": "500 saved reels? Sunday night. 3 steps.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Step 3\n*is the trick.*",
+      "vo": "Okay. Let's see the damage. Step 3 is the trick.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Step 1. Drop your saves into SaveSort. It sorts them all.",
+      "min": 3.6
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Step 2. Read the piles. Don't start at the top. Seriously.",
+      "min": 3.8
+    },
+    {
+      "type": "talk",
+      "text": "Biggest pile?\n*Save it for last.*",
+      "vo": "Everything else, 48? Save it for last. Ironically.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "Step 3:\n*the deadline pile.*",
+      "vo": "Step 3. Start with the pile that has a deadline.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "Christmas in 12 days.\n*Money first.*",
+      "vo": "Christmas in 12 days? Then the money pile goes first.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "The rest\n*can wait.*",
+      "vo": "Workouts can wait till January. They always do.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "MONEY & FINANCE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MONEY.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Money and finance. 4 saves. Done before Monday.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 1168.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Deadline pile\n*first.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your deadline pile. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "500 saves and no idea where to start? Start here.\n\n1. Sort the whole pile by topic.\n2. Leave the biggest pile for last.\n3. Start with the pile that has a deadline.\n\nFind your deadline pile, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #declutter #organization #instagramtips #savesort",
+  "cover_offset_ms": 3726,
+  "duration": 30.024,
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  }
+}

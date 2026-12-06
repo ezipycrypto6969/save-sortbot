@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-12-1-screenshot-or-save",
+  "post_at": "2026-12-12T03:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "Head To Head",
+  "hook_score": 77.8,
+  "fx": {
+    "hook": "SCREENSHOT OR SAVE?"
+  },
+  "yt_title": "Should you screenshot or save reels",
+  "yt_description": "Screenshots get lost in your camera roll. Saves pile up in one grid. Sorting the pile by topic is what makes them findable.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #screenshots #instagramtips",
+  "caption": "Screenshot or save? Neither gets used.\n\nScreenshots get lost in your camera roll. Saves pile up in one grid. Sorting the pile by topic is what makes them findable.\n\nSort your saves, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #screenshots #instagramtips #productivity #savesort",
+  "tiktok_caption": "Screenshot or save? Neither gets used.\n\nScreenshots get lost in your camera roll. Saves pile up in one grid. Sorting the pile by topic is what makes them findable.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #screenshots #instagramtips #productivity #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Screenshot\n*or save?*",
+      "vo": "Screenshot or save? You lose both.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Screenshots?\n*Lost in dog pics.*",
+      "vo": "Screenshots hide behind 4,000 dog photos. Saved reels? One grid.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Saved reels can be sorted. Drop yours into SaveSort.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Saved reels:\n*one endless grid.*",
+      "vo": "Saved reels, unsorted? One endless grid. Newest on top.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Both piles.\n*Never opened.*",
+      "vo": "Both piles have one thing in common. Never opened. Ever.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Sorted, the pile turns into topics. Every save at once.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "It's not how you save.\n*It's sorting.*",
+      "vo": "It's not how you save. It's whether you sort.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Sorted?\n*Findable.*",
+      "vo": "Sorted, you can find it. Grid, you can't.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "ECOMMERCE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-ECOM.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Saved reels win. Sorted into topics. Screenshots can't do that.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 992.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Make them\n*findable.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find any saved reel by topic. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "Screenshot or save? Neither gets used.\n\nScreenshots get lost in your camera roll. Saves pile up in one grid. Sorting the pile by topic is what makes them findable.\n\nSort your saves, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #screenshots #instagramtips #productivity #savesort",
+  "cover_offset_ms": 2747,
+  "duration": 30.618,
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  }
+}

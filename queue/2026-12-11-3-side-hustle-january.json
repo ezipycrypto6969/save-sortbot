@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-11-3-side-hustle-january",
+  "post_at": "2026-12-11T19:30:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "SIDE HUSTLE BY JANUARY?"
+  },
+  "yt_title": "How to sort side hustle reels you saved",
+  "yt_description": "Sort your saves by topic, open Business & side hustles, and read the labels first: Skip it means hype, Locked means comment-for-the-guide.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #sidehustle #newyeargoals",
+  "caption": "Side hustle by January? The ideas are in your saves.\n\nSort your saves by topic, open Business & side hustles, and read the labels first: Skip it means hype, Locked means comment-for-the-guide.\n\nSort the hype from the real, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #sidehustle #newyeargoals #instagramtips #savesort",
+  "tiktok_caption": "Side hustle by January? The ideas are in your saves.\n\nSort your saves by topic, open Business & side hustles, and read the labels first: Skip it means hype, Locked means comment-for-the-guide.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #sidehustle #newyeargoals #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Side hustle\n*by January?*",
+      "vo": "Side hustle by January? Check your saved reels.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Saved at 2 AM.\n*Every one.*",
+      "vo": "Saved at 2 AM. Every single one of them.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "SaveSort sorts every save by topic. Here's the pile.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Course. Course.\n*Course.*",
+      "vo": "Course. Course. Another course. Then a webinar. Then a course.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "A webinar.\n*At 2 AM.*",
+      "vo": "A webinar. At 2 AM. Very ambitious of you.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Getting your pile in: download your data, drop the zip.",
+      "min": 3.6
+    },
+    {
+      "type": "stat",
+      "value": 10,
+      "label": "Skip it, of 156",
+      "color": "warn",
+      "vo": "Our sample: 10 got Skip it. Hype.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "22 Locked.\n*Comment bait.*",
+      "vo": "22 got Locked. Comment for the guide, get a DM.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SIDE HUSTLES",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-BIZ.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Tap Business and side hustles. 9 saves. Read the labels first.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 816.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Sort the hype\n*first.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort the hype from the real. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "money",
+  "test": "result-first",
+  "ig_caption": "Side hustle by January? The ideas are in your saves.\n\nSort your saves by topic, open Business & side hustles, and read the labels first: Skip it means hype, Locked means comment-for-the-guide.\n\nSort the hype from the real, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #sidehustle #newyeargoals #instagramtips #savesort",
+  "cover_offset_ms": 3549,
+  "duration": 30.529,
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  }
+}

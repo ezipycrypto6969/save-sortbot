@@ -15,7 +15,7 @@ Per the 7 Nov brief (D2: the backlog is all AI/money). Each is a "lost saved ree
 - The money tip you saved in January (Money & finance topic, 4 saves; no advice, just finding it) [used 2026-11-15]
 - The side hustle idea you saved at 2am (Business & side hustles topic; be careful flags the hype) [used 2026-11-15]
 - The travel spot you saved for "one day" (no travel topic: show sorted by topic only) [used 2026-11-15]
-- The cleaning hack you saved and never tried (no topic claim; worth doing tab)
+- The cleaning hack you saved and never tried (no topic claim; worth doing tab) [used 2026-12-09]
 - The morning routines you saved and never did (Mindset & motivation topic) [used 2026-12-04]
 - The AI apps you saved and never opened (AI & tools topic, 33 in our sample) [used 2026-12-04]
 - New year, same saved tab: sort before January (seasonal, late Dec) [used 2026-11-23]
@@ -34,6 +34,24 @@ Each answers one real question about Instagram saves. Only use an answer you can
 - Do saves move to a new phone? (they're on your account; find a citable source first)
 - Can you share a collection with a friend? (collaborative collections; help.instagram.com/iphone-app/3129045784070725)
 - Does the creator get notified when you save? (no; creators see a count only)
+
+## Beat-the-clock moments and saves questions (added 6 Dec 2026)
+Everyday moments with a time on screen (clock-story shape, `2026-12-03-3-gym-at-6`), plus questions checked against Instagram's own pages. Never show a topic that doesn't exist (no Recipes, Gifts, Travel, Home, Kids topic).
+- What happens when you unsave a post? (leaves Saved; reel stays up; creator can't tell you saved it: help.instagram.com/1744643532522513) [used 2026-12-07]
+- Liked it or saved it? (likes: Your activity, 300 most recent: help.instagram.com/367550509992787) [used 2026-12-11]
+- Myth: collections sort themselves (you add each post yourself) [used 2026-12-10]
+- Screenshot or save? (neither gets used; sorting does) [used 2026-12-12]
+- Help a parent sort their saves over the holidays [used 2026-12-13]
+- Start with the pile that has a deadline (biggest pile last) [used 2026-12-13]
+- Your year, month by month, in saved reels (recap format, funny-ad) [used 2026-12-09]
+- Bus in 10 minutes: one saved reel you can actually do on the bus (Learning topic, 12)
+- Lunch break at 1: 30 minutes, one Do it save (stat 30 of 156)
+- Boxing Day, 2 PM: the leftover-food reel you saved (no recipe topic; one sorted list)
+- New Year's Eve, 11:40 PM: the resolution reels you saved last year (Mindset & motivation, 12)
+- Back to work Monday: the productivity saves from January (Learning topic)
+- Phone on 3%: find the one reel before it dies (clock = battery %, not time)
+- Who can see what you saved? Only you (help.instagram.com/1744643532522513); good real-question repeat in late Dec with a new angle
+- Your 2am saves vs your 9am saves (Business & side hustles vs Health & lifestyle; joke on the viewer's pile)
 
 ## 000 · AI & tools · breakdown
 **Claim in the reel:** Harvey: a free, open-source Claude Code agent that finds leads (via OpenStreetMap), scores them, drafts personalised cold emails and runs your sales pipeline. Every email waits for your approval.

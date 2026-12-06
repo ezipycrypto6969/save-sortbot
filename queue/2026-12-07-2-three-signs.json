@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-07-2-three-signs",
+  "post_at": "2026-12-07T07:00:00+08:00",
+  "format": "countdown",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "exp-signs",
+  "cta": "link",
+  "hook_type": "countdown",
+  "opening": "concrete",
+  "hook_formula": "Numbered With A Favourite",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "3 SIGNS. COUNT YOURS."
+  },
+  "yt_title": "Signs your saved tab is out of control",
+  "yt_description": "1. You save to watch later. 2. Recipes sit next to crypto tips. 3. You can't find the one you need. The fix: sort the whole pile by topic.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #organization #instagramtips",
+  "caption": "3 signs your saved reels are a junk drawer. Count yours.\n\n1. You save to watch later. 2. Recipes sit next to crypto tips. 3. You can't find the one you need. The fix: sort the whole pile by topic.\n\nGet your count to zero, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #organization #instagramtips #declutter #savesort",
+  "tiktok_caption": "3 signs your saved reels are a junk drawer. Count yours.\n\n1. You save to watch later. 2. Recipes sit next to crypto tips. 3. You can't find the one you need. The fix: sort the whole pile by topic.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #organization #instagramtips #declutter #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "3 signs.\n*Count yours.*",
+      "vo": "Your saved reels. 3 signs. Count yours.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Number 1\n*hurts most.*",
+      "vo": "Keep score on your fingers. Number 1 hurts most.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "THE FIX",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "First, the fix. A pile SaveSort sorted by topic. 156 saves.",
+      "min": 3.8
+    },
+    {
+      "type": "count",
+      "n": 3,
+      "label": "You save it\n*for later*",
+      "mascot": {
+        "pos": "tr",
+        "mood": "suspicious"
+      },
+      "vo": "Number 3. You save reels to watch later. Later never comes."
+    },
+    {
+      "type": "talk",
+      "text": "Later called\n*in sick.*",
+      "vo": "Later called in sick. Again. Third week running.",
+      "mood": "smug"
+    },
+    {
+      "type": "count",
+      "n": 2,
+      "label": "Recipes next to\n*crypto tips*",
+      "mascot": {
+        "pos": "tr",
+        "mood": "suspicious"
+      },
+      "vo": "Number 2. Your recipes sit between crypto tips and a dog."
+    },
+    {
+      "type": "count",
+      "n": 1,
+      "label": "You can't find\n*the one you need*",
+      "mascot": {
+        "pos": "tr",
+        "mood": "suspicious"
+      },
+      "vo": "Number 1. You need one reel. You scroll for ten minutes."
+    },
+    {
+      "type": "talk",
+      "text": "3 out of 3?\n*You're cooked.*",
+      "vo": "3 out of 3? You're cooked. Very normal, though.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "TECH & PRIVACY",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-TECH.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Number 1, fixed: drop the zip, tap a topic. 7, not 156.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 1080.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Find the one\n*you need.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Get to the one you need. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "3 signs your saved reels are a junk drawer. Count yours.\n\n1. You save to watch later. 2. Recipes sit next to crypto tips. 3. You can't find the one you need. The fix: sort the whole pile by topic.\n\nGet your count to zero, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #organization #instagramtips #declutter #savesort",
+  "cover_offset_ms": 3139,
+  "duration": 30.482,
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  }
+}

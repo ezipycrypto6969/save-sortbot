@@ -1,0 +1,117 @@
+{
+  "id": "2026-12-09-2-month-by-month",
+  "post_at": "2026-12-09T07:00:00+08:00",
+  "format": "funny-ad",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "funny-ad",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "Time Collapse",
+  "hook_score": 77.8,
+  "fx": {
+    "hook": "YOUR 2026 IN SAVES"
+  },
+  "yt_title": "How to go through a year of saved reels",
+  "yt_description": "January workouts. March recipes. A 2am side hustle in July. Sort the whole year by topic and find the ones worth doing.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #2026recap #relatable",
+  "caption": "Your 2026, month by month. In saved reels.\n\nJanuary workouts. March recipes. A 2am side hustle in July. Sort the whole year by topic and find the ones worth doing.\n\nSort your year, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #2026recap #relatable #instagramtips #savesort",
+  "tiktok_caption": "Your 2026, month by month. In saved reels.\n\nJanuary workouts. March recipes. A 2am side hustle in July. Sort the whole year by topic and find the ones worth doing.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #2026recap #relatable #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "2026, month\n*by month.*",
+      "vo": "Your 2026, month by month. In saved reels.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "title",
+      "text": "January:\n*40 workouts.*",
+      "vo": "January. 40 workouts saved. Zero done.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "SaveSort sorts a year of saved reels by topic. Every one.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "March:\n*recipes. So many.*",
+      "vo": "March. Recipes. You were cooking every night. Allegedly.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Cooked: nothing.\n*Ordered: plenty.*",
+      "vo": "Cooked: nothing. Ordered: plenty. Every single week.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "July, 2 AM:\n*a side hustle.*",
+      "vo": "July, 2 AM. A side hustle. Very urgent at the time.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Not a side hustle.\n*A course.*",
+      "vo": "That's not a side hustle. That's a course.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "December:\n*this reel.*",
+      "vo": "December. You'll save this reel too. Classic. Very on brand.",
+      "bg": "paper"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "Our sample: 156 saves. 30 Do it. Start with those.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 3.6,
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "Your 2026.\n*Worth doing.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your Do it pile from 2026. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "Your 2026, month by month. In saved reels.\n\nJanuary workouts. March recipes. A 2am side hustle in July. Sort the whole year by topic and find the ones worth doing.\n\nSort your year, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #2026recap #relatable #instagramtips #savesort",
+  "cover_offset_ms": 4274,
+  "duration": 31.306,
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  }
+}

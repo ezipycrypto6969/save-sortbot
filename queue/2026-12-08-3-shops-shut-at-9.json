@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-08-3-shops-shut-at-9",
+  "post_at": "2026-12-08T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "story",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "8:20. WHICH BUDGET TIP?"
+  },
+  "yt_title": "How to find money tips you saved",
+  "yt_description": "Sort your saves by topic, skip the hype, open Money & finance.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #christmasbudget #moneytips",
+  "caption": "Shops shut at 9. 25 money tips saved. Which one?\n\nSort your saves by topic, skip the hype, open Money & finance.\n\nFind yours before the shops shut, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #christmasbudget #moneytips #instagramtips #savesort",
+  "tiktok_caption": "Shops shut at 9. 25 money tips saved. Which one?\n\nSort your saves by topic, skip the hype, open Money & finance.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #christmasbudget #moneytips #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Shops shut\n*at 9.*",
+      "vo": "Shops shut at 9. 25 saved money tips.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "It's 8:20.\n*Which one?*",
+      "vo": "It's 8:20. Which of your saved reels had the tip?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "8:25. Drop your saved reels in. Sorted in your browser.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "8:35.\n*Still scrolling.*",
+      "vo": "8:35. Still scrolling. A cat. A candle haul.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "That's not a budget.\n*That's a haul.*",
+      "vo": "That's not a budget. That's a haul. Keep going.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "8:45. Every save sorted by topic. Piles, not a grid.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Twist: half are\n*crypto hype.*",
+      "vo": "Twist: half your money saves are crypto hype.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Cap.\n*Skip it.*",
+      "vo": "Cap. Straight to Skip it. So where's the real tip?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "8:52.\n*One tap.*",
+      "vo": "8:52. Eight minutes left. One tap.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "MONEY & FINANCE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MONEY.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Money and finance. Skip it on the hype. Read the rest.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 1168.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Find it\n*by 9.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your budget tip by 9. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "money",
+  "ig_caption": "Shops shut at 9. 25 money tips saved. Which one?\n\nSort your saves by topic, skip the hype, open Money & finance.\n\nFind yours before the shops shut, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #christmasbudget #moneytips #instagramtips #savesort",
+  "cover_offset_ms": 3565,
+  "duration": 31.717,
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  }
+}

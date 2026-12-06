@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-13-2-mums-400-saves",
+  "post_at": "2026-12-13T07:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "MUM'S GOT 400 SAVES"
+  },
+  "yt_title": "How to help a parent sort their saved reels",
+  "yt_description": "Holiday job: sort hers by topic. It runs in the browser and nothing gets uploaded.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #holidays #familytime",
+  "caption": "Your mum has 400 saved reels too.\n\nHoliday job: sort hers by topic. It runs in the browser and nothing gets uploaded.\n\nSort hers over the holidays, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #holidays #familytime #instagramtips #savesort",
+  "tiktok_caption": "Your mum has 400 saved reels too.\n\nHoliday job: sort hers by topic. It runs in the browser and nothing gets uploaded.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #holidays #familytime #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Mum's got\n*400 saves.*",
+      "vo": "Your mum has 400 saved reels. Holidays now.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Gardens.\n*Dogs in hats.*",
+      "vo": "Recipes. Gardens. Dogs in tiny hats. All saved.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Holiday job: sit with her. Drop her saves into SaveSort.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "She asks you\n*to find one.*",
+      "vo": "Every visit, she asks you to find one reel. The same reel.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "20 minutes.\n*Every time.*",
+      "vo": "20 minutes of scrolling. Every single visit.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Sorted by topic, it's piles. Not one endless grid.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Nothing\n*uploaded.*",
+      "vo": "It runs in her browser. Nothing gets uploaded.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Best gift\n*this year.*",
+      "vo": "Lowkey the best gift you'll give this year.",
+      "mood": "happy"
+    },
+    {
+      "type": "screen",
+      "label": "HER PILES",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Her saves, in piles by topic. She taps. She finds it.",
+      "min": 3.8,
+      "highlights": [
+        {
+          "x": 60,
+          "y": 266,
+          "w": 660,
+          "h": 60,
+          "at": 0.35
+        }
+      ],
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "Sort hers\n*this holiday.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort hers over the holidays. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "Your mum has 400 saved reels too.\n\nHoliday job: sort hers by topic. It runs in the browser and nothing gets uploaded.\n\nSort hers over the holidays, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #holidays #familytime #instagramtips #savesort",
+  "cover_offset_ms": 3780,
+  "duration": 30.351,
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  }
+}

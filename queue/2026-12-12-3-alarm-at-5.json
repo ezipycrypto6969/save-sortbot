@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-12-3-alarm-at-5",
+  "post_at": "2026-12-12T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "story",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "4:50. WHICH SPEECH?"
+  },
+  "yt_title": "How to find motivation reels you saved",
+  "yt_description": "Sort your saves by topic, open Mindset & motivation, pick one.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #motivation #5amclub",
+  "caption": "Alarm at 5. 30 motivation reels saved. Which one gets you up?\n\nSort your saves by topic, open Mindset & motivation, pick one.\n\nFind yours before the alarm, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #motivation #5amclub #instagramtips #savesort",
+  "tiktok_caption": "Alarm at 5. 30 motivation reels saved. Which one gets you up?\n\nSort your saves by topic, open Mindset & motivation, pick one.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #motivation #5amclub #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Alarm at 5.\n*New you?*",
+      "vo": "Alarm at 5. 30 saved reels of motivation.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "It's 4:50.\n*Which speech?*",
+      "vo": "It's 4:50. Which saved speech gets you up?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "4:52. Drop your saved reels in. Snooze is loading.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "4:54.\n*Still scrolling.*",
+      "vo": "4:54. Still scrolling. A cold plunge. A rented yacht.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Not motivation.\n*A yacht.*",
+      "vo": "That's not motivation. That's a rented yacht.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "4:57. Every save sorted by topic. One pile each.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Twist: half are\n*the same speech.*",
+      "vo": "Twist: half of them are the same speech.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Same speech.\n*New sunrise.*",
+      "vo": "Same speech. Different sunrise. So which one's real?",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "4:59.\n*One tap.*",
+      "vo": "4:59. One minute. One tap.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "MINDSET",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MIND.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Mindset and motivation. Pick one. Alarm goes. Up.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 728.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Up\n*by 5.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find yours before 5. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "Alarm at 5. 30 motivation reels saved. Which one gets you up?\n\nSort your saves by topic, open Mindset & motivation, pick one.\n\nFind yours before the alarm, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #motivation #5amclub #instagramtips #savesort",
+  "cover_offset_ms": 3670,
+  "duration": 31.518,
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  }
+}

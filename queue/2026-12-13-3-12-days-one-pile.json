@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-13-3-12-days-one-pile",
+  "post_at": "2026-12-13T19:30:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "stakes",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "12 DAYS. ONE PILE."
+  },
+  "yt_title": "Best way to go through saved reels before Christmas",
+  "yt_description": "Sort your saves by topic, look for the Do it ones, do one a day. 12 days, 12 done.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #christmascountdown #productivity",
+  "caption": "12 days to Christmas. One pile of saved reels.\n\nSort your saves by topic, look for the Do it ones, do one a day. 12 days, 12 done.\n\nStart tonight, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #christmascountdown #productivity #instagramtips #savesort",
+  "tiktok_caption": "12 days to Christmas. One pile of saved reels.\n\nSort your saves by topic, look for the Do it ones, do one a day. 12 days, 12 done.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #christmascountdown #productivity #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "12 days.\n*One pile.*",
+      "vo": "12 days. One pile of saved reels. Tonight.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Sunday, 7:30.\n*Tonight.*",
+      "vo": "It's Sunday, 7:30 PM. One pile tonight. That's the whole plan.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        },
+        {
+          "shot": "topics.png",
+          "from": 0,
+          "t0": 0.45
+        }
+      ],
+      "drop": {
+        "at": 0.2,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves in. Sorted by topic. Pick tonight's pile.",
+      "min": 4.2
+    },
+    {
+      "type": "talk",
+      "text": "Not all of them.\n*The good ones.*",
+      "vo": "Not all of them. Even Santa works off a list.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "4 labels.\n*You want one.*",
+      "vo": "4 labels: Do it, Watch it, Skip it, Locked. You want one.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "Do it =\n*steps in the caption.*",
+      "vo": "Do it means the steps are right there in the caption.",
+      "bg": "paper"
+    },
+    {
+      "type": "talk",
+      "text": "Which ones\n*are worth it?*",
+      "vo": "So which saves are actually worth doing? Fewer than you think.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "One a day.\n*12 done.*",
+      "vo": "Do one a day. 12 days. 12 done by Christmas. Easy maths.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "Our sample: 30 Do it of 156. Plenty for 12.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 3.6,
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "12 days.\n*Go.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sorted. Now go do one. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "12 days to Christmas. One pile of saved reels.\n\nSort your saves by topic, look for the Do it ones, do one a day. 12 days, 12 done.\n\nStart tonight, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #christmascountdown #productivity #instagramtips #savesort",
+  "cover_offset_ms": 3375,
+  "duration": 30.992,
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  }
+}

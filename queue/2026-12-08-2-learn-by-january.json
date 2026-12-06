@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-08-2-learn-by-january",
+  "post_at": "2026-12-08T07:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "LEARN ONE THING BY JANUARY"
+  },
+  "yt_title": "How to find learning reels you saved",
+  "yt_description": "Sort your saves by topic, open Learning, pick one skill. Not three. One.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #learning #newyeargoals",
+  "caption": "Learn one thing by January? It's already in your saves.\n\nSort your saves by topic, open Learning, pick one skill. Not three. One.\n\nFind your one skill, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #learning #newyeargoals #instagramtips #savesort",
+  "tiktok_caption": "Learn one thing by January? It's already in your saves.\n\nSort your saves by topic, open Learning, pick one skill. Not three. One.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #learning #newyeargoals #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Learn it\n*by January?*",
+      "vo": "Learn it by January? Your saved reels know.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "24 days.\n*3 skills saved.*",
+      "vo": "24 days left. 3 skills in your saved reels.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Here's every save, sorted by topic. SaveSort did that.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Spanish? Excel?\n*Guitar?*",
+      "vo": "Spanish. Excel. Guitar. All saved in March. All still waiting.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Learned:\n*none.*",
+      "vo": "Learned so far: none. Saved so far: plenty. Very busy saving.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Getting yours in: download your Instagram data, drop the zip.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Pick one.\n*Just one.*",
+      "vo": "Pick one skill. Not three. One you'd actually use this month.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "title",
+      "text": "So where's\n*the pile?*",
+      "vo": "So where are all the learning reels hiding?",
+      "bg": "paper"
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Learning. 12 saves in our sample. Pick one tonight.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "One skill.\n*By January.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your one skill. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "test": "result-first",
+  "ig_caption": "Learn one thing by January? It's already in your saves.\n\nSort your saves by topic, open Learning, pick one skill. Not three. One.\n\nFind your one skill, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #learning #newyeargoals #instagramtips #savesort",
+  "cover_offset_ms": 3229,
+  "duration": 30.24,
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  }
+}

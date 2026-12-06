@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-11-1-liked-or-saved",
+  "post_at": "2026-12-11T03:00:00+08:00",
+  "format": "how-to",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "The Verbatim Question",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "LIKED IT OR SAVED IT?"
+  },
+  "yt_title": "How to see reels you liked on Instagram",
+  "yt_description": "Liked posts are in Your activity > Interactions > Likes, and it shows your 300 most recent.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #instagramtips #likedreels",
+  "caption": "That reel. Did you like it or save it?\n\nLiked posts are in Your activity > Interactions > Likes, and it shows your 300 most recent.\n\nSaved ones are in Saved. Sort those by topic and they're easy to find.\n\nSort what you saved, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #likedreels #howto #savesort",
+  "tiktok_caption": "That reel. Did you like it or save it?\n\nLiked posts are in Your activity > Interactions > Likes, and it shows your 300 most recent.\n\nSaved ones are in Saved. Sort those by topic and they're easy to find.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #likedreels #howto #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Liked it\n*or saved it?*",
+      "vo": "Liked it or saved it? Your 2 piles.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Two piles.\n*Two places.*",
+      "vo": "Different places. One has a limit nobody mentions.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Saved ones? SaveSort sorts them by topic. Like this.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Liked ones:\n*Your activity.*",
+      "vo": "Liked ones: Your activity, then Interactions, then Likes.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "The catch:\n*300 most recent.*",
+      "vo": "The catch: it shows your 300 most recent likes.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Liked it in July?\n*Long gone.*",
+      "vo": "Liked it back in July? Probably past the 300. Gone.",
+      "mood": "shocked"
+    },
+    {
+      "type": "title",
+      "text": "Want it later?\n*Save it.*",
+      "vo": "So if you want to find it later, save it.",
+      "bg": "paper"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Then drop your saves into SaveSort. Download, drop the zip.",
+      "min": 3.6
+    },
+    {
+      "type": "screen",
+      "label": "MARKETING & ADS",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-MKT.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Saved ones sit in piles by topic. Marketing and ads, 16.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 552.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Save it.\n*Sort it.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Never lose a reel you meant to keep. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "how-to",
+  "ig_caption": "That reel. Did you like it or save it?\n\nLiked posts are in Your activity > Interactions > Likes, and it shows your 300 most recent.\n\nSaved ones are in Saved. Sort those by topic and they're easy to find.\n\nSort what you saved, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramtips #likedreels #howto #savesort",
+  "cover_offset_ms": 2959,
+  "duration": 30.165,
+  "review": {
+    "avg": 8.13,
+    "rounds": 3
+  }
+}

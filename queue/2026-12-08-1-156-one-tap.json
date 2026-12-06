@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-08-1-156-one-tap",
+  "post_at": "2026-12-08T03:00:00+08:00",
+  "format": "before-after",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "exp-before-after",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "Before And After, On Screen",
+  "hook_score": 62.6,
+  "fx": {
+    "hook": "BEFORE. AFTER. ONE TAP."
+  },
+  "yt_title": "How to sort saved reels by topic",
+  "yt_description": "Before: one endless grid, newest on top. After: every save sorted by topic, labelled Do it, Watch it, Skip it or Locked.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #beforeandafter #organization",
+  "caption": "156 saved reels. One tap.\n\nBefore: one endless grid, newest on top. After: every save sorted by topic, labelled Do it, Watch it, Skip it or Locked.\n\nSee your own after, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #beforeandafter #organization #instagramtips #savesort",
+  "tiktok_caption": "156 saved reels. One tap.\n\nBefore: one endless grid, newest on top. After: every save sorted by topic, labelled Do it, Watch it, Skip it or Locked.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #beforeandafter #organization #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "156 saves.\n*One tap.*",
+      "vo": "156 saved reels. Sorted. Then one tap.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "title",
+      "text": "Before:\n*one endless grid.*",
+      "vo": "Before: one endless grid. Newest on top. No order.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "AFTER",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "After: SaveSort sorted every save by topic. All 156.",
+      "min": 3.8,
+      "highlights": [
+        {
+          "x": 60,
+          "y": 266,
+          "w": 660,
+          "h": 60,
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "type": "talk",
+      "text": "Same pile.\n*Now with addresses.*",
+      "vo": "Same 156. Same dog videos. Now they have addresses.",
+      "mood": "shocked"
+    },
+    {
+      "type": "title",
+      "text": "Before:\n*scroll, scroll, dog.*",
+      "vo": "Before: scroll, scroll, a dog, a dog, a smoothie.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "After: 30 got Do it. Actually worth your time.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "10 Skip it.\n*Straight in the bin.*",
+      "vo": "And 10 got Skip it. Hype. Straight in the bin.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "Drop the zip.\n*Tap a topic.*",
+      "vo": "How? Download your data, drop the zip. Then tap a topic.",
+      "bg": "paper"
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "One tap: Learning. 12, not 156. That's the after.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Before.\n*After. Free.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "See your own after. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "ig_caption": "156 saved reels. One tap.\n\nBefore: one endless grid, newest on top. After: every save sorted by topic, labelled Do it, Watch it, Skip it or Locked.\n\nSee your own after, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #beforeandafter #organization #instagramtips #savesort",
+  "cover_offset_ms": 4342,
+  "duration": 31.953,
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  }
+}

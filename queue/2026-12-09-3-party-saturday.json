@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-09-3-party-saturday",
+  "post_at": "2026-12-09T19:30:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "stakes",
+  "opening": "concrete",
+  "hook_formula": "The Deadline",
+  "hook_score": 100.0,
+  "fx": {
+    "hook": "PARTY SATURDAY. NO GIFT."
+  },
+  "yt_title": "Where did I save that gift idea",
+  "yt_description": "Sort your saves by topic and go through one sorted list instead of the endless grid.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #giftideas #christmasgifts",
+  "caption": "Party Saturday. No gift. The idea's in your saves.\n\nSort your saves by topic and go through one sorted list instead of the endless grid.\n\nFind the gift before Saturday, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #giftideas #christmasgifts #instagramtips #savesort",
+  "tiktok_caption": "Party Saturday. No gift. The idea's in your saves.\n\nSort your saves by topic and go through one sorted list instead of the endless grid.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #giftideas #christmasgifts #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Party Saturday.\n*No gift.*",
+      "vo": "Party Saturday. No gift. Check your saved reels.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Saved it\n*in October.*",
+      "vo": "You saved the perfect gift idea. In October.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Drop your saves into SaveSort. It sorts them by topic.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Friday.\n*Still scrolling.*",
+      "vo": "Friday. Still scrolling. A haircut. A hot take. A haircut again.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "That's not a gift.\n*That's a mullet.*",
+      "vo": "That's not a gift. That's a mullet tutorial.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Every save sorted by topic. One list, not a grid.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Friday, 9 PM.\n*Piles, not a grid.*",
+      "vo": "Friday, 9 PM. Your saves in piles now. Not one grid.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "So where\n*is it?*",
+      "vo": "So where's the gift? Party's tomorrow.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "START HERE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "No topic fits? Everything else. 48 to check, not 156.",
+      "min": 3.8,
+      "payoff": true,
+      "highlights": [
+        {
+          "x": 60,
+          "y": 340,
+          "w": 660,
+          "h": 70,
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "line": "Gift found.\n*By Saturday.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find the gift before Saturday. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "gifts",
+  "ig_caption": "Party Saturday. No gift. The idea's in your saves.\n\nSort your saves by topic and go through one sorted list instead of the endless grid.\n\nFind the gift before Saturday, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #giftideas #christmasgifts #instagramtips #savesort",
+  "cover_offset_ms": 3475,
+  "duration": 30.783,
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  }
+}

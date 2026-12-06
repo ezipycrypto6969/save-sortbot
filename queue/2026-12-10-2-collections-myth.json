@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-10-2-collections-myth",
+  "post_at": "2026-12-10T07:00:00+08:00",
+  "format": "myth-fact",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "exp-myth-fact",
+  "cta": "link",
+  "hook_type": "question",
+  "opening": "concrete",
+  "hook_formula": "Contrarian Flip",
+  "hook_score": 77.8,
+  "fx": {
+    "hook": "MYTH OR FACT?"
+  },
+  "yt_title": "Do Instagram collections organize saves automatically",
+  "yt_description": "Myth: Instagram files your saves into collections. Fact: you add each post to a collection yourself.\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #instagramcollections #instagramtips",
+  "caption": "Do collections sort your saved reels for you?\n\nMyth: Instagram files your saves into collections. Fact: you add each post to a collection yourself.\n\nSaveSort sorts the whole pile by topic at once.\n\nSkip the filing, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramcollections #instagramtips #mythbusting #savesort",
+  "tiktok_caption": "Do collections sort your saved reels for you?\n\nMyth: Instagram files your saves into collections. Fact: you add each post to a collection yourself.\n\nSaveSort sorts the whole pile by topic at once.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramcollections #instagramtips #mythbusting #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Collections sort\n*themselves?*",
+      "vo": "Do collections sort your 500 saved reels?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "title",
+      "text": "Myth:\n*it's automatic.*",
+      "vo": "The myth: Instagram files your saves into collections.",
+      "bg": "ink"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "This is sorted. SaveSort did every save, by topic.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "Fact:\n*you add each one.*",
+      "vo": "The fact: you add each post to a collection yourself.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "500 saves?\n*One by one?*",
+      "vo": "500 saves, one at a time? Your thumb quits first.",
+      "mood": "shocked"
+    },
+    {
+      "type": "talk",
+      "text": "Collections:\n*a second job.*",
+      "vo": "Collections aren't sorting. They're a second job. Unpaid.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "The fast way: download your data, drop the zip in.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Every save.\n*At once.*",
+      "vo": "SaveSort sorts every save at once. No filing.",
+      "bg": "paper"
+    },
+    {
+      "type": "screen",
+      "label": "AI & TOOLS",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-AI.png",
+          "from": 0,
+          "t0": 0.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "AI and tools: 33 saves, filed. No collection needed.",
+      "taps": [
+        {
+          "at": 0.2,
+          "x": 390,
+          "y": 464.3
+        }
+      ],
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Myth busted.\n*Saves sorted.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Skip 500 taps. Sort yours free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "how-to",
+  "ig_caption": "Do collections sort your saved reels for you?\n\nMyth: Instagram files your saves into collections. Fact: you add each post to a collection yourself.\n\nSaveSort sorts the whole pile by topic at once.\n\nSkip the filing, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #instagramcollections #instagramtips #mythbusting #savesort",
+  "cover_offset_ms": 3488,
+  "duration": 30.579,
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  }
+}

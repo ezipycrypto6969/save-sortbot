@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-11-2-worth-doing",
+  "post_at": "2026-12-11T07:00:00+08:00",
+  "format": "demo",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "cta": "link",
+  "hook_type": "bold-claim",
+  "opening": "concrete",
+  "hook_formula": "Contrarian Flip",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "HOW MANY ARE WORTH DOING?"
+  },
+  "yt_title": "How to tell which saved reels are worth doing",
+  "yt_description": "SaveSort sorts your saves by topic and labels them Do it, Watch it (the info is in the video), Skip it (hype) or Locked (comment-for-the-guide).\nFree, in your browser: savesortai.com\n\nDownload your Instagram data, tick only Saved, drop the zip into SaveSort.\nSorted in your browser, nothing uploaded.\n\n#Shorts #savedreels #productivity #instagramtips",
+  "caption": "Your saved reels. Worth doing? Most aren't.\n\nSaveSort sorts your saves by topic and labels them Do it, Watch it (the info is in the video), Skip it (hype) or Locked (comment-for-the-guide).\n\nFind your Do it list, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #productivity #instagramtips #worthit #savesort",
+  "tiktok_caption": "Your saved reels. Worth doing? Most aren't.\n\nSaveSort sorts your saves by topic and labels them Do it, Watch it (the info is in the video), Skip it (hype) or Locked (comment-for-the-guide).\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #productivity #instagramtips #worthit #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Worth doing?\n*Most aren't.*",
+      "vo": "Your saved reels. Worth doing? Most aren't.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "4 labels.\n*One matters.*",
+      "vo": "Every save gets a label. Only one of them means do it.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "SaveSort sorts every save by topic. Then it labels them.",
+      "min": 3.8
+    },
+    {
+      "type": "title",
+      "text": "4 labels.\n*Do it. Watch it.*",
+      "vo": "Do it. Watch it. Skip it. Locked. Here's the catch.",
+      "bg": "ink"
+    },
+    {
+      "type": "title",
+      "text": "Watch it:\n*info's in the video.*",
+      "vo": "Watch it: the info's in the video. Grab popcorn.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "screen",
+      "label": "DROP THE ZIP IN",
+      "segs": [
+        {
+          "shot": "drop.png",
+          "from": 560
+        }
+      ],
+      "drop": {
+        "at": 0.25,
+        "x": 390,
+        "y": 1180
+      },
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Getting yours in: download your Instagram data, drop the zip.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "Locked?\n*A DM trap.*",
+      "vo": "Locked? That's not a guide. That's a DM trap. Classic.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "So how many\n*are worth it?*",
+      "vo": "So how many are actually worth your time? Real number coming.",
+      "bg": "paper"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "vo": "Our sample: 30 of 156. That's where you start. Tonight.",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "min": 3.6,
+      "payoff": true
+    },
+    {
+      "type": "end",
+      "line": "Find your\n*Do it list.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Find your own Do it list tonight. Free at savesortai.com."
+    }
+  ],
+  "campaign": "Beat the clock: 18 days to Christmas",
+  "niche": "general",
+  "test": "result-first",
+  "ig_caption": "Your saved reels. Worth doing? Most aren't.\n\nSaveSort sorts your saves by topic and labels them Do it, Watch it (the info is in the video), Skip it (hype) or Locked (comment-for-the-guide).\n\nFind your Do it list, free. Link in bio.\n\nSorty's voice is AI. Our sample report (156 saves) is real.\n\n#savedreels #productivity #instagramtips #worthit #savesort",
+  "cover_offset_ms": 2821,
+  "duration": 30.282,
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  }
+}
