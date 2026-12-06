@@ -2,7 +2,7 @@
   "id": "2026-12-06-3-one-pile-tonight",
   "post_at": "2026-12-06T19:30:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-11-29T15:09:58+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -150,5 +150,14 @@
     "rounds": 2
   },
   "cover_offset_ms": 3398,
-  "duration": 31.158
+  "duration": 31.158,
+  "posted_at": "2026-12-06T11:26:37+00:00",
+  "media_id": "18117858418845569",
+  "permalink": "https://www.instagram.com/reel/Dgmvj-TP-ho/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "18leiYoKfkg",
+    "url": "https://youtube.com/shorts/18leiYoKfkg",
+    "posted_at": "2026-12-06T11:26:39+00:00"
+  }
 }
