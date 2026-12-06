@@ -2,8 +2,8 @@
   "id": "2026-12-09-1-guests-saturday",
   "post_at": "2026-12-09T03:00:00+08:00",
   "format": "demo",
-  "status": "queued",
-  "check": "pending",
+  "status": "held",
+  "check": "failed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
   "speed": 1.22,
@@ -142,5 +142,9 @@
   "review": {
     "avg": 8.0,
     "rounds": 2
-  }
+  },
+  "checked_at": "2026-12-06T15:09:38+08:00",
+  "hold_reasons": [
+    "Scenes 7-8 (payoff): says cleaning/home hacks have no topic and land in 'Everything else' (48). The live sorter files captions containing 'cleaning' under Health & lifestyle and any 'hack…' word under Tech & privacy (site/public/app.js TOPICS), so the reel points viewers to the wrong pile: a false claim about how SaveSort works."
+  ]
 }
