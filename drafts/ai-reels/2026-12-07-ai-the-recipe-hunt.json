@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-07-ai-the-recipe-hunt",
+  "status": "script-approved",
+  "made_by": "n8n storyline bot (gemma4:12b + gemma4:12b)",
+  "created": "2026-12-07T12:40:36.195Z",
+  "review": {
+    "scores": {
+      "hook": 7,
+      "need_the_ending": 8,
+      "stakes_and_twist": 8,
+      "funny": 6,
+      "characters_and_dialogue": 8,
+      "savesort_fit": 9,
+      "send_to_a_mate": 7,
+      "filmable": 10
+    },
+    "avg": 7.9,
+    "min": 6,
+    "notes": [
+      "The 'QUEST FAILED' popup is great, but the transition to Sorty needs to be punchier. Make the Flatmate's 'blank face' reaction longer for a better comedic beat.",
+      "In Part B, Shot 2, ensure Sorty's 'It was under Watch it' line is delivered with maximum dry smugness to contrast the Flatmate's panic.",
+      "The HUD 'STRESS LEVEL: 99%' is a strong visual; ensure it flickers or shakes during the frantic scrolling in Part A.",
+      "The 'Watch it' folder highlight in the phone insert is the perfect way to show the 'Sort' feature without explaining it."
+    ],
+    "weakest": "funny",
+    "rounds": 3
+  },
+  "story": {
+    "title": "The Recipe Hunt",
+    "logline": "A flatmate panics while trying to find a saved recipe before the food burns, only for Sorty to save the day.",
+    "pov": "pov: you’re trying to cook dinner but you saved the recipe in a reel",
+    "characters": [
+      {
+        "name": "Sorty",
+        "look": "Humanoid with a blue bookmark-ribbon head piece, mask, and cape. PS2-era model.",
+        "voice": "Calm, deep, dry, smug male voice."
+      },
+      {
+        "name": "Flatmate",
+        "look": "Humanoid character in a messy apron.",
+        "voice": "Panicked, high-pitched."
+      }
+    ],
+    "parts": [
+      {
+        "part": "A",
+        "shots": [
+          {
+            "shot": "WIDE establishing: A messy kitchen with steam rising.",
+            "action": "Flatmate stands by a pot, looking stressed.",
+            "dialogue": [
+              {
+                "who": "Flatmate",
+                "line": "Where is that recipe?!"
+              }
+            ]
+          },
+          {
+            "shot": "Medium shot: Flatmate scrolling frantically on a glowing phone.",
+            "action": "Thumb moves at lightning speed.",
+            "dialogue": []
+          },
+          {
+            "shot": "Close up: A digital stove timer counting down.",
+            "action": "Numbers flickering rapidly.",
+            "dialogue": []
+          },
+          {
+            "shot": "Extreme close up: Flatmate's face.",
+            "action": "Eyes wide, sweating.",
+            "dialogue": [
+              {
+                "who": "Flatmate",
+                "line": "I'm going to burn it!"
+              }
+            ]
+          },
+          {
+            "shot": "Medium shot: A large 'QUEST FAILED' popup appears over the scene.",
+            "action": "Flatmate freezes in despair.",
+            "dialogue": []
+          },
+          {
+            "shot": "Close up: Phone screen showing SaveSort interface.",
+            "action": "Folders snap into categories.",
+            "dialogue": []
+          }
+        ]
+      },
+      {
+        "part": "B",
+        "shots": [
+          {
+            "shot": "WIDE establishing: The kitchen, now quiet.",
+            "action": "Sorty stands perfectly still behind Flatmate.",
+            "dialogue": []
+          },
+          {
+            "shot": "Medium shot: Sorty reaches out and takes the phone.",
+            "action": "Smooth, controlled movement.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "It was under Watch it."
+              }
+            ]
+          },
+          {
+            "shot": "Close up: Flatmate's blank face.",
+            "action": "Staring directly into the camera, deadpan.",
+            "dialogue": []
+          },
+          {
+            "shot": "Medium shot: The stove timer hits zero with a 'DING'.",
+            "action": "Smoke puffs from the pot.",
+            "dialogue": []
+          },
+          {
+            "shot": "Close up: Sorty's smug face.",
+            "action": "Unbothered expression.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "You're welcome. Now cook."
+              }
+            ]
+          },
+          {
+            "shot": "Wide shot: The kitchen scene.",
+            "action": "Sorty stands tall while Flatmate remains frozen.",
+            "dialogue": []
+          }
+        ]
+      }
+    ],
+    "hud": [
+      {
+        "start": "0s",
+        "end": "15s",
+        "text": "SAVED REELS: 156\nOPENED: 0"
+      },
+      {
+        "start": "7s",
+        "end": "15s",
+        "text": "STRESS LEVEL: 100%"
+      },
+      {
+        "start": "15s",
+        "end": "30s",
+        "text": "STOVE TIMER: 00:00"
+      }
+    ],
+    "popup": "QUEST FAILED",
+    "phone_insert": "The SaveSort interface with the 'Watch it' folder highlighted at 20s.",
+    "final_line": "Stop scrolling, start cooking.",
+    "cta": "Sort your saves at savesortai.com",
+    "caption": "Stop the scroll panic.\nOrganize your saves in seconds.\nSorty's voice is AI. The saves and numbers are real.",
+    "yt_title": "How to find your saved Instagram recipes fast"
+  },
+  "seedance_prompts": [
+    {
+      "part": "A",
+      "prompt": "Style: 3D game-engine render, GTA 6 style world, PS2-era character models, cinematic lighting, vertical 9:16, hard cuts between camera angles, no on-screen text, no logos.\nCast: Sorty: Humanoid with a blue bookmark-ribbon head piece, mask, and cape. PS2-era model.. Voice: Calm, deep, dry, smug male voice.. Flatmate: Humanoid character in a messy apron.. Voice: Panicked, high-pitched..\nShot 1 (0-2s), WIDE establishing: A messy kitchen with steam rising.. Flatmate stands by a pot, looking stressed.. Flatmate says: \"Where is that recipe?!\"\nShot 2 (2-4s), Medium shot: Flatmate scrolling frantically on a glowing phone.. Thumb moves at lightning speed.. \nShot 3 (4-6s), Close up: A digital stove timer counting down.. Numbers flickering rapidly.. \nShot 4 (6-8s), Extreme close up: Flatmate's face.. Eyes wide, sweating.. Flatmate says: \"I'm going to burn it!\"\nShot 5 (8-10s), Medium shot: A large 'QUEST FAILED' popup appears over the scene.. Flatmate freezes in despair.. \nShot 6 (10-12s), Close up: Phone screen showing SaveSort interface.. Folders snap into categories.. "
+    },
+    {
+      "part": "B",
+      "prompt": "Style: 3D game-engine render, GTA 6 style world, PS2-era character models, cinematic lighting, vertical 9:16, hard cuts between camera angles, no on-screen text, no logos.\nCast: Sorty: Humanoid with a blue bookmark-ribbon head piece, mask, and cape. PS2-era model.. Voice: Calm, deep, dry, smug male voice.. Flatmate: Humanoid character in a messy apron.. Voice: Panicked, high-pitched..\nShot 1 (0-2s), WIDE establishing: The kitchen, now quiet.. Sorty stands perfectly still behind Flatmate.. \nShot 2 (2-4s), Medium shot: Sorty reaches out and takes the phone.. Smooth, controlled movement.. Sorty says: \"It was under Watch it.\"\nShot 3 (4-6s), Close up: Flatmate's blank face.. Staring directly into the camera, deadpan.. \nShot 4 (6-8s), Medium shot: The stove timer hits zero with a 'DING'.. Smoke puffs from the pot.. \nShot 5 (8-10s), Close up: Sorty's smug face.. Unbothered expression.. Sorty says: \"You're welcome. Now cook.\"\nShot 6 (10-12s), Wide shot: The kitchen scene.. Sorty stands tall while Flatmate remains frozen.. "
+    }
+  ],
+  "clip_urls": [],
+  "edit_notes": "Join parts, subtitles, the HUD stats and popup from the script, real SaveSort phone insert, end card, owner track. Queue with check: pending. Higgsfield links can expire: download first."
+}
