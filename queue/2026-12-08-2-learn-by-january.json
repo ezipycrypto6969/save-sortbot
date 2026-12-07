@@ -2,7 +2,7 @@
   "id": "2026-12-08-2-learn-by-january",
   "post_at": "2026-12-08T07:00:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -146,5 +146,14 @@
     "avg": 8.13,
     "rounds": 2
   },
-  "checked_at": "2026-12-06T15:09:38+08:00"
+  "checked_at": "2026-12-06T15:09:38+08:00",
+  "posted_at": "2026-12-07T22:56:32+00:00",
+  "media_id": "18095436506230597",
+  "permalink": "https://www.instagram.com/reel/DgqjTa7BPhW/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "ejZ9_dHzZY4",
+    "url": "https://youtube.com/shorts/ejZ9_dHzZY4",
+    "posted_at": "2026-12-07T22:56:34+00:00"
+  }
 }
