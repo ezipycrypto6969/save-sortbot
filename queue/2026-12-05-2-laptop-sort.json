@@ -185,13 +185,13 @@
       "avg_watch_s": 3.5
     },
     "youtube": {
-      "views": 6,
+      "views": 10,
       "likes": 0,
       "comments": 0
     },
     "tiktok": {
       "views": 183,
-      "likes": 2,
+      "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 1,
@@ -200,8 +200,8 @@
       "avg_watch_s": 3.17,
       "full_watch_rate": 0.0044
     },
-    "total_views": 194,
-    "total_engagement": 3,
-    "updated": "2026-12-06T08:05:41+00:00"
+    "total_views": 198,
+    "total_engagement": 4,
+    "updated": "2026-12-07T08:52:33+00:00"
   }
 }

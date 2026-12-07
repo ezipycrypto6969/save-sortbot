@@ -159,5 +159,24 @@
     "video_id": "18leiYoKfkg",
     "url": "https://youtube.com/shorts/18leiYoKfkg",
     "posted_at": "2026-12-06T11:26:39+00:00"
+  },
+  "stats": {
+    "instagram": {
+      "views": 3,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 3.4
+    },
+    "youtube": {
+      "views": 9,
+      "likes": 0,
+      "comments": 0
+    },
+    "total_views": 12,
+    "total_engagement": 0,
+    "updated": "2026-12-07T08:52:33+00:00"
   }
 }
