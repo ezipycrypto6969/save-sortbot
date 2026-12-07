@@ -1,0 +1,300 @@
+{
+  "id": "2026-12-07-ai-the-prison-draft-under-the-romance-page",
+  "status": "clips-ready",
+  "made_by": "n8n storyline bot (gemma4:12b + gemma4:12b)",
+  "created": "2026-12-07T14:57:31.281Z",
+  "review": {
+    "scores": {
+      "hook": 8,
+      "need_the_ending": 7,
+      "story_arc": 8,
+      "aha_moment": 9,
+      "funny": 7,
+      "characters_and_dialogue": 8,
+      "cta_fits_story": 8,
+      "ending_lands": 8,
+      "history_true": 8,
+      "filmable": 9
+    },
+    "avg": 8,
+    "min": 7,
+    "notes": [
+      "Part A, shot 0:00: Strong hook with place/year/stakes. Consider making the stakes more explicit on-screen, like a parchment label reading ASIA ACCOUNT beside ROMANCE, so the audience instantly understands the sorting problem.",
+      "Part A, shot 0:13-0:15: Good cliffhanger image, but the line 'Where did my account go?' is slightly generic. Sharpen it to the historical stakes, e.g. 'That was Cathay.'",
+      "Part B, shot 0:02-0:05: Sorty’s action works well: he physically reveals the hidden draft and states the real title. This is the clearest AHA moment.",
+      "Part B, shot 0:05-0:08: The sorting action is very on-brand and pays off the premise. The labels are filmable and funny.",
+      "Part B, shot 0:11-0:13: 'Original manuscripts? Lost. About 150 copies are known.' matches the facts and gives the real consequence cleanly, but it may feel a little educational-dump. Consider making the romance writer react after the first line for more rhythm.",
+      "History truth: Mostly accurate. The script correctly uses Genoa prison, 1298, Franco-Venetian, Cathay, Manji, Khan’s court, the 1271-1295 travel span, lost originals, and about 150 known copies. The dramatized idea that romance pages physically bury the account is acceptable staging based on Rustichello adding romance style.",
+      "History truth caution: The line 'They'll call it Marvels of the World' is okay, but the facts also say it was originally known as Devisement du Monde / Description of the World. Since Part B later labels DESCRIPTION OF THE WORLD, this is covered.",
+      "Funny: 'My quill feels attacked' and 'World first. Velvet second.' are solid. The laugh requirement is met by the romance writer’s 'Ha!'",
+      "CTA: 'Stop letting your marvels gather dust' fits the story voice and avoids a sales pitch. Good final line.",
+      "Filmable: Very filmable in one location with three characters, clear props, clear period setting, and visible sorting action."
+    ],
+    "weakest": "The cliffhanger is visually clear but emotionally a little soft: the account sliding under a romance page is neat, but the viewer may not fully feel what is at risk until Part B explains it.",
+    "rounds": 3
+  },
+  "fact_check": {
+    "ok": true,
+    "claims": [
+      "Genoa, 1298.",
+      "Between 1298 and 1299 in Genoa, a romance writer wrote a Franco-Venetian travelogue from a Venetian explorer’s Asia accounts.",
+      "The original manuscripts are now lost.",
+      "Asia accounts became The Book of the Marvels of the World.",
+      "The traveler left Venice in 1271.",
+      "The traveler returned in 1295.",
+      "The journey took place to Cathay.",
+      "Manji was part of the account.",
+      "The Khan's court was part of the account.",
+      "Emperors, kings, dukes, and marquises are mentioned in the account.",
+      "Readers expected marvels.",
+      "About 150 copies are known."
+    ],
+    "unsupported": [],
+    "fixes": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+  },
+  "story": {
+    "title": "The Prison Draft Under the Romance Page",
+    "logline": "In a Genoa prison, a true Asia account starts getting swallowed by romance style until Sorty pulls the world back out of the pile.",
+    "hook_text": "Genoa, 1298: truth under romance?",
+    "characters": [
+      {
+        "name": "Sorty",
+        "look": "Jacked stylised humanoid with bright blue skin, black eye mask, black tee and cargos, red cape, and a big gold diamond SORTY chain.",
+        "voice": "Calm, cool, deep real male voice; unbothered, dry, slightly smug."
+      },
+      {
+        "name": "the traveler",
+        "look": "period costume: worn 13th-century prisoner tunic, travel-scarred boots, tired eyes, realistic human proportions and face.",
+        "voice": "Low, eager, careful with every memory."
+      },
+      {
+        "name": "the romance writer",
+        "look": "period costume: 13th-century wool prisoner tunic, ink-stained hands, quill tucked behind ear, realistic human proportions and face.",
+        "voice": "Quick, theatrical, amused, easily distracted by style."
+      }
+    ],
+    "parts": [
+      {
+        "part": "A",
+        "shots": [
+          {
+            "time": "0:00-0:02",
+            "shot": "WIDE establishing: high-detail 3D video game cutscene, vertical 9:16, Genoa prison cell, 1298, damp stone walls, straw, chains, candlelight, rough writing table.",
+            "action": "The traveler leans over fresh parchment as the romance writer prepares his quill. A romance page sits dangerously close.",
+            "dialogue": [
+              {
+                "who": "the traveler",
+                "line": "Cathay. Manji. The Khan's court."
+              },
+              {
+                "who": "the romance writer",
+                "line": "Careful. Romance eats everything."
+              }
+            ]
+          },
+          {
+            "time": "0:02-0:05",
+            "shot": "HARD CUT close-up on the traveler tracing a route through dust by candlelight.",
+            "action": "The romance writer writes fast, nearly knocking the travel draft into the romance pile.",
+            "dialogue": [
+              {
+                "who": "the traveler",
+                "line": "We left Venice in 1271."
+              },
+              {
+                "who": "the traveler",
+                "line": "Returned in 1295."
+              },
+              {
+                "who": "the romance writer",
+                "line": "That journey needs velvet."
+              }
+            ]
+          },
+          {
+            "time": "0:05-0:08",
+            "shot": "HARD CUT over-the-shoulder on flowing Franco-Venetian script filling the parchment.",
+            "action": "The traveler points to headings marked Cathay, Manji, and court.",
+            "dialogue": [
+              {
+                "who": "the romance writer",
+                "line": "Franco-Venetian gives it polish."
+              },
+              {
+                "who": "the traveler",
+                "line": "Do not polish away Asia."
+              }
+            ]
+          },
+          {
+            "time": "0:08-0:11",
+            "shot": "HARD CUT close-up on an older romance page beside the travel draft.",
+            "action": "The romance writer copies a grand opening onto the travel account.",
+            "dialogue": [
+              {
+                "who": "the romance writer",
+                "line": "Emperors, kings, dukes, marquises..."
+              },
+              {
+                "who": "the traveler",
+                "line": "That is your romance voice."
+              }
+            ]
+          },
+          {
+            "time": "0:11-0:13",
+            "shot": "HARD CUT medium two-shot, candle flickering between both prisoners.",
+            "action": "The romance writer grins and taps the growing stack of dramatic pages.",
+            "dialogue": [
+              {
+                "who": "the romance writer",
+                "line": "Readers expect marvels."
+              },
+              {
+                "who": "the traveler",
+                "line": "They also deserve the world."
+              }
+            ]
+          },
+          {
+            "time": "0:13-0:15",
+            "shot": "HARD CUT close-up on the table as the romance writer slides the travel draft under the romance page.",
+            "action": "The traveler reaches too late as the true account disappears beneath the flourish-filled parchment.",
+            "dialogue": [
+              {
+                "who": "the romance writer",
+                "line": "Ha! A million lies, they'll say."
+              },
+              {
+                "who": "the traveler",
+                "line": "Where did my account go?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "part": "B",
+        "shots": [
+          {
+            "time": "0:00-0:02",
+            "shot": "WIDE establishing: same Genoa prison cell, 1298, moonlight through bars, romance pages spread over the hidden travel draft.",
+            "action": "Sorty drops into frame beside the table, cape settling perfectly as both prisoners stare.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "Nobody buries Cathay on my watch."
+              },
+              {
+                "who": "the romance writer",
+                "line": "Blue jailer?"
+              }
+            ]
+          },
+          {
+            "time": "0:02-0:05",
+            "shot": "HARD CUT heroic low angle on Sorty lifting the romance page with two fingers.",
+            "action": "Sorty reveals the hidden travel draft underneath and slides it into candlelight.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "They'll call it Marvels of the World."
+              },
+              {
+                "who": "the traveler",
+                "line": "Then keep the world visible."
+              }
+            ]
+          },
+          {
+            "time": "0:05-0:08",
+            "shot": "HARD CUT overhead on the rough table.",
+            "action": "Sorty sorts the mess into clean stacks: TRAVELS, CATHAY, MANJI, KHAN'S COURT, and ROMANCE FLOURISHES.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "Travels here. Flourishes over there."
+              },
+              {
+                "who": "the romance writer",
+                "line": "My quill feels attacked."
+              }
+            ]
+          },
+          {
+            "time": "0:08-0:11",
+            "shot": "HARD CUT close-up on Sorty's blue hands tying the sorted pages into a leather folio labeled DESCRIPTION OF THE WORLD.",
+            "action": "Sorty flicks one dramatic romance sheet aside, but keeps the travel folio centered.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "World first. Velvet second."
+              },
+              {
+                "who": "the romance writer",
+                "line": "Ha! Reasonable, but rude."
+              }
+            ]
+          },
+          {
+            "time": "0:11-0:13",
+            "shot": "HARD CUT medium shot on Sorty stamping two table piles: LOST ORIGINALS and ABOUT 150 COPIES.",
+            "action": "Tiny parchment-copy icons fan out behind the sorted folio in a stylized burst.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "Original manuscripts? Lost."
+              },
+              {
+                "who": "Sorty",
+                "line": "About 150 copies are known."
+              }
+            ]
+          },
+          {
+            "time": "0:13-0:15",
+            "shot": "HARD CUT close-up on Sorty facing camera, gold SORTY chain catching candlelight.",
+            "action": "Sorty taps the recovered folio, then gives the viewer a calm, knowing look.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "Stop letting your marvels gather dust."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "history_note": "Between 1298 and 1299 in Genoa, a romance writer wrote a Franco-Venetian travelogue from a Venetian explorer’s Asia accounts, and the original manuscripts are now lost.",
+    "final_line": "Stop letting your marvels gather dust.",
+    "caption": "Genoa prison almost buried the world in style.\nBetween 1298 and 1299, Asia accounts became The Book of the Marvels of the World.\nsavesortai.com\nSorty’s voice is AI. The history is real.",
+    "yt_title": "The Travels of Marco Polo in Genoa Prison",
+    "source_url": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+  },
+  "seedance_prompts": [
+    {
+      "part": "A",
+      "prompt": "Style: high-detail 3D video game cutscene, realistic human proportions and faces, detailed skin and clothing textures, modern open-world city game look with a slightly retro console colour grade, cinematic lighting, vertical 9:16, hard cuts between camera angles. NOT blocky, NOT Roblox, NOT Minecraft, NOT Lego, NOT cartoon. No on-screen text, no logos.\nThe blue character in the reference image is Sorty: keep his look identical in every shot.\nCast: Sorty (must match the reference image exactly): a jacked stylised humanoid with bright cobalt-blue skin, a squared-off blue head, a solid black domino eye mask, a confident smirk, a fitted black t-shirt, black cargo trousers, white sneakers, a short red cape and a heavy iced-out gold chain with a diamond \"SORTY\" pendant. Voice: calm, cool, deep real male voice, dry. the traveler: period costume: worn 13th-century prisoner tunic, travel-scarred boots, tired eyes, realistic human proportions and face., realistic proportions. Voice: Low, eager, careful with every memory.. the romance writer: period costume: 13th-century wool prisoner tunic, ink-stained hands, quill tucked behind ear, realistic human proportions and face., realistic proportions. Voice: Quick, theatrical, amused, easily distracted by style..\nShot 1 (0-2s), WIDE establishing: high-detail 3D video game cutscene, vertical 9:16, Genoa prison cell, 1298, damp stone walls, straw, chains, candlelight, rough writing table.. The traveler leans over fresh parchment as the romance writer prepares his quill. A romance page sits dangerously close.. the traveler says: \"Cathay. Manji. The Khan's court.\" the romance writer says: \"Careful. Romance eats everything.\"\nShot 2 (2-4s), HARD CUT close-up on the traveler tracing a route through dust by candlelight.. The romance writer writes fast, nearly knocking the travel draft into the romance pile.. the traveler says: \"We left Venice in 1271.\" the traveler says: \"Returned in 1295.\" the romance writer says: \"That journey needs velvet.\"\nShot 3 (4-6s), HARD CUT over-the-shoulder on flowing Franco-Venetian script filling the parchment.. The traveler points to headings marked Cathay, Manji, and court.. the romance writer says: \"Franco-Venetian gives it polish.\" the traveler says: \"Do not polish away Asia.\"\nShot 4 (6-8s), HARD CUT close-up on an older romance page beside the travel draft.. The romance writer copies a grand opening onto the travel account.. the romance writer says: \"Emperors, kings, dukes, marquises...\" the traveler says: \"That is your romance voice.\"\nShot 5 (8-10s), HARD CUT medium two-shot, candle flickering between both prisoners.. The romance writer grins and taps the growing stack of dramatic pages.. the romance writer says: \"Readers expect marvels.\" the traveler says: \"They also deserve the world.\"\nShot 6 (10-12s), HARD CUT close-up on the table as the romance writer slides the travel draft under the romance page.. The traveler reaches too late as the true account disappears beneath the flourish-filled parchment.. the romance writer says: \"Ha! A million lies, they'll say.\" the traveler says: \"Where did my account go?\""
+    },
+    {
+      "part": "B",
+      "prompt": "Style: high-detail 3D video game cutscene, realistic human proportions and faces, detailed skin and clothing textures, modern open-world city game look with a slightly retro console colour grade, cinematic lighting, vertical 9:16, hard cuts between camera angles. NOT blocky, NOT Roblox, NOT Minecraft, NOT Lego, NOT cartoon. No on-screen text, no logos.\nThe blue character in the reference image is Sorty: keep his look identical in every shot.\nCast: Sorty (must match the reference image exactly): a jacked stylised humanoid with bright cobalt-blue skin, a squared-off blue head, a solid black domino eye mask, a confident smirk, a fitted black t-shirt, black cargo trousers, white sneakers, a short red cape and a heavy iced-out gold chain with a diamond \"SORTY\" pendant. Voice: calm, cool, deep real male voice, dry. the traveler: period costume: worn 13th-century prisoner tunic, travel-scarred boots, tired eyes, realistic human proportions and face., realistic proportions. Voice: Low, eager, careful with every memory.. the romance writer: period costume: 13th-century wool prisoner tunic, ink-stained hands, quill tucked behind ear, realistic human proportions and face., realistic proportions. Voice: Quick, theatrical, amused, easily distracted by style..\nShot 1 (0-2s), WIDE establishing: same Genoa prison cell, 1298, moonlight through bars, romance pages spread over the hidden travel draft.. Sorty drops into frame beside the table, cape settling perfectly as both prisoners stare.. Sorty says: \"Nobody buries Cathay on my watch.\" the romance writer says: \"Blue jailer?\"\nShot 2 (2-4s), HARD CUT heroic low angle on Sorty lifting the romance page with two fingers.. Sorty reveals the hidden travel draft underneath and slides it into candlelight.. Sorty says: \"They'll call it Marvels of the World.\" the traveler says: \"Then keep the world visible.\"\nShot 3 (4-6s), HARD CUT overhead on the rough table.. Sorty sorts the mess into clean stacks: TRAVELS, CATHAY, MANJI, KHAN'S COURT, and ROMANCE FLOURISHES.. Sorty says: \"Travels here. Flourishes over there.\" the romance writer says: \"My quill feels attacked.\"\nShot 4 (6-8s), HARD CUT close-up on Sorty's blue hands tying the sorted pages into a leather folio labeled DESCRIPTION OF THE WORLD.. Sorty flicks one dramatic romance sheet aside, but keeps the travel folio centered.. Sorty says: \"World first. Velvet second.\" the romance writer says: \"Ha! Reasonable, but rude.\"\nShot 5 (8-10s), HARD CUT medium shot on Sorty stamping two table piles: LOST ORIGINALS and ABOUT 150 COPIES.. Tiny parchment-copy icons fan out behind the sorted folio in a stylized burst.. Sorty says: \"Original manuscripts? Lost.\" Sorty says: \"About 150 copies are known.\"\nShot 6 (10-12s), HARD CUT close-up on Sorty facing camera, gold SORTY chain catching candlelight.. Sorty taps the recovered folio, then gives the viewer a calm, knowing look.. Sorty says: \"Stop letting your marvels gather dust.\""
+    }
+  ],
+  "clip_urls": [
+    {
+      "part": "A",
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/44f1b87f-798e-4116-810a-3329b3181fea/01a250fa-faf0-71b0-9b7f-94c138fe04c8/a2db3e3d-00e5-494b-a3d8-6dc0a4cf4fa4.mp4",
+      "request_id": "01a250fa-faf0-71b0-9b7f-94c138fe04c8",
+      "retried": false
+    },
+    {
+      "part": "B",
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/44f1b87f-798e-4116-810a-3329b3181fea/01a250fb-007f-713a-ae4c-f37e40504a81/1fd1536f-dc6c-4619-99f8-006790c70b3b.mp4",
+      "request_id": "01a250fb-007f-713a-ae4c-f37e40504a81",
+      "retried": false
+    }
+  ],
+  "edit_notes": "Join parts, subtitles, the HUD stats and popup from the script, real SaveSort phone insert, end card, owner track. Queue with check: pending. Higgsfield links can expire: download first."
+}
