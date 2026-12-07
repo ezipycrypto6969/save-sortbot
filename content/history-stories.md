@@ -22,3 +22,6 @@ A stranger who knows nothing about history watches once, half paying attention, 
 - **The judge must retell the story as a stranger first** (shown in the approval email) and list anything confusing before it scores. Anything confusing caps "stranger understands" at 6.
 - **Weak local pitches get redone.** If the best Ollama pitch scores under 7, the bot re-pitches once with the OpenAI writer.
 - History truth is unchanged: every claim must come from the Wikipedia facts; legends are labelled as legends or left out.
+
+## Make a video from an idea (owner, 8 Dec 2026)
+The owner types a video idea at http://localhost:5678/form/make-video (the n8n form on his PC). The bot researches that idea, writes and judges the script, and if the owner picked "No - make the video" and the script scores 8+ it goes straight to Higgsfield, the editor and the done email. Anything under 8, or "Yes - email me first", comes to the owner's inbox for approval. Stories are real events only: never the plot of a novel, film or game.
