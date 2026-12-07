@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-07-ai-the-pasta-quest",
+  "status": "clips-ready",
+  "made_by": "n8n storyline bot (gemma4:12b + gemma4:12b)",
+  "created": "2026-12-07T13:39:10.434Z",
+  "review": {
+    "scores": {
+      "hook": 7,
+      "need_the_ending": 8,
+      "stakes_and_twist": 7,
+      "funny": 6,
+      "characters_and_dialogue": 8,
+      "savesort_fit": 9,
+      "send_to_a_mate": 7,
+      "filmable": 10
+    },
+    "avg": 7.8,
+    "min": 6,
+    "notes": [
+      "The 'cereal' line is a bit cliché; make the Chef's reaction to Sorty's 'skipped pile' comment more of a physical 'game-over' slump.",
+      "The transition between Part A and B needs a harder cut to maintain the game-cut aesthetic.",
+      "Ensure the 'skipped pile' joke lands—it implies the Chef saved it but never intended to do it, which is a relatable 'save' behavior.",
+      "The HUD 'ENERGY' drop should sync perfectly with the 'QUEST FAILED' popup for maximum game-feel."
+    ],
+    "weakest": "funny",
+    "rounds": 3
+  },
+  "story": {
+    "title": "The Pasta Quest",
+    "logline": "A tired cook struggles to find a saved recipe in a messy feed until Sorty reveals the truth.",
+    "pov": "pov: trying to find that one pasta recipe at 2am",
+    "characters": [
+      {
+        "name": "Sorty",
+        "look": "Humanoid body, blue bookmark-ribbon head piece, mask, cape.",
+        "voice": "Calm, deep, dry, smug male voice."
+      },
+      {
+        "name": "Chef",
+        "look": "Tired human character in a messy kitchen.",
+        "voice": "Frantic, exhausted, tired."
+      }
+    ],
+    "parts": [
+      {
+        "part": "A",
+        "shots": [
+          {
+            "shot": "WIDE establishing: A cluttered, dimly lit apartment kitchen at 2am.",
+            "action": "Chef is frantically scrolling on a phone while holding a spatula.",
+            "dialogue": [
+              {
+                "who": "Chef",
+                "line": "Where is that pasta recipe?!"
+              }
+            ]
+          },
+          {
+            "shot": "CLOSE-UP: The phone screen.",
+            "action": "The screen shows a chaotic blur of gym workouts and dance clips.",
+            "dialogue": []
+          },
+          {
+            "shot": "WIDE: Chef stands over a boiling pot.",
+            "action": "Chef looks defeated, hair messy, eyes heavy.",
+            "dialogue": [
+              {
+                "who": "Chef",
+                "line": "I'm just going to eat cereal."
+              }
+            ]
+          },
+          {
+            "shot": "MEDIUM: Sorty appears in the doorway.",
+            "action": "Sorty stands perfectly still, unbothered, watching the chaos.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "You're looking in the wrong place."
+              }
+            ]
+          },
+          {
+            "shot": "CLOSE-UP: Sorty's face.",
+            "action": "Sorty gives a slight, smug nod.",
+            "dialogue": []
+          }
+        ]
+      },
+      {
+        "part": "B",
+        "shots": [
+          {
+            "shot": "WIDE establishing: The kitchen scene continues.",
+            "action": "Chef is staring at the pot, Sorty is still in the doorway.",
+            "dialogue": []
+          },
+          {
+            "shot": "CLOSE-UP: Phone screen showing SaveSort.",
+            "action": "The screen shows a list of reels being sorted into 'Do it' and 'Skip it' categories.",
+            "dialogue": []
+          },
+          {
+            "shot": "MEDIUM: Sorty points to the phone.",
+            "action": "Sorty gestures toward the organized list.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "It is in the skipped pile."
+              }
+            ]
+          },
+          {
+            "shot": "CLOSE-UP: Chef's face.",
+            "action": "Chef looks at the phone, then back at the pot, expressionless.",
+            "dialogue": []
+          },
+          {
+            "shot": "WIDE: The kitchen.",
+            "action": "Chef stands frozen in a silent reaction beat.",
+            "dialogue": []
+          }
+        ]
+      }
+    ],
+    "hud": [
+      {
+        "start": "0s",
+        "end": "15s",
+        "text": "SAVED REELS: 156"
+      },
+      {
+        "start": "0s",
+        "end": "7s",
+        "text": "ENERGY: 12%"
+      },
+      {
+        "start": "8s",
+        "end": "15s",
+        "text": "ENERGY: 5%"
+      }
+    ],
+    "popup": "QUEST FAILED",
+    "phone_insert": "Show SaveSort sorting categories at 30s and 45s",
+    "final_line": "Stop scrolling, start sorting.",
+    "cta": "Sort your saves at savesortai.com for free.",
+    "caption": "Stop digging through your saves.\nFind what matters in seconds.\nSorty's voice is AI. The saves and numbers are real.",
+    "yt_title": "How to find your saved Instagram recipes"
+  },
+  "seedance_prompts": [
+    {
+      "part": "A",
+      "prompt": "Style: high-detail 3D video game cutscene, realistic human proportions and faces, detailed skin and clothing textures, modern open-world city game look with a slightly retro console colour grade, cinematic lighting, vertical 9:16, hard cuts between camera angles. NOT blocky, NOT Roblox, NOT Minecraft, NOT Lego, NOT cartoon. No on-screen text, no logos.\nCast: Sorty: Humanoid body, blue bookmark-ribbon head piece, mask, cape., realistic proportions. Voice: Calm, deep, dry, smug male voice.. Chef: Tired human character in a messy kitchen., realistic proportions. Voice: Frantic, exhausted, tired..\nShot 1 (0-3s), WIDE establishing: A cluttered, dimly lit apartment kitchen at 2am.. Chef is frantically scrolling on a phone while holding a spatula.. Chef says: \"Where is that pasta recipe?!\"\nShot 2 (3-6s), CLOSE-UP: The phone screen.. The screen shows a chaotic blur of gym workouts and dance clips.. \nShot 3 (6-9s), WIDE: Chef stands over a boiling pot.. Chef looks defeated, hair messy, eyes heavy.. Chef says: \"I'm just going to eat cereal.\"\nShot 4 (9-12s), MEDIUM: Sorty appears in the doorway.. Sorty stands perfectly still, unbothered, watching the chaos.. Sorty says: \"You're looking in the wrong place.\"\nShot 5 (12-15s), CLOSE-UP: Sorty's face.. Sorty gives a slight, smug nod.. "
+    },
+    {
+      "part": "B",
+      "prompt": "Style: high-detail 3D video game cutscene, realistic human proportions and faces, detailed skin and clothing textures, modern open-world city game look with a slightly retro console colour grade, cinematic lighting, vertical 9:16, hard cuts between camera angles. NOT blocky, NOT Roblox, NOT Minecraft, NOT Lego, NOT cartoon. No on-screen text, no logos.\nCast: Sorty: Humanoid body, blue bookmark-ribbon head piece, mask, cape., realistic proportions. Voice: Calm, deep, dry, smug male voice.. Chef: Tired human character in a messy kitchen., realistic proportions. Voice: Frantic, exhausted, tired..\nShot 1 (0-3s), WIDE establishing: The kitchen scene continues.. Chef is staring at the pot, Sorty is still in the doorway.. \nShot 2 (3-6s), CLOSE-UP: Phone screen showing SaveSort.. The screen shows a list of reels being sorted into 'Do it' and 'Skip it' categories.. \nShot 3 (6-9s), MEDIUM: Sorty points to the phone.. Sorty gestures toward the organized list.. Sorty says: \"It is in the skipped pile.\"\nShot 4 (9-12s), CLOSE-UP: Chef's face.. Chef looks at the phone, then back at the pot, expressionless.. \nShot 5 (12-15s), WIDE: The kitchen.. Chef stands frozen in a silent reaction beat.. "
+    }
+  ],
+  "clip_urls": [
+    {
+      "part": "A",
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/44f1b87f-798e-4116-810a-3329b3181fea/01a250b5-2f89-71db-bed4-82f0c40fc134/7ea97133-7af6-462f-904c-58cae480393f.mp4",
+      "request_id": "01a250b5-2f89-71db-bed4-82f0c40fc134",
+      "retried": false
+    }
+  ],
+  "edit_notes": "Join parts, subtitles, the HUD stats and popup from the script, real SaveSort phone insert, end card, owner track. Queue with check: pending. Higgsfield links can expire: download first."
+}
