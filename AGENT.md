@@ -167,3 +167,7 @@ Models: `2026-10-30-2-ai-tutor`, `2026-11-01-1-ai-actor-reviews`, `2026-10-31-1-
 - The SEO worker (`SEO.md`) owns the blog and runs weekly as step 7b. Blog posts live in `site/src/blog/`, one file per post. Every post follows the content rules above: true and checkable claims, only the real numbers, no real people's names or handles, only features that exist today, no financial, legal or tax advice. Each post answers one question people search for and links to `/#try`.
 - The site makes no third-party requests (no Google Fonts, no trackers). Don't add any without the owner's say-so.
 - Don't rename the page hooks the reel capture script uses (listed in `site/README.md`).
+
+## History stories (owner rule, 7 Dec 2026)
+
+Any Sorty history story (the n8n storyline bot or by hand) follows `content/history-stories.md`: a stranger with no history knowledge must be able to retell it in one sentence; real names for historical people; plain words; the six-step story shape with a true twist at the end; Sorty's aha leads into the true outcome; at most 35 spoken words per 15-second part.
