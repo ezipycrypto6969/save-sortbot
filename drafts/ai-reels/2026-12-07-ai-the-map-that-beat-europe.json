@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-07-ai-the-map-that-beat-europe",
+  "status": "edited",
+  "made_by": "n8n storyline bot (gemma4:12b + gemma4:12b)",
+  "created": "2026-12-07T16:03:37.314Z",
+  "review": {
+    "stranger_retell": "A mapmaker had loose map pages showing America separate from Asia before Europeans had written about seeing the Pacific, but a laughing clerk nearly trashed them. Sorty pinned the pages together, proving it was the first map to print “America.”",
+    "confusing": [
+      "Martin Waldseemüller is not a hooky name for a stranger; they may not remember him.",
+      "“A map beat Europe to the Pacific?” is catchy but slightly abstract: maps do not literally beat Europe.",
+      "“Europe hadn't recorded” may sound stiff or unclear to a casual viewer.",
+      "“This name could vanish” is vague: what name, and why would it vanish?",
+      "The clerk hiding the ocean by spreading sheets wrong is visually useful, but the stakes depend on believing one clerk could make the map disappear.",
+      "“Europeans wrote about seeing the Pacific years later” is clear enough, but it would land harder with “six years later” if that is the one spoken date/number.",
+      "The payoff is split between two facts: first map to print America, and early Pacific gap. It risks feeling like a mini fact list instead of one knockout twist."
+    ],
+    "scores": {
+      "hook": 7,
+      "stranger_understands": 7,
+      "need_the_ending": 7,
+      "twist": 8,
+      "aha_moment": 7,
+      "one_story_not_a_lesson": 7,
+      "speakable": 9,
+      "funny": 6,
+      "cta_fits_story": 8,
+      "ending_lands": 7,
+      "history_true": 8,
+      "filmable": 9
+    },
+    "avg": 7.5,
+    "min": 6,
+    "notes": [
+      "Part A Shot 1: Make the hook plainer and more visual. Consider: “This map showed the Pacific before Europe saw it.”",
+      "Part A Shot 2: Clarify the stakes with the visible word America. Example: “I’m Martin Waldseemüller. I printed ‘America’ here.”",
+      "Part A Shot 3: The laugh works. Keep the clerk’s “Ha!” because the series needs that clear doubter beat.",
+      "Part A Shot 4: “Nobody sees your ocean” is strong and visual. This is the cleanest problem line.",
+      "Part B Shot 1: “Your loose saves are lying” fits SaveSort, but may be slightly meta. It works because the papers are visibly loose.",
+      "Part B Shot 4: Good stranger-friendly reveal. The viewer can understand the map with no history knowledge.",
+      "Part B Shot 5: Sharpen the twist with the exact gap from the facts. Example: “Europe wrote that down six years later.”",
+      "Part B Shot 6: Choose one final reward. If the hook is Pacific, end on that: “The map saw the Pacific first.” Then CTA: “Some saves beat everybody to it.”",
+      "History note: Be careful implying the map truly predicted the Pacific from direct knowledge. The facts support that it was first to depict the Americas separated from Asia by the Pacific, before recorded European sighting, but not that Waldseemüller had confirmed Pacific evidence.",
+      "History note: “This name could vanish” is not supported by the supplied facts. Either cut it or tie stakes to the sheets being trashed, not a real historical claim."
+    ],
+    "weakest": "The hook and ending do not fully focus on one jaw-dropping payoff. The story starts with the Pacific surprise, but ends on naming America, so the emotional reward is split.",
+    "rounds": 3
+  },
+  "fact_check": {
+    "ok": true,
+    "claims": [
+      "Martin Waldseemüller",
+      "Waldseemüller’s 1507 world map is the first known map to use “America”",
+      "Waldseemüller’s 1507 world map is the first known map to show the Americas separated from Asia by the Pacific Ocean",
+      "A map showed an ocean Europe hadn't recorded",
+      "Most mapmakers said those lands were Asia",
+      "Europeans first recorded seeing it in 1513",
+      "The first map to print America"
+    ],
+    "unsupported": [],
+    "fixes": 2,
+    "source": "https://en.wikipedia.org/wiki/Waldseem%C3%BCller_map"
+  },
+  "story": {
+    "title": "The Map That Beat Europe",
+    "one_sentence": "Martin Waldseemüller’s 1507 map first printed “America” and showed a Pacific Ocean gap before Europeans had recorded seeing it.",
+    "logline": "In our skit, a laughing print-shop clerk mocks twelve loose map sheets until Sorty pins them together and reveals Waldseemüller’s shocking America map.",
+    "hook_text": "A map beat Europe to the Pacific?",
+    "characters": [
+      {
+        "name": "Sorty",
+        "look": "jacked stylised humanoid with bright blue skin, black eye mask, black tee and cargos, red cape, big gold diamond “SORTY” chain",
+        "voice": "calm, cool, deep real male voice; dry and smug"
+      },
+      {
+        "name": "Martin Waldseemüller",
+        "look": "period costume German mapmaker: dark wool doublet, ink-stained hands, leather apron, worried face",
+        "voice": "smart, tense, hopeful"
+      },
+      {
+        "name": "Clerk",
+        "look": "period costume print-shop clerk: plain linen shirt, brown vest, rolled sleeves, carrying paper stacks",
+        "voice": "loud, laughing, doubtful"
+      }
+    ],
+    "parts": [
+      {
+        "part": "A",
+        "shots": [
+          {
+            "shot": "WIDE establishing: 0:00-0:03, 1507 print shop with wooden presses, ink rollers, drying racks, and fresh map sheets",
+            "action": "Martin Waldseemüller holds up one printed sheet; the map shows South America, Asia, and a blue gap between them.",
+            "dialogue": [
+              {
+                "who": "Martin Waldseemüller",
+                "line": "This map shows an ocean Europe hadn't recorded."
+              }
+            ]
+          },
+          {
+            "shot": "0:03-0:06, medium on Martin beside twelve loose printed sheets",
+            "action": "He points to the word “America” printed on South America, then looks worried.",
+            "dialogue": [
+              {
+                "who": "Clerk",
+                "line": "Waldseemüller, America could vanish."
+              }
+            ]
+          },
+          {
+            "shot": "0:06-0:09, over Martin’s shoulder toward the Clerk",
+            "action": "The Clerk squints at the sheet, points at the western land, and laughs hard.",
+            "dialogue": [
+              {
+                "who": "Clerk",
+                "line": "Ha! Most mapmakers say those lands are Asia."
+              }
+            ]
+          },
+          {
+            "shot": "0:09-0:12, high angle on the twelve separate sheets",
+            "action": "The Clerk spreads the sheets wrong, hiding the full ocean gap.",
+            "dialogue": [
+              {
+                "who": "Clerk",
+                "line": "Loose sheets? Nobody sees your ocean."
+              }
+            ]
+          },
+          {
+            "shot": "0:12-0:14, close on Martin reaching across the table",
+            "action": "Martin grabs for the sheets, but the Clerk scoops them up first.",
+            "dialogue": []
+          },
+          {
+            "shot": "0:14-0:15, low angle inside an open wooden scrap bin",
+            "action": "The Clerk lowers the map sheets toward the dark bin as Martin freezes.",
+            "dialogue": [
+              {
+                "who": "Clerk",
+                "line": "One toss, gone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "part": "B",
+        "shots": [
+          {
+            "shot": "WIDE establishing: 0:00-0:03, same 1507 print shop, presses, drying racks, open bin, panicked Martin",
+            "action": "A blue flash hits the floor; Sorty drops between the Clerk and the bin, calm and unimpressed.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "Pause. Your loose saves are lying."
+              }
+            ]
+          },
+          {
+            "shot": "0:03-0:06, medium tracking shot beside the worktable",
+            "action": "Sorty snatches the sheets from the Clerk and slaps the first corners onto the wall.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "Assemble first. Then laugh."
+              }
+            ]
+          },
+          {
+            "shot": "0:06-0:08, fast close-ups of hands pinning paper",
+            "action": "Martin and Sorty align all twelve sheets; the separate pages become one giant wall map.",
+            "dialogue": []
+          },
+          {
+            "shot": "0:08-0:11, close on the Clerk, then rack focus to the map",
+            "action": "The Clerk’s smile drops as he sees America separated from Asia by water.",
+            "dialogue": [
+              {
+                "who": "Clerk",
+                "line": "Wait. America is not touching Asia."
+              }
+            ]
+          },
+          {
+            "shot": "0:11-0:13, heroic low angle on Sorty tracing the water gap",
+            "action": "Sorty runs one blue finger across the ocean between America and Asia.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "Europeans first recorded seeing it in 1513."
+              }
+            ]
+          },
+          {
+            "shot": "0:13-0:15, close on “America,” then pull back to Sorty before the full map",
+            "action": "Martin stares at the word “America”; the Clerk slowly closes the bin lid.",
+            "dialogue": [
+              {
+                "who": "Sorty",
+                "line": "First map to print America."
+              },
+              {
+                "who": "Sorty",
+                "line": "Sort before your best save gets tossed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "history_note": "Martin Waldseemüller’s 1507 world map is the first known map to use “America” and the first to show the Americas separated from Asia by the Pacific Ocean.",
+    "final_line": "Sort before your best save gets tossed.",
+    "caption": "A map beat Europe to the Pacific?\nWaldseemüller’s 1507 map first printed “America” and showed the Americas separated from Asia by the Pacific Ocean.\nsavesortai.com\nSorty's voice is AI. The history is real.",
+    "yt_title": "The 1507 Map That Put America on the World",
+    "source_url": "https://en.wikipedia.org/wiki/Waldseem%C3%BCller_map"
+  },
+  "seedance_prompts": [
+    {
+      "part": "A",
+      "prompt": "Style: high-detail 3D video game cutscene, realistic human proportions and faces, detailed skin and clothing textures, modern open-world city game look with a slightly retro console colour grade, cinematic lighting, vertical 9:16, hard cuts between camera angles. NOT blocky, NOT Roblox, NOT Minecraft, NOT Lego, NOT cartoon. No on-screen text, no logos.\nThe blue character in the reference image is Sorty: keep his look identical in every shot.\nCast: Sorty (must match the reference image exactly): a jacked stylised humanoid with bright cobalt-blue skin, a squared-off blue head, a solid black domino eye mask, a confident smirk, a fitted black t-shirt, black cargo trousers, white sneakers, a short red cape and a heavy iced-out gold chain with a diamond \"SORTY\" pendant. Voice: calm, cool, deep real male voice, dry. Martin Waldseemüller: period costume German mapmaker: dark wool doublet, ink-stained hands, leather apron, worried face, realistic proportions. Voice: smart, tense, hopeful. Clerk: period costume print-shop clerk: plain linen shirt, brown vest, rolled sleeves, carrying paper stacks, realistic proportions. Voice: loud, laughing, doubtful.\nShot 1 (0-2.5s), WIDE establishing: 0:00-0:03, 1507 print shop with wooden presses, ink rollers, drying racks, and fresh map sheets. Martin Waldseemüller holds up one printed sheet; the map shows South America, Asia, and a blue gap between them.. Martin Waldseemüller says: \"This map shows an ocean Europe hadn't recorded.\"\nShot 2 (2.5-5s), 0:03-0:06, medium on Martin beside twelve loose printed sheets. He points to the word “America” printed on South America, then looks worried.. Clerk says: \"Waldseemüller, America could vanish.\"\nShot 3 (5-7.5s), 0:06-0:09, over Martin’s shoulder toward the Clerk. The Clerk squints at the sheet, points at the western land, and laughs hard.. Clerk says: \"Ha! Most mapmakers say those lands are Asia.\"\nShot 4 (7.5-10s), 0:09-0:12, high angle on the twelve separate sheets. The Clerk spreads the sheets wrong, hiding the full ocean gap.. Clerk says: \"Loose sheets? Nobody sees your ocean.\"\nShot 5 (10-12.5s), 0:12-0:14, close on Martin reaching across the table. Martin grabs for the sheets, but the Clerk scoops them up first.. \nShot 6 (12.5-15s), 0:14-0:15, low angle inside an open wooden scrap bin. The Clerk lowers the map sheets toward the dark bin as Martin freezes.. Clerk says: \"One toss, gone.\""
+    },
+    {
+      "part": "B",
+      "prompt": "Style: high-detail 3D video game cutscene, realistic human proportions and faces, detailed skin and clothing textures, modern open-world city game look with a slightly retro console colour grade, cinematic lighting, vertical 9:16, hard cuts between camera angles. NOT blocky, NOT Roblox, NOT Minecraft, NOT Lego, NOT cartoon. No on-screen text, no logos.\nThe blue character in the reference image is Sorty: keep his look identical in every shot.\nCast: Sorty (must match the reference image exactly): a jacked stylised humanoid with bright cobalt-blue skin, a squared-off blue head, a solid black domino eye mask, a confident smirk, a fitted black t-shirt, black cargo trousers, white sneakers, a short red cape and a heavy iced-out gold chain with a diamond \"SORTY\" pendant. Voice: calm, cool, deep real male voice, dry. Martin Waldseemüller: period costume German mapmaker: dark wool doublet, ink-stained hands, leather apron, worried face, realistic proportions. Voice: smart, tense, hopeful. Clerk: period costume print-shop clerk: plain linen shirt, brown vest, rolled sleeves, carrying paper stacks, realistic proportions. Voice: loud, laughing, doubtful.\nShot 1 (0-2.5s), WIDE establishing: 0:00-0:03, same 1507 print shop, presses, drying racks, open bin, panicked Martin. A blue flash hits the floor; Sorty drops between the Clerk and the bin, calm and unimpressed.. Sorty says: \"Pause. Your loose saves are lying.\"\nShot 2 (2.5-5s), 0:03-0:06, medium tracking shot beside the worktable. Sorty snatches the sheets from the Clerk and slaps the first corners onto the wall.. Sorty says: \"Assemble first. Then laugh.\"\nShot 3 (5-7.5s), 0:06-0:08, fast close-ups of hands pinning paper. Martin and Sorty align all twelve sheets; the separate pages become one giant wall map.. \nShot 4 (7.5-10s), 0:08-0:11, close on the Clerk, then rack focus to the map. The Clerk’s smile drops as he sees America separated from Asia by water.. Clerk says: \"Wait. America is not touching Asia.\"\nShot 5 (10-12.5s), 0:11-0:13, heroic low angle on Sorty tracing the water gap. Sorty runs one blue finger across the ocean between America and Asia.. Sorty says: \"Europeans first recorded seeing it in 1513.\"\nShot 6 (12.5-15s), 0:13-0:15, close on “America,” then pull back to Sorty before the full map. Martin stares at the word “America”; the Clerk slowly closes the bin lid.. Sorty says: \"First map to print America.\" Sorty says: \"Sort before your best save gets tossed.\""
+    }
+  ],
+  "clip_urls": [
+    {
+      "part": "A",
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/44f1b87f-798e-4116-810a-3329b3181fea/01a2513b-7b22-72e4-a6dd-7972a51992e6/0ad4836b-96dc-48f4-b750-b9e5cf08c22e.mp4",
+      "request_id": "01a2513b-7b22-72e4-a6dd-7972a51992e6",
+      "retried": false
+    }
+  ],
+  "final_video": {
+    "ok": true,
+    "file": "/videos/2026-12-07-ai-the-map-that-beat-europe-final.mp4",
+    "host_file": "C:\\savesort-n8n\\videos\\2026-12-07-ai-the-map-that-beat-europe-final.mp4",
+    "duration": 15,
+    "subtitles": "whisper",
+    "words": 29,
+    "music": true
+  },
+  "edit_error": null,
+  "edit_notes": "Join parts, subtitles, the HUD stats and popup from the script, real SaveSort phone insert, end card, owner track. Queue with check: pending. Higgsfield links can expire: download first."
+}
