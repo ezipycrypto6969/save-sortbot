@@ -4,6 +4,8 @@ For the n8n storyline bot ("SaveSort storyline bot (local AI → Higgsfield)", r
 
 The live prompts are in the workflow's "Writers (edit me)" node. Change them there and update this file to match.
 
+**Current topic (owner, 8 Dec 2026):** the Age of Exploration and the golden age of piracy (about 1400–1730): explorers, transatlantic voyages, pirates, treasure fleets, mutinies, castaways. No conquest, colonial violence or slave-trade stories, and no more Marco Polo. Set in the workflow's Config node (`topic_focus`).
+
 ## The only test
 A stranger who knows nothing about history watches once, half paying attention, maybe on mute. Can they retell it in one sentence, and would they say "wait, WHAT?" If they'd say "who is that?" or "what just happened?", it failed, however accurate it is.
 
