@@ -2,7 +2,7 @@
   "id": "2026-12-07-3-unsave-gone",
   "post_at": "2026-12-07T19:30:00+08:00",
   "format": "how-to",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -108,5 +108,14 @@
     "avg": 8.0,
     "rounds": 3
   },
-  "checked_at": "2026-12-06T15:09:38+08:00"
+  "checked_at": "2026-12-06T15:09:38+08:00",
+  "posted_at": "2026-12-07T11:26:43+00:00",
+  "media_id": "18096459527205007",
+  "permalink": "https://www.instagram.com/reel/DgpUXjrvEA5/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "e4cYnHsI-kU",
+    "url": "https://youtube.com/shorts/e4cYnHsI-kU",
+    "posted_at": "2026-12-07T11:26:45+00:00"
+  }
 }
