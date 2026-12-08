@@ -510,6 +510,9 @@ try { restoreReport(); } catch (e) { console.error(e); }
     } catch (e) { r.fullState = ""; r.bd = { error: e.message || "The full check didn't work. Try again." }; show(r); }
   }
   const picker = $("#full-file");
+  // iPhone/iPad: the picker opens a menu; the saved reel is under "Photo Library", not "Choose File"
+  const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (IOS) { const hint = $(".full-row span"); if (hint) hint.innerHTML = "On iPhone, pick <b>Photo Library</b> in the menu that pops up."; }
   let pickFor = null;
   picker.addEventListener("change", () => { const f = picker.files && picker.files[0]; picker.value = ""; if (f) fullCheck(f, pickFor); });
   $("#full-pick").addEventListener("click", () => { pickFor = null; if (!PRO.code) return fullCheck(new File([], "x.mp4", { type: "video/mp4" }), null); picker.click(); });
