@@ -117,6 +117,9 @@ async function handle(env, ctx, ev) {
   if (res.error) return reply(env, from, "Sorty's brain is offline for a sec. Try again in a few minutes.");
   count(env, ctx, "link_ok");
   const v = res.data;
+  // Instagram turns anything like "HANDOFF.md" or "notes.ai" into a link. Swap the dot for a look-alike so only savesortai.com links.
+  const noLink = t => String(t || "").replace(/([\w-])\.([a-z]{2,6})\b/gi, (m, a, ext) => /^savesortai\.com$/i.test(m) ? m : `${a}\u2024${ext}`);
+  for (const k of ["title", "move", "why", "heard", "dig"]) v[k] = noLink(v[k]);
   const lines = [
     `${LABEL[v.verdict] || "▶️ Watch it"}${v.locked ? " · 🔒 Locked" : ""} · ${v.topic}`,
     v.title,
