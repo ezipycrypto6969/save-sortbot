@@ -24,6 +24,9 @@
 <meta name="twitter:description" content="You saved 156 reels. Here are the 30 worth doing. SaveSort sorts your saved Instagram reels by topic, free, in your browser. Nothing uploaded.">
 <meta name="twitter:image" content="https://savesortai.com/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 26'%3E%3Cpath d='M2 4a2 2 0 012-2h14a2 2 0 012 2v20l-9-6.5L2 24z' fill='%234C5CFF'/%3E%3C/svg%3E">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#4C5CFF">
+<link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="alternate" type="application/rss+xml" title="SaveSort blog" href="/feed.xml">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
@@ -216,7 +219,22 @@
         <button class="btn btn-ghost send-paste" id="send-paste" type="button" hidden>Paste</button>
         <button class="btn btn-primary" id="send-go" type="submit">Sort it</button>
       </div>
-      <p class="send-fine">Free, no sign-up. Every reel you send lands in your private Sorty collection. Tip: on Instagram, just DM any reel to <b>@savesortai</b>.</p>
+      <p class="send-fine">Free, no sign-up: a <b>⚡ light check</b> (Sorty reads the caption and digs the web). Every reel you send lands in your private Sorty collection.</p>
+      <div class="full-row">
+        <button class="btn btn-ghost" id="full-pick" type="button">🎬 Full check: drop a saved video (Pro)</button>
+        <input type="file" id="full-file" accept="video/*" hidden>
+        <span>Pro watches and listens to the whole thing.</span>
+      </div>
+      <details class="how-send">
+        <summary>How to send Sorty a reel from each app</summary>
+        <dl>
+          <dt>Instagram</dt><dd>Light check: tap <b>Share ➤</b> and send it to <b>@savesortai</b> in a DM. Full check: tap <b>⋯ → Download</b>, then drop the video here.</dd>
+          <dt>TikTok</dt><dd>Light check: <b>Share → Copy link</b>, then paste it above. Full check: <b>Share → Save video</b>, then drop it here.</dd>
+          <dt>YouTube Shorts</dt><dd>Light check: <b>Share → Copy link</b>, then paste it above. Full YouTube watching is coming soon.</dd>
+          <dt>Android shortcut</dt><dd>Add SaveSort to your home screen (browser menu → <b>Add to Home screen</b>). Then SaveSort shows up in every app's share menu, for links and saved videos.</dd>
+          <dt>iPhone shortcut</dt><dd>Copy the link in any app, open savesortai.com and tap <b>Paste</b>.</dd>
+        </dl>
+      </details>
       <div id="send-out" aria-live="polite"></div>
       <div class="sent" id="sent" hidden>
         <div class="sent-head"><h4><span id="sent-title">Sent to Sorty</span> <span id="sent-n"></span></h4><span class="sent-acts"><button type="button" id="sent-link" hidden>Copy my collection link</button><button type="button" id="sent-clear">Delete</button></span></div>

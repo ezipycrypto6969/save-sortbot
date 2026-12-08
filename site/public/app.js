@@ -402,22 +402,121 @@ try { restoreReport(); } catch (e) { console.error(e); }
   const keepLocal = () => ls.set(LOCAL, JSON.stringify(items.slice(0, 100)));
   const api = (body) => fetch("/api/collection", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
 
+  const HOW = {
+    instagram: "On the reel tap ⋯ → Download, then drop the video here.",
+    tiktok: "In TikTok tap Share → Save video, then drop it here.",
+    youtube: "Full YouTube watching is coming soon. For now Sorty reads the title and digs the web.",
+    caption: "Have the video? Save it to your phone, then drop it here.",
+    video: "",
+  };
   function card(r, fresh){
     const k = V[r.verdict] || "thin";
+    const canFull = r.platform !== "youtube";
+    const fullBtn = canFull ? `<button class="btn ${PRO.code ? "btn-primary" : "btn-ghost"} v-full" type="button" data-full>🎬 Full check: drop the video${PRO.code ? "" : " (Pro)"}</button>` : "";
     const pro = PRO.code ? `<button class="locked pro" type="button" data-sbd>Dig into it</button>`
       : `<button class="btn btn-primary v-buy" type="button" data-sup>Get the full breakdown · A$1.99/wk</button>`;
     return `<div class="verdict v-${k}${fresh ? " fresh" : ""}">
+      <p class="v-kind">${r.full ? `🎬 Full check · Sorty watched${r.full._watched && r.full._watched.heard ? " and listened" : ""}` : `⚡ Light check · Sorty read the ${r.platform === "youtube" ? "title" : "caption"}${r.hidden ? " and dug the web" : ""}`}</p>
       <div class="v-top"><span class="v-stamp">${tag(k)}${r.locked ? tag("gate") : ""}</span><span class="tag tag-topic">${esc(r.topic)}</span><span class="v-plat">${esc(PLAT[r.platform] || "")}${r.via === "dm" ? " · sent by DM" : ""}</span></div>
       <h4>${esc(r.title)}</h4>
-      ${r.hidden ? `<p class="v-dig"><span>What the reel didn't tell you</span>${esc(r.hidden)}</p>` : ""}
-      ${r.move ? `<p class="v-move"><span>Your move</span>${esc(r.move)}</p>` : ""}
-      ${r.why ? `<p class="v-why">${esc(r.why)}</p>` : ""}
+      ${r.hidden && !r.full ? `<p class="v-dig"><span>What the reel didn't tell you</span>${esc(r.hidden)}</p>` : ""}
+      ${r.move && !r.full ? `<p class="v-move"><span>Your move</span>${esc(r.move)}</p>` : ""}
+      ${r.why && !r.full ? `<p class="v-why">${esc(r.why)}</p>` : ""}
       ${r.dig && !r.bd && !r.hidden ? `<p class="v-dig"><span>Sorty can dig into</span>${esc(r.dig)}</p>` : ""}
       ${!PRO.code && r.caption && !r.bd ? `<p class="v-pro">Pro breaks it down: the real tools and prices, 3 steps to a first result, a cheaper option and the catch, checked against the web. Cancel any time.</p>` : ""}
-      <div class="actions">${r.url && /^https:\/\//.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Open reel<span class="sr"> (opens in a new tab)</span></a>` : ""}${r.caption ? pro : ""}</div>
-      ${r.bd ? bdHTML(r.bd) : ""}
+      ${!r.full && HOW[r.platform] ? `<p class="v-how"><b>Want the full check?</b> Sorty watches and listens to the whole thing. ${esc(HOW[r.platform])}</p>` : ""}
+      <div class="actions">${r.url && /^https:\/\//.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Open reel<span class="sr"> (opens in a new tab)</span></a>` : ""}${r.caption && !r.full ? pro : ""}${!r.full ? fullBtn : ""}</div>
+      ${r.fullState ? `<div class="bd"><p class="bd-loading"><span class="v-spin" aria-hidden="true"></span>${esc(r.fullState)}</p></div>` : ""}
+      ${r.full ? fullHTML(r.full) : r.bd ? bdHTML(r.bd) : ""}
     </div>`;
   }
+  function fullHTML(f){
+    if (f.error) return `<div class="bd"><p class="err">${esc(f.error)}</p></div>`;
+    const link = (u, t) => u && /^https:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="sr"> (opens in a new tab)</span></a>` : esc(t);
+    const heard = (f.heard||[]).filter(h => h && h.said).slice(0, 4).map(h => `<li><b>${esc(h.t||"")}</b> ${esc(h.said)}</li>`).join("");
+    const shown = (f.shown||[]).filter(Boolean).slice(0, 4).map(x => `<li>${esc(x)}</li>`).join("");
+    const steps = (f.tutorial||[]).filter(x => x && x.step).slice(0, 8).map(x => `<li><div><b>${esc(x.step)}</b>${x.detail ? `<span class="st-d">${esc(x.detail)}</span>` : ""}</div></li>`).join("");
+    const tools = (f.tools||[]).filter(t => t && t.name).slice(0, 5).map(t => `<li>${link(t.url, t.name)}${t.price ? ` <span class="bd-price">${esc(t.price)}</span>` : ""}${t.note ? ` · ${esc(t.note)}` : ""}</li>`).join("");
+    const src = (f._sources||[]).slice(0, 5).map(x => `<li>${link(x.url, x.title)}</li>`).join("");
+    return `<div class="bd bd5">
+      ${f.hidden?`<p class="bd-hidden"><span>What the reel didn't tell you</span>${esc(f.hidden)}</p>`:""}
+      ${f.move?`<p class="bd-move"><span>Your move</span>${esc(f.move)}</p>`:""}
+      ${f.what?`<p>${esc(f.what)}</p>`:""}
+      ${heard?`<h5>👂 What they said</h5><ul class="bd-heard">${heard}</ul>`:""}
+      ${shown?`<h5>👀 On screen</h5><ul>${shown}</ul>`:""}
+      ${steps?`<h5>Do it step by step</h5><ol class="bd-steps">${steps}</ol>`:""}
+      ${tools?`<h5>What you'll need</h5><ul class="bd-tools">${tools}</ul>`:""}
+      <div class="bd-kv">${f.time?`<div><h5>Time to a first result</h5><p>${esc(f.time)}</p></div>`:""}${f.cost?`<div><h5>Cost</h5><p>${esc(f.cost)}</p></div>`:""}${f.better?`<div><h5>Better or cheaper</h5><p>${esc(f.better)}</p></div>`:""}${f.catch?`<div class="catch"><h5>The catch</h5><p>${esc(f.catch)}</p></div>`:""}</div>
+      ${src?`<details class="bd-src"><summary>Checked ${f._sources.length} source${f._sources.length===1?"":"s"}</summary><ul>${src}</ul></details>`:""}
+      <p class="fine">AI-written from the video you dropped in${f._sources&&f._sources.length?" and a web search":""}. Check prices and rules before you spend money.</p></div>`;
+  }
+
+  /* Full check (Pro): the user drops a video they saved (Instagram Download / TikTok Save video).
+     In this browser: grab up to 10 stills and turn the sound into a small 16 kHz WAV. Only those go to our server. */
+  async function grabFrames(file){
+    const v = document.createElement("video"); v.muted = true; v.playsInline = true; v.preload = "auto";
+    const url = URL.createObjectURL(file); v.src = url;
+    try {
+      await new Promise((ok, no) => { v.onloadedmetadata = ok; v.onerror = () => no(new Error("This file couldn't be opened as a video.")); setTimeout(() => no(new Error("The video took too long to open.")), 15000); });
+      const d = Math.min(v.duration || 0, 600), n = d ? Math.min(10, Math.max(4, Math.ceil(d / 5))) : 0, out = [];
+      const c = document.createElement("canvas"), w = 480, h = Math.round(w * (v.videoHeight || 854) / (v.videoWidth || 480));
+      c.width = w; c.height = Math.min(h, 960);
+      const g = c.getContext("2d");
+      for (let i = 0; i < n; i++) {
+        const t = d * (i + 0.5) / n;
+        await new Promise(ok => { v.onseeked = ok; v.currentTime = t; setTimeout(ok, 4000); });
+        g.drawImage(v, 0, 0, c.width, c.height);
+        out.push({ t: Math.round(t), data: c.toDataURL("image/jpeg", 0.7).split(",")[1] });
+      }
+      return { frames: out, duration: d };
+    } finally { URL.revokeObjectURL(url); }
+  }
+  async function grabAudio(file, duration){
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      const ctx = new AC(), buf = await ctx.decodeAudioData(await file.arrayBuffer()); ctx.close && ctx.close();
+      const secs = Math.min(buf.duration, 600), rate = 16000, off = new OfflineAudioContext(1, Math.ceil(secs * rate), rate);
+      const srcNode = off.createBufferSource(); srcNode.buffer = buf; srcNode.connect(off.destination); srcNode.start();
+      const pcm = (await off.startRendering()).getChannelData(0);
+      const wav = new DataView(new ArrayBuffer(44 + pcm.length * 2)), str = (o, s2) => { for (let i = 0; i < s2.length; i++) wav.setUint8(o + i, s2.charCodeAt(i)); };
+      str(0, "RIFF"); wav.setUint32(4, 36 + pcm.length * 2, true); str(8, "WAVEfmt "); wav.setUint32(16, 16, true); wav.setUint16(20, 1, true); wav.setUint16(22, 1, true);
+      wav.setUint32(24, rate, true); wav.setUint32(28, rate * 2, true); wav.setUint16(32, 2, true); wav.setUint16(34, 16, true); str(36, "data"); wav.setUint32(40, pcm.length * 2, true);
+      for (let i = 0; i < pcm.length; i++) wav.setInt16(44 + i * 2, Math.max(-1, Math.min(1, pcm[i])) * 0x7fff, true);
+      return new File([wav], "audio.wav", { type: "audio/wav" });
+    } catch (e) { return file.size <= 24e6 ? file : null; }  // this browser can't decode it: send the video's own file if small enough
+  }
+  async function fullCheck(file, r){
+    if (!file || !/^video\//.test(file.type || "video/")) { out.insertAdjacentHTML("afterbegin", `<p class="send-err">That isn't a video file. Save the reel as a video first.</p>`); return; }
+    if (!r) { r = { platform: "video", title: file.name.replace(/\.[^.]+$/, "").slice(0, 60) || "Your video", topic: "Everything else", verdict: "needs_video", at: Date.now() }; }
+    if (!PRO.code) { r.fullState = ""; show(r); out.insertAdjacentHTML("beforeend", `<div class="v-upsell"><p><b>Full checks are Pro.</b> Sorty watches and listens to the whole video, then writes the step-by-step: what was said, what was shown, what you'll need, the cost and the catch.</p><button class="btn btn-primary" type="button" data-sup>Get Pro · A$1.99 a week</button></div>`); return; }
+    try {
+      r.fullState = "Sorty is watching it…"; show(r);
+      const { frames, duration } = await grabFrames(file);
+      r.fullState = "Sorty is listening…"; show(r);
+      const audio = await grabAudio(file, duration);
+      r.fullState = "Sorty is putting it together and checking the web… (about 20–40 seconds)"; show(r);
+      const fd = new FormData();
+      fd.append("code", PRO.code); fd.append("frames", JSON.stringify(frames)); fd.append("platform", r.platform || ""); fd.append("caption", r.caption || ""); fd.append("url", r.url || "");
+      if (audio) fd.append("audio", audio, audio.name || "audio");
+      const res = await fetch("/api/fullcheck", { method: "POST", body: fd }), d = await res.json();
+      if (d.code && d.code !== PRO.code) saveCode(d.code);
+      if (res.status === 403) saveCode("");
+      r.fullState = "";
+      if (!res.ok || !d.full) { r.bd = { error: d.error || "The full check didn't work. Try again." }; show(r); return; }
+      const f = d.full;
+      Object.assign(r, { full: f, title: r.title && r.platform !== "video" ? r.title : f.title, topic: f.topic, verdict: f.verdict, locked: !!f.locked, move: f.move, hidden: f.hidden || r.hidden });
+      try { const a = await api({ c: token || "new", action: "add", item: r }); if (a && a.item) { if (a.c && a.c !== token) { token = a.c; ls.set(COL, token); } r.id = a.item.id; } } catch (e) {}
+      items = items.filter(x => x !== r && !(r.id && x.id === r.id)); items.unshift(r); keepLocal(); renderList(); show(r);
+    } catch (e) { r.fullState = ""; r.bd = { error: e.message || "The full check didn't work. Try again." }; show(r); }
+  }
+  const picker = $("#full-file");
+  let pickFor = null;
+  picker.addEventListener("change", () => { const f = picker.files && picker.files[0]; picker.value = ""; if (f) fullCheck(f, pickFor); });
+  $("#full-pick").addEventListener("click", () => { pickFor = null; if (!PRO.code) return fullCheck(new File([], "x.mp4", { type: "video/mp4" }), null); picker.click(); });
+  form.addEventListener("dragover", e => { if ([...(e.dataTransfer.items || [])].some(i => /^video\//.test(i.type))) { e.preventDefault(); form.classList.add("drag"); } });
+  form.addEventListener("dragleave", () => form.classList.remove("drag"));
+  form.addEventListener("drop", e => { const f = [...(e.dataTransfer.files || [])].find(x => /^video\//.test(x.type)); if (!f) return; e.preventDefault(); form.classList.remove("drag"); fullCheck(f, current && !current.full ? current : null); });
+
   function renderList(){
     $("#sent").hidden = !items.length && !token;
     $("#sent-n").textContent = items.length ? `(${items.length})` : "";
@@ -471,6 +570,7 @@ try { restoreReport(); } catch (e) { console.error(e); }
     pasteBtn.addEventListener("click", async () => { try { const t = await navigator.clipboard.readText(); if (t) { input.value = t; send(t); } else input.focus(); } catch (e) { input.focus(); } });
   }
   out.addEventListener("click", async e => {
+    if (e.target.closest("[data-full]")) { pickFor = current; if (!PRO.code) return fullCheck(new File([], "x.mp4", { type: "video/mp4" }), current); picker.click(); return; }
     if (e.target.closest("[data-sup]")) { track("pro_click"); if (CONFIG.link) location.href = CONFIG.link; return; }
     if (!e.target.closest("[data-sbd]") || !current || (current.bd && !current.bd.error)) return;
     current.bd = { loading: true }; show(current);
@@ -497,9 +597,18 @@ try { restoreReport(); } catch (e) { console.error(e); }
 
   const q = new URLSearchParams(location.search), shared = q.get("u") || q.get("url") || q.get("text");
   const qc = q.get("c"), qr = q.get("r");
+  if (q.get("shared") === "video" && window.caches) {
+    caches.open("savesort-share").then(c => c.match("/shared-video").then(async m => {
+      if (!m) return; const b = await m.blob(); await c.delete("/shared-video");
+      $("#try").scrollIntoView({ block: "start" });
+      fullCheck(new File([b], decodeURIComponent(m.headers.get("x-name") || "video.mp4"), { type: b.type || "video/mp4" }), null);
+    })).catch(() => {});
+  }
   if (qc && /^[\w-]{8,20}\.[\w-]{12}$/.test(qc)) { token = qc; ls.set(COL, token); }
-  if (qc || shared) history.replaceState(null, "", location.pathname + "#try");
+  if (qc || shared || q.get("shared")) history.replaceState(null, "", location.pathname + "#try");
   renderList();
   loadCollection(qr);
   if (shared) { input.value = shared; $("#try").scrollIntoView({ block: "start" }); send(shared); }
 })();
+
+if ("serviceWorker" in navigator) addEventListener("load", () => { navigator.serviceWorker.register("/sw.js").catch(() => {}); });

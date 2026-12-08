@@ -45,10 +45,11 @@ export function cleanItem(x) {
     id: /^[a-z0-9]{6,16}$/.test(x.id || "") ? x.id : [...crypto.getRandomValues(new Uint8Array(8))].map(b => (b % 36).toString(36)).join(""),
     at: Number(x.at) || Date.now(),
     via: ["dm", "web"].includes(x.via) ? x.via : "web",
-    platform: ["instagram", "tiktok", "youtube", "caption"].includes(x.platform) ? x.platform : "caption",
+    platform: ["instagram", "tiktok", "youtube", "caption", "video"].includes(x.platform) ? x.platform : "caption",
     url: /^https:\/\/(www\.)?(instagram\.com|tiktok\.com|youtube\.com|youtu\.be)\//.test(x.url || "") ? t(x.url, 300) : "",
     title: t(x.title, 80), topic: t(x.topic, 40),
     verdict: ["worth_doing", "needs_video", "be_careful"].includes(x.verdict) ? x.verdict : "needs_video",
     locked: !!x.locked, move: t(x.move, 160), why: t(x.why, 200), hidden: t(x.hidden, 260), caption: t(x.caption, 1500),
+    ...(x.full && typeof x.full === "object" && JSON.stringify(x.full).length < 12000 ? { full: x.full } : {}),
   };
 }

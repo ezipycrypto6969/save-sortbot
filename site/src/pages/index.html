@@ -155,7 +155,22 @@
         <button class="btn btn-ghost send-paste" id="send-paste" type="button" hidden>Paste</button>
         <button class="btn btn-primary" id="send-go" type="submit">Sort it</button>
       </div>
-      <p class="send-fine">Free, no sign-up. Every reel you send lands in your private Sorty collection. Tip: on Instagram, just DM any reel to <b>@savesortai</b>.</p>
+      <p class="send-fine">Free, no sign-up: a <b>⚡ light check</b> (Sorty reads the caption and digs the web). Every reel you send lands in your private Sorty collection.</p>
+      <div class="full-row">
+        <button class="btn btn-ghost" id="full-pick" type="button">🎬 Full check: drop a saved video (Pro)</button>
+        <input type="file" id="full-file" accept="video/*" hidden>
+        <span>Pro watches and listens to the whole thing.</span>
+      </div>
+      <details class="how-send">
+        <summary>How to send Sorty a reel from each app</summary>
+        <dl>
+          <dt>Instagram</dt><dd>Light check: tap <b>Share ➤</b> and send it to <b>@savesortai</b> in a DM. Full check: tap <b>⋯ → Download</b>, then drop the video here.</dd>
+          <dt>TikTok</dt><dd>Light check: <b>Share → Copy link</b>, then paste it above. Full check: <b>Share → Save video</b>, then drop it here.</dd>
+          <dt>YouTube Shorts</dt><dd>Light check: <b>Share → Copy link</b>, then paste it above. Full YouTube watching is coming soon.</dd>
+          <dt>Android shortcut</dt><dd>Add SaveSort to your home screen (browser menu → <b>Add to Home screen</b>). Then SaveSort shows up in every app's share menu, for links and saved videos.</dd>
+          <dt>iPhone shortcut</dt><dd>Copy the link in any app, open savesortai.com and tap <b>Paste</b>.</dd>
+        </dl>
+      </details>
       <div id="send-out" aria-live="polite"></div>
       <div class="sent" id="sent" hidden>
         <div class="sent-head"><h4><span id="sent-title">Sent to Sorty</span> <span id="sent-n"></span></h4><span class="sent-acts"><button type="button" id="sent-link" hidden>Copy my collection link</button><button type="button" id="sent-clear">Delete</button></span></div>

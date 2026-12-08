@@ -87,6 +87,9 @@ function layout({ meta, body, head }, posts) {
 <meta name="twitter:description" content="${esc(meta.ogDescription || meta.description)}">
 <meta name="twitter:image" content="${SITE}/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 26'%3E%3Cpath d='M2 4a2 2 0 012-2h14a2 2 0 012 2v20l-9-6.5L2 24z' fill='%234C5CFF'/%3E%3C/svg%3E">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#4C5CFF">
+<link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="alternate" type="application/rss+xml" title="SaveSort blog" href="/feed.xml">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>

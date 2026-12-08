@@ -13,6 +13,7 @@ export const EVENTS = {
   link: "Pasted a link or caption",
   link_ok: "  got a verdict",
   breakdown: "Pro breakdowns written",
+  fullcheck: "Pro full checks (watched)",
   pro_click: "Clicked Get Pro",
   pro_on: "Pro turned on (new)",
 };

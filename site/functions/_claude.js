@@ -2,9 +2,9 @@
 // retries once on overload, and asks again more strictly if the reply isn't valid JSON.
 const STRICT = `\nYour last reply couldn't be parsed. Reply with ONE JSON object only: no code fences, no comments, no text before or after it, double quotes only, no trailing commas. Keep every field short.`;
 
-export async function askJSON(env, { system, user, maxTokens = 1200, need = "verdict", tag = "claude", tools = null }) {
+export async function askJSON(env, { system, user, maxTokens = 1200, need = "verdict", tag = "claude", tools = null, models: prefer = null }) {
   if (!env.ANTHROPIC_API_KEY) return { error: "AI checks aren't switched on yet (the site's Claude API key is missing).", status: 503 };
-  const models = [...new Set([env.MODEL || "claude-haiku-5-5", "claude-haiku-4-5"])];
+  const models = [...new Set([...(prefer || []), env.MODEL || "claude-haiku-5-5", "claude-haiku-4-5"])];
   let useTools = tools;
   const call = async (model, messages, strict) => fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",

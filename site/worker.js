@@ -6,6 +6,7 @@ import { onRequestPost as link } from "./functions/api/link.js";
 import { onEvent, onStats } from "./functions/api/stats.js";
 import { onIG } from "./functions/api/ig.js";
 import { onCollection } from "./functions/api/collection.js";
+import { onFullCheck } from "./functions/api/fullcheck.js";
 export { Collection } from "./functions/_collection.js";  // Durable Object: one private Sorty collection each
 import { json } from "./functions/_lib.js";
 export { Counter } from "./functions/_stats.js";  // Durable Object that holds the site counters
@@ -17,6 +18,8 @@ const CSP = [
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self'",
   "img-src 'self' data: blob:",
+  "media-src 'self' blob:",   // Full check: the user's own video plays from memory to grab frames
+  "worker-src 'self'",        // sw.js: receives videos and links shared to SaveSort (Android share menu)
   "connect-src 'self'",
   "frame-ancestors 'none'",
   "base-uri 'none'",
@@ -51,6 +54,7 @@ async function route(request, env, ctx) {
     if (url.pathname === "/api/activate" && request.method === "GET") return activate({ request, env, ctx });
     if (url.pathname === "/api/breakdown" && request.method === "POST") return breakdown({ request, env, ctx });
     if (url.pathname === "/api/link" && request.method === "POST") return link({ request, env, ctx });
+    if (url.pathname === "/api/fullcheck" && request.method === "POST") return onFullCheck({ request, env, ctx });
     if (url.pathname === "/api/collection" && (request.method === "GET" || request.method === "POST")) return onCollection({ request, env, ctx });
     if (url.pathname === "/api/ig" && (request.method === "GET" || request.method === "POST")) return onIG({ request, env, ctx });
     if (url.pathname === "/api/e" && request.method === "POST") return onEvent({ request, env, ctx });

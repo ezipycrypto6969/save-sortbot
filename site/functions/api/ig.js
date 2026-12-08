@@ -114,16 +114,29 @@ async function handle(env, ctx, ev) {
       link = `savesortai.com/?c=${token}&r=${item.id}`;
     }
   } catch (e) { note(env, ctx, "collection save failed: " + e); }
+  const FULL = {
+    instagram: "🎬 Want the full check? Sorty watches + listens to the whole thing (Pro): on the reel tap ⋯ → Download, then drop the video in at your link below.",
+    tiktok: "🎬 Want the full check? Sorty watches + listens to the whole thing (Pro): in TikTok tap Share → Save video, then drop it in at your link below.",
+    youtube: "🎬 Full YouTube watching is coming soon. For now Sorty reads the title + digs the web.",
+  };
   const lines = [
+    `⚡ Light check (Sorty read the caption${v.hidden ? " + dug the web" : ""})`,
     `${LABEL[v.verdict] || "▶️ Watch it"}${v.locked ? " · 🔒 Locked" : ""} · ${v.topic}`,
     v.title,
     v.move ? `\nYour move: ${v.move}` : "",
     v.why ? `Why: ${v.why}` : "",
     v.heard ? `\n👂 What they actually said: ${v.heard}` : "",
     v.hidden ? `\n🔎 What the reel didn't tell you: ${v.hidden}` : "",
-    `\n📚 Saved to your Sorty collection. Full Pro breakdown + all your saves:\n${link}`,
+    FULL[src.platform] ? `\n${FULL[src.platform]}` : "",
+    `\n📚 Saved to your Sorty collection:\n${link}`,
   ].filter(Boolean);
-  return reply(env, from, lines.join("\n"));
+  // Instagram caps a message at 1000 characters: drop the least important lines first so the link always survives
+  let msg = lines.join("\n");
+  for (const drop of [v.why ? `Why: ${v.why}` : null, v.heard ? `\n👂 What they actually said: ${v.heard}` : null]) {
+    if (msg.length <= 990 || !drop) continue;
+    msg = lines.filter(l => l !== drop).join("\n"); lines.splice(lines.indexOf(drop), 1);
+  }
+  return reply(env, from, msg);
 }
 
 export async function onIG({ request, env, ctx }) {
