@@ -1,7 +1,7 @@
 // POST /api/e      body: one event name, e.g. "visit:tt" or "sort"  → bumps that day's counter (sent by the page).
 // GET  /api/stats  → owner login form. POST /api/stats (owner key) → the last 14 days as a table, or JSON for n8n.
 import { json, same, allowed } from "../_lib.js";
-import { count, report, EVENTS, today } from "../_stats.js";
+import { count, report, notes, EVENTS, today } from "../_stats.js";
 
 const CLIENT = new Set(["visit", "visit:ig", "visit:tt", "visit:yt", "visit:search", "visit:other", "visit:direct", "sample", "sort", "pro_click"]);
 
@@ -37,7 +37,8 @@ export async function onStats({ request, env }) {
   const tot = (ev, list) => list.reduce((s, d) => s + ((grid[ev] || {})[d] || 0), 0);
   const last7 = days.slice(7), prev7 = days.slice(0, 7);
   const summary = Object.fromEntries(Object.keys(EVENTS).map(ev => [ev, { last7: tot(ev, last7), prev7: tot(ev, prev7) }]));
-  if (isJSON) return json({ updated: new Date().toISOString(), timezone: "Australia/Perth", summary, days: grid });
+  const log = await notes(env).catch(() => []);
+  if (isJSON) return json({ notes: log, updated: new Date().toISOString(), timezone: "Australia/Perth", summary, days: grid });
 
   const head = `<tr><th>Counter</th><th>Prev 7 days</th><th>Last 7 days</th>${days.slice(7).map(d => `<th>${d.slice(5)}</th>`).join("")}</tr>`;
   const body = Object.entries(EVENTS).map(([ev, name]) => `<tr${name.startsWith(" ") ? ' class="sub"' : ""}><td>${name}</td><td>${summary[ev].prev7}</td><td class="tot">${summary[ev].last7}</td>${last7.map(d => `<td>${(grid[ev] || {})[d] || 0}</td>`).join("")}</tr>`).join("");
@@ -45,5 +46,6 @@ export async function onStats({ request, env }) {
   const rate = (a, b) => b ? Math.round(a / b * 1000) / 10 + "%" : "–";
   return page(`<h1>SaveSort numbers</h1><p>Perth days. Last 7 days: <b>${v}</b> visits → <b>${s}</b> sorted something (${rate(s, v)}) → <b>${p}</b> new Pro (${rate(p, v)} of visits).</p>
 <div class="wrap"><table><thead>${head}</thead><tbody>${body}</tbody></table></div>
+<h2 style="font-size:18px;margin-top:28px">Instagram DM bot: last checks</h2>${log.length ? `<ul style="font:13px/1.5 ui-monospace,monospace">${log.map(n => `<li>${n.at.slice(5, 16).replace("T", " ")} UTC · ${n.text.replace(/[<>&]/g, "")}</li>`).join("")}</ul>` : "<p>None yet.</p>"}
 <p style="color:#5a6080;font-size:14px">Counts only: no IPs, IDs, links or captions are stored. Counting started 8 Dec 2026, so earlier days show 0.</p>`);
 }

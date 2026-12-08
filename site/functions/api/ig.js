@@ -10,7 +10,7 @@
 // Nothing is stored: the reel's caption passes through to Claude and the reply goes back to the sender.
 import { allowed } from "../_lib.js";
 import { judge, readLink } from "./link.js";
-import { count } from "../_stats.js";
+import { count, note } from "../_stats.js";
 
 const enc = new TextEncoder();
 const LABEL = { worth_doing: "✅ Do it", needs_video: "▶️ Watch it", be_careful: "❌ Skip it" };
@@ -41,26 +41,31 @@ async function reply(env, to, text) {
 
 // Download the shared reel from Meta's link and transcribe what's said, with times. Returns "" if anything fails.
 // The video goes straight from Meta to OpenAI as a stream-like Blob (no re-encoding here, so it stays cheap on Cloudflare).
-async function listen(env, url) {
-  if (!env.OPENAI_API_KEY || !/^https:\/\//.test(url || "")) return "";
+async function listen(env, ctx, url) {
+  const log = t => { console.log("ig listen: " + t); note(env, ctx, "listen: " + t); };
+  if (!env.OPENAI_API_KEY) { log("no OPENAI_API_KEY"); return ""; }
+  if (!/^https:\/\//.test(url || "")) { log("no video link in the DM (attachment had no https url)"); return ""; }
   try {
     const v = await fetch(url, { signal: AbortSignal.timeout(8000) });
-    const size = Number(v.headers.get("content-length") || 0);
-    if (!v.ok || size > 24e6) { console.log(`ig: video ${v.status} size ${size}`); return ""; }
+    const size = Number(v.headers.get("content-length") || 0), type = v.headers.get("content-type") || "?";
+    if (!v.ok || size > 24e6) { log(`video download ${v.status}, ${type}, ${Math.round(size / 1e5) / 10} MB`); return ""; }
     const blob = await v.blob();
-    if (blob.size > 24e6) return "";  // OpenAI's file limit is 25 MB
+    if (blob.size > 24e6) { log(`video too big (${Math.round(blob.size / 1e5) / 10} MB)`); return ""; }  // OpenAI's file limit is 25 MB
+    if (!/video|audio|octet/.test(type)) { log(`video link gave ${type} (${blob.size} bytes), not a video`); return ""; }
     const form = new FormData();
     form.append("file", new File([blob], "reel.mp4", { type: blob.type || "video/mp4" }));
     form.append("model", "whisper-1");
     form.append("response_format", "verbose_json");
     const r = await fetch("https://api.openai.com/v1/audio/transcriptions", {
       method: "POST", headers: { authorization: `Bearer ${env.OPENAI_API_KEY}` }, body: form, signal: AbortSignal.timeout(15000) });
-    if (!r.ok) { console.log(`ig: transcribe ${r.status} ${(await r.text()).slice(0, 200)}`); return ""; }
+    if (!r.ok) { log(`OpenAI transcribe ${r.status}: ${(await r.text()).replace(/sk-[\w-]+/g, "sk-…").slice(0, 160)}`); return ""; }
     const t = await r.json();
     const mmss = x => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
     const lines = (t.segments || []).map(seg => `${mmss(seg.start || 0)} ${String(seg.text || "").trim()}`).filter(l => l.length > 5);
-    return (lines.length ? lines.join("\n") : String(t.text || "")).slice(0, 6000);
-  } catch (e) { console.log("ig: listen failed " + e); return ""; }
+    const out = (lines.length ? lines.join("\n") : String(t.text || "")).slice(0, 6000);
+    log(`ok: ${type}, ${Math.round(blob.size / 1e5) / 10} MB, ${Math.round(t.duration || 0)} s, heard ${out.length} characters`);
+    return out;
+  } catch (e) { log("failed: " + e); return ""; }
 }
 
 async function handle(env, ctx, ev) {
@@ -71,8 +76,9 @@ async function handle(env, ctx, ev) {
   const reel = (m.attachments || []).find(a => a && ["ig_reel", "reel", "ig_post", "share"].includes(a.type) && a.payload);
   if (reel) {
     const isVideo = ["ig_reel", "reel"].includes(reel.type);
+    note(env, ctx, `dm: ${reel.type} with ${Object.keys(reel.payload).join(", ")}; link host ${(() => { try { return new URL(reel.payload.url).hostname; } catch { return "none"; } })()}`);
     if (isVideo && env.OPENAI_API_KEY) await reply(env, from, "👀 Sorty's watching it…");
-    const transcript = isVideo ? await listen(env, reel.payload.url) : "";
+    const transcript = isVideo ? await listen(env, ctx, reel.payload.url) : "";
     if ((reel.payload.title || "").trim() || transcript) src = { platform: "instagram", caption: reel.payload.title || "", title: "", transcript };
   }
   else if (m.text) {

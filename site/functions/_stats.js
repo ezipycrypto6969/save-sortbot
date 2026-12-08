@@ -22,7 +22,14 @@ export class Counter extends DurableObject {
     super(ctx, env);
     this.sql = ctx.storage.sql;
     this.sql.exec("CREATE TABLE IF NOT EXISTS hits (day TEXT NOT NULL, event TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, event))");
+    this.sql.exec("CREATE TABLE IF NOT EXISTS notes (at TEXT NOT NULL, text TEXT NOT NULL)");
   }
+  // short technical notes (status codes, sizes; never captions, IDs or links), last 20 kept
+  note(text) {
+    this.sql.exec("INSERT INTO notes (at, text) VALUES (?, ?)", new Date().toISOString(), String(text).slice(0, 300));
+    this.sql.exec("DELETE FROM notes WHERE rowid NOT IN (SELECT rowid FROM notes ORDER BY rowid DESC LIMIT 20)");
+  }
+  notes() { return this.sql.exec("SELECT at, text FROM notes ORDER BY rowid DESC").toArray(); }
   add(day, event) {
     this.sql.exec("INSERT INTO hits (day, event, n) VALUES (?, ?, 1) ON CONFLICT(day, event) DO UPDATE SET n = n + 1", day, event);
   }
@@ -49,3 +56,12 @@ export async function report(env, days = 14) {
   const since = today(new Date(Date.now() - (days - 1) * 864e5));
   return c.report(since);
 }
+
+// Record a technical note for the owner's numbers page (e.g. why a DM reel couldn't be heard). Never throws.
+export function note(env, ctx, text) {
+  const c = counter(env);
+  if (!c) return;
+  const p = c.note(text).catch(() => {});
+  if (ctx && ctx.waitUntil) ctx.waitUntil(p);
+}
+export async function notes(env) { const c = counter(env); return c ? c.notes() : []; }
