@@ -15,6 +15,7 @@ Field rules:
 Reply with JSON only, no prose, no code fences:
 {"title": "", "topic": "", "verdict": "worth_doing|needs_video|be_careful", "locked": false, "move": "", "why": ""}`;
 
+let trace = [];  // what the fetchers saw, returned only with ?debug=1 so we can see why a platform failed
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 const get = (url, accept = "text/html") => fetch(url, { headers: { "user-agent": UA, accept, "accept-language": "en" }, redirect: "follow", signal: AbortSignal.timeout(6000) });
 const decode = s => s.replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;|&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).trim();
@@ -38,10 +39,16 @@ export function parseLink(raw) {
 async function tiktok(link) {
   let url = link.url;
   if (/vm\.tiktok|vt\.tiktok/.test(url)) { const r = await get(url); url = r.url.split("?")[0]; }  // short link → full video link
-  const r = await get("https://www.tiktok.com/oembed?url=" + encodeURIComponent(url), "application/json");
-  if (!r.ok) return null;
-  const d = await r.json();
-  return { url, caption: d.title || "", title: "" };
+  let caption = "";
+  try { const r = await get("https://www.tiktok.com/oembed?url=" + encodeURIComponent(url), "application/json"); if (r.ok) caption = (await r.json()).title || ""; } catch {}
+  if (!caption) {  // oEmbed no longer carries the caption: read "desc" from the video page's data
+    const r = await get(url); const html = r.ok ? await r.text() : "";
+    trace.push(`tiktok page ${r.status} ${html.length}`);
+    const m = html.match(/"desc":"((?:[^"\\]|\\.)*)"/);
+    if (m) { try { caption = JSON.parse(`"${m[1]}"`); } catch { caption = m[1]; } }
+    if (!caption) caption = meta(html, "og:description");
+  }
+  return caption ? { url, caption, title: "" } : null;
 }
 
 async function youtube(link) {
@@ -50,6 +57,7 @@ async function youtube(link) {
   try { const r = await get("https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent(watch), "application/json"); if (r.ok) title = (await r.json()).title || ""; } catch {}
   try {  // the description lives in the watch page; if YouTube won't give it to us, the title alone still gets a verdict
     const r = await get(watch);
+    trace.push(`yt page ${r.status}`);
     if (r.ok) {
       const html = await r.text();
       const m = html.match(/"shortDescription":"((?:[^"\\]|\\.)*)"/);
@@ -64,14 +72,17 @@ async function instagram(link) {
   const url = `https://www.instagram.com/reel/${link.id}/`;
   try {  // the public embed page carries the caption without a login
     const r = await get(`https://www.instagram.com/p/${link.id}/embed/captioned/`);
+    trace.push(`ig embed ${r.status}`);
     if (r.ok) {
       const html = await r.text();
+      trace.push(`len ${html.length} caption ${html.includes('class="Caption"')} login ${/login/i.test(html.slice(0, 3000))}`);
       const m = html.match(/<div class="Caption"[^>]*>([\s\S]*?)<div class="CaptionComments/i) || html.match(/<div class="Caption"[^>]*>([\s\S]*?)<\/div>/i);
       if (m) { const cap = decode(m[1].replace(/<a[^>]*class="CaptionUsername"[^>]*>[\s\S]*?<\/a>/i, "")); if (cap) return { url, caption: cap, title: "" }; }
     }
   } catch {}
   try {
     const r = await get(url);
+    trace.push(`ig page ${r.status}`);
     if (r.ok) { const d = meta(await r.text(), "og:description"); const cap = d.replace(/^[\d,.]+[KM]? likes?, [\d,.]+[KM]? comments? - [^:]+:\s*/i, "").replace(/^"|"\.?$/g, ""); if (cap) return { url, caption: cap, title: "" }; }
   } catch {}
   return null;
@@ -85,16 +96,18 @@ export async function onRequestPost({ request, env, ctx }) {
   if (!await allowed(env.LINK_LIMIT, "ip:" + ip)) return json({ error: "Sorty needs a breather. Wait a minute and send the next one." }, 429);
   count(env, ctx, "link");
 
+  trace = [];
+  const debug = new URL(request.url).searchParams.has("debug");
   const looksLikeUrl = /^https?:\/\/\S+$/i.test(input);
   let src = { platform: "caption", url: "", caption: input, title: "" };
   if (looksLikeUrl) {
     const link = parseLink(input);
     if (!link) return json({ error: "That link isn't from TikTok, YouTube or Instagram. Paste a reel link from one of those, or paste the caption." }, 400);
     let got = null;
-    try { got = await ({ tiktok, youtube, instagram })[link.platform](link); } catch (e) { console.log(`link: ${link.platform} fetch failed: ${e}`); }
+    try { got = await ({ tiktok, youtube, instagram })[link.platform](link); } catch (e) { trace.push(String(e)); console.log(`link: ${link.platform} fetch failed: ${e}`); }
     if (!got || !(got.caption || got.title)) {
       const where = { tiktok: "TikTok", youtube: "YouTube", instagram: "Instagram" }[link.platform];
-      return json({ needCaption: true, platform: link.platform, error: `${where} didn't share this reel's caption with us (it may be private). Copy the caption and paste it here instead.` }, 422);
+      return json({ needCaption: true, platform: link.platform, error: `${where} didn't share this reel's caption with us (it may be private). Copy the caption and paste it here instead.`, ...(debug ? { trace } : {}) }, 422);
     }
     src = { platform: link.platform, ...got };
   }
