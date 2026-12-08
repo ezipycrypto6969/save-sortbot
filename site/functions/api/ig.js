@@ -68,17 +68,39 @@ async function listen(env, ctx, url) {
   } catch (e) { log("failed: " + e); return ""; }
 }
 
+// Ask Instagram's official API for the reel's video file by its media ID. Usually only works for media the account can access.
+async function officialVideoUrl(env, ctx, id) {
+  if (!id || !/^\d+$/.test(String(id))) return "";
+  try {
+    const v = env.IG_API_VERSION || "v24.0";
+    const r = await fetch(`https://graph.instagram.com/${v}/${id}?fields=media_type,media_url`, { headers: { authorization: `Bearer ${env.IG_DM_TOKEN}` }, signal: AbortSignal.timeout(6000) });
+    const d = await r.json().catch(() => ({}));
+    note(env, ctx, `media lookup ${r.status}: ${d.media_url ? "got video file" : (d.error && d.error.message || "no media_url").slice(0, 120)}`);
+    return d.media_url || "";
+  } catch (e) { note(env, ctx, "media lookup failed: " + e); return ""; }
+}
+
 async function handle(env, ctx, ev) {
   const from = ev.sender && ev.sender.id, m = ev.message;
   if (!from || !m || m.is_echo || m.is_deleted) return;
   if (!await allowed(env.LINK_LIMIT, "ig:" + from)) return reply(env, from, "Sorty needs a breather 😮‍💨 Send the next one in a minute.");
   let src = null;
   const reel = (m.attachments || []).find(a => a && ["ig_reel", "reel", "ig_post", "share"].includes(a.type) && a.payload);
+  const upload = !reel && (m.attachments || []).find(a => a && a.type === "video" && a.payload && a.payload.url);
+  if (upload) {  // a screen recording or video file sent in the DM: Meta gives us the real file
+    if (env.OPENAI_API_KEY) await reply(env, from, "👀 Sorty's watching it…");
+    const transcript = await listen(env, ctx, upload.payload.url);
+    if (transcript) src = { platform: "instagram", caption: m.text || "", title: "", transcript };
+    else return reply(env, from, "Sorty couldn't hear any talking in that video. Send the reel itself (➤ Share) so Sorty can read its caption.");
+  }
   if (reel) {
     const isVideo = ["ig_reel", "reel"].includes(reel.type);
     note(env, ctx, `dm: ${reel.type} with ${Object.keys(reel.payload).join(", ")}; link host ${(() => { try { return new URL(reel.payload.url).hostname; } catch { return "none"; } })()}`);
     if (isVideo && env.OPENAI_API_KEY) await reply(env, from, "👀 Sorty's watching it…");
-    const transcript = isVideo ? await listen(env, ctx, reel.payload.url) : "";
+    let videoUrl = reel.payload.url || "";
+    if (isVideo && env.OPENAI_API_KEY && !/(cdn|fbsbx|fbcdn)/i.test((() => { try { return new URL(videoUrl).hostname; } catch { return ""; } })()))
+      videoUrl = await officialVideoUrl(env, ctx, reel.payload.reel_video_id);  // a page link isn't the video: try the official API
+    const transcript = isVideo && videoUrl ? await listen(env, ctx, videoUrl) : "";
     if ((reel.payload.title || "").trim() || transcript) src = { platform: "instagram", caption: reel.payload.title || "", title: "", transcript };
   }
   else if (m.text) {
