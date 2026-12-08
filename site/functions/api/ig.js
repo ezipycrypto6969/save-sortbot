@@ -5,6 +5,8 @@
 //   IG_VERIFY_TOKEN  any random string; type the same one into Meta's webhook setup
 //   IG_APP_SECRET    the "Instagram app secret" (checks the webhook really came from Meta); optional META_APP_SECRET = App settings → Basic → App secret
 //   IG_DM_TOKEN      Instagram user access token for the SaveSort account with instagram_business_manage_messages
+// Optional OPENAI_API_KEY: Sorty also listens to the reel (downloads the video from Meta's link, turns speech into text
+//   with OpenAI's transcription, judges caption + transcript). Without it, DM verdicts use the caption only.
 // Nothing is stored: the reel's caption passes through to Claude and the reply goes back to the sender.
 import { allowed } from "../_lib.js";
 import { judge, readLink } from "./link.js";
@@ -37,20 +39,49 @@ async function reply(env, to, text) {
   if (!r.ok) console.log(`ig: send failed ${r.status} ${(await r.text()).slice(0, 300)}`);
 }
 
+// Download the shared reel from Meta's link and transcribe what's said, with times. Returns "" if anything fails.
+// The video goes straight from Meta to OpenAI as a stream-like Blob (no re-encoding here, so it stays cheap on Cloudflare).
+async function listen(env, url) {
+  if (!env.OPENAI_API_KEY || !/^https:\/\//.test(url || "")) return "";
+  try {
+    const v = await fetch(url, { signal: AbortSignal.timeout(8000) });
+    const size = Number(v.headers.get("content-length") || 0);
+    if (!v.ok || size > 24e6) { console.log(`ig: video ${v.status} size ${size}`); return ""; }
+    const blob = await v.blob();
+    if (blob.size > 24e6) return "";  // OpenAI's file limit is 25 MB
+    const form = new FormData();
+    form.append("file", new File([blob], "reel.mp4", { type: blob.type || "video/mp4" }));
+    form.append("model", "whisper-1");
+    form.append("response_format", "verbose_json");
+    const r = await fetch("https://api.openai.com/v1/audio/transcriptions", {
+      method: "POST", headers: { authorization: `Bearer ${env.OPENAI_API_KEY}` }, body: form, signal: AbortSignal.timeout(15000) });
+    if (!r.ok) { console.log(`ig: transcribe ${r.status} ${(await r.text()).slice(0, 200)}`); return ""; }
+    const t = await r.json();
+    const mmss = x => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
+    const lines = (t.segments || []).map(seg => `${mmss(seg.start || 0)} ${String(seg.text || "").trim()}`).filter(l => l.length > 5);
+    return (lines.length ? lines.join("\n") : String(t.text || "")).slice(0, 6000);
+  } catch (e) { console.log("ig: listen failed " + e); return ""; }
+}
+
 async function handle(env, ctx, ev) {
   const from = ev.sender && ev.sender.id, m = ev.message;
   if (!from || !m || m.is_echo || m.is_deleted) return;
   if (!await allowed(env.LINK_LIMIT, "ig:" + from)) return reply(env, from, "Sorty needs a breather 😮‍💨 Send the next one in a minute.");
   let src = null;
   const reel = (m.attachments || []).find(a => a && ["ig_reel", "reel", "ig_post", "share"].includes(a.type) && a.payload);
-  if (reel && (reel.payload.title || "").trim()) src = { platform: "instagram", caption: reel.payload.title, title: "" };
+  if (reel) {
+    const isVideo = ["ig_reel", "reel"].includes(reel.type);
+    if (isVideo && env.OPENAI_API_KEY) await reply(env, from, "👀 Sorty's watching it…");
+    const transcript = isVideo ? await listen(env, reel.payload.url) : "";
+    if ((reel.payload.title || "").trim() || transcript) src = { platform: "instagram", caption: reel.payload.title || "", title: "", transcript };
+  }
   else if (m.text) {
     const url = (m.text.match(/https?:\/\/\S+/) || [])[0];
     if (url) src = await readLink(url);
     else if (m.text.trim().length > 40) src = { platform: "caption", caption: m.text.trim(), title: "" };
   }
   if (!src) {
-    if (reel) return reply(env, from, "That reel has no caption, so there's nothing for Sorty to judge. Watch it and decide yourself 👀");
+    if (reel) return reply(env, from, "Sorty couldn't read anything in that one (no caption and no speech). Watch it and decide yourself 👀");
     return reply(env, from, "Send me a reel (tap ➤ Share on any reel, then pick SaveSort) or paste a TikTok/YouTube link, and I'll tell you if it's worth your time.");
   }
   count(env, ctx, "link");
@@ -63,6 +94,7 @@ async function handle(env, ctx, ev) {
     v.title,
     v.move ? `\nYour move: ${v.move}` : "",
     v.why ? `Why: ${v.why}` : "",
+    v.heard ? `\n👂 What they actually said: ${v.heard}` : "",
     v.dig ? `\nSorty can dig into: ${v.dig}\nFull breakdown → savesortai.com` : "\nSort your whole saved tab free → savesortai.com",
   ].filter(Boolean);
   return reply(env, from, lines.join("\n"));
