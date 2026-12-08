@@ -91,10 +91,16 @@ async function instagram(link) {
 }
 
 // Judge one reel from its caption/title. Shared with the Instagram DM bot (api/ig.js).
-export async function judge(env, src) {
+const DIG = `
+You can search the web (2 searches at most). Use them to find what this reel didn't tell the viewer: the real tool/source and its official link, today's real price, whether the "free guide" or gated thing is already public, a free alternative, or proof that the claim is hype.
+Then also fill "hidden": the single most useful thing you FOUND that the reel didn't say, max 30 words, plain and specific (a "huh, didn't know that"). Only state what the search results actually showed; if you found nothing useful, "hidden" is "".
+Add "hidden" to the JSON object.`;
+
+export async function judge(env, src, { dig = false } = {}) {
   const text = [src.title && `Title: ${src.title}`, src.caption && `Caption: ${src.caption.slice(0, 2000)}`,
     src.transcript && `Transcript of what's said in the video (times are minutes:seconds):\n${src.transcript.slice(0, 6000)}`].filter(Boolean).join("\n");
-  const res = await askJSON(env, { system: SYSTEM, user: `The saved reel (${src.platform === "caption" ? "caption pasted by the user" : src.platform}):\n"""${text}"""`, maxTokens: 600, need: "verdict", tag: "link" });
+  const res = await askJSON(env, { system: SYSTEM + (dig ? DIG : ""), user: `The saved reel (${src.platform === "caption" ? "caption pasted by the user" : src.platform}):\n"""${text}"""`,
+    maxTokens: dig ? 1500 : 600, need: "verdict", tag: dig ? "dig" : "link", tools: dig ? [{ type: "web_search_20250305", name: "web_search", max_uses: 2 }] : null });
   if (res.data) {
     if (!["worth_doing", "needs_video", "be_careful"].includes(res.data.verdict)) res.data.verdict = "needs_video";
     if (!TOPICS.includes(res.data.topic)) res.data.topic = "Everything else";

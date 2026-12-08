@@ -68,18 +68,6 @@ async function listen(env, ctx, url) {
   } catch (e) { log("failed: " + e); return ""; }
 }
 
-// Ask Instagram's official API for the reel's video file by its media ID. Usually only works for media the account can access.
-async function officialVideoUrl(env, ctx, id) {
-  if (!id || !/^\d+$/.test(String(id))) return "";
-  try {
-    const v = env.IG_API_VERSION || "v24.0";
-    const r = await fetch(`https://graph.instagram.com/${v}/${id}?fields=media_type,media_url`, { headers: { authorization: `Bearer ${env.IG_DM_TOKEN}` }, signal: AbortSignal.timeout(6000) });
-    const d = await r.json().catch(() => ({}));
-    note(env, ctx, `media lookup ${r.status}: ${d.media_url ? "got video file" : (d.error && d.error.message || "no media_url").slice(0, 120)}`);
-    return d.media_url || "";
-  } catch (e) { note(env, ctx, "media lookup failed: " + e); return ""; }
-}
-
 async function handle(env, ctx, ev) {
   const from = ev.sender && ev.sender.id, m = ev.message;
   if (!from || !m || m.is_echo || m.is_deleted) return;
@@ -94,39 +82,36 @@ async function handle(env, ctx, ev) {
     else return reply(env, from, "Sorty couldn't hear any talking in that video. Send the reel itself (➤ Share) so Sorty can read its caption.");
   }
   if (reel) {
-    const isVideo = ["ig_reel", "reel"].includes(reel.type);
-    note(env, ctx, `dm: ${reel.type} with ${Object.keys(reel.payload).join(", ")}; link host ${(() => { try { return new URL(reel.payload.url).hostname; } catch { return "none"; } })()}`);
-    if (isVideo && env.OPENAI_API_KEY) await reply(env, from, "👀 Sorty's watching it…");
-    let videoUrl = reel.payload.url || "";
-    if (isVideo && env.OPENAI_API_KEY && !/(cdn|fbsbx|fbcdn)/i.test((() => { try { return new URL(videoUrl).hostname; } catch { return ""; } })()))
-      videoUrl = await officialVideoUrl(env, ctx, reel.payload.reel_video_id);  // a page link isn't the video: try the official API
-    const transcript = isVideo && videoUrl ? await listen(env, ctx, videoUrl) : "";
-    if ((reel.payload.title || "").trim() || transcript) src = { platform: "instagram", caption: reel.payload.title || "", title: "", transcript };
+    // Instagram won't hand out other people's reel videos (checked 8 Dec 2026: "missing permissions"), so shared reels are
+    // judged from the caption plus a web search for what the reel left out.
+    if ((reel.payload.title || "").trim()) src = { platform: "instagram", caption: reel.payload.title, title: "" };
   }
-  else if (m.text) {
+  else if (!src && m.text) {
     const url = (m.text.match(/https?:\/\/\S+/) || [])[0];
     if (url) src = await readLink(url);
     else if (m.text.trim().length > 40) src = { platform: "caption", caption: m.text.trim(), title: "" };
   }
   if (!src) {
-    if (reel) return reply(env, from, "Sorty couldn't read anything in that one (no caption and no speech). Watch it and decide yourself 👀");
+    if (reel) return reply(env, from, "That reel has no caption, so there's nothing for Sorty to judge. Watch it and decide yourself 👀");
     return reply(env, from, "Send me a reel (tap ➤ Share on any reel, then pick SaveSort) or paste a TikTok/YouTube link, and I'll tell you if it's worth your time.");
   }
   count(env, ctx, "link");
-  const res = await judge(env, src);
+  if (!src.transcript) await reply(env, from, "🔎 Sorty's digging…");
+  const res = await judge(env, src, { dig: true });
   if (res.error) return reply(env, from, "Sorty's brain is offline for a sec. Try again in a few minutes.");
   count(env, ctx, "link_ok");
   const v = res.data;
   // Instagram turns anything like "HANDOFF.md" or "notes.ai" into a link. Swap the dot for a look-alike so only savesortai.com links.
   const noLink = t => String(t || "").replace(/([\w-])\.([a-z]{2,6})\b/gi, (m, a, ext) => /^savesortai\.com$/i.test(m) ? m : `${a}\u2024${ext}`);
-  for (const k of ["title", "move", "why", "heard", "dig"]) v[k] = noLink(v[k]);
+  for (const k of ["title", "move", "why", "heard", "hidden", "dig"]) v[k] = noLink(v[k]);
   const lines = [
     `${LABEL[v.verdict] || "▶️ Watch it"}${v.locked ? " · 🔒 Locked" : ""} · ${v.topic}`,
     v.title,
     v.move ? `\nYour move: ${v.move}` : "",
     v.why ? `Why: ${v.why}` : "",
     v.heard ? `\n👂 What they actually said: ${v.heard}` : "",
-    v.dig ? `\nSorty can dig into: ${v.dig}\nFull breakdown → savesortai.com` : "\nSort your whole saved tab free → savesortai.com",
+    v.hidden ? `\n🔎 What the reel didn't tell you: ${v.hidden}` : "",
+    "\nSort your whole saved tab free → savesortai.com",
   ].filter(Boolean);
   return reply(env, from, lines.join("\n"));
 }
