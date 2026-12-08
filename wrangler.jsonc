@@ -13,6 +13,7 @@
     { "name": "LINK_LIMIT", "namespace_id": "7303", "simple": { "limit": 6, "period": 60 } }
   ],
   // Site counters (visits, sorts, links, Pro): one SQLite Durable Object. Counts only, no personal data.
-  "durable_objects": { "bindings": [{ "name": "COUNTER", "class_name": "Counter" }] },
-  "migrations": [{ "tag": "v1-counter", "new_sqlite_classes": ["Counter"] }]
+  "durable_objects": { "bindings": [{ "name": "COUNTER", "class_name": "Counter" }, { "name": "COLLECTION", "class_name": "Collection" }] },
+  // Sorty collections (reels people sent to Sorty): one SQLite Durable Object per collection, opened by a secret link.
+  "migrations": [{ "tag": "v1-counter", "new_sqlite_classes": ["Counter"] }, { "tag": "v2-collection", "new_sqlite_classes": ["Collection"] }]
 }

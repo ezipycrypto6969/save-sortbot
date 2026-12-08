@@ -388,38 +388,58 @@ try { restoreReport(); } catch (e) { console.error(e); }
 })();
 
 /* "Send it to Sorty": paste one reel link (TikTok, YouTube, Instagram) or its caption, get an instant verdict.
-   Also works from a link like savesortai.com/?u=REEL_LINK (for share buttons and phone shortcuts). */
+   Every reel sent is kept in the person's Sorty collection (a private link: savesortai.com/?c=TOKEN), shared with the reels
+   they DM to @savesortai on Instagram. ?c=TOKEN&r=ID (the link in Sorty's DM reply) opens that reel ready for a Pro breakdown.
+   Also works from savesortai.com/?u=REEL_LINK (share buttons and phone shortcuts). */
 (function(){
   const form = $("#send"); if (!form) return;
   const input = $("#send-in"), go = $("#send-go"), out = $("#send-out"), pasteBtn = $("#send-paste");
-  const SENT = "savesort-sent", V = { worth_doing: "go", needs_video: "thin", be_careful: "warn" };
+  const LOCAL = "savesort-sent", COL = "savesort-col", V = { worth_doing: "go", needs_video: "thin", be_careful: "warn" };
   const PLAT = { tiktok: "TikTok", youtube: "YouTube", instagram: "Instagram", caption: "Caption" };
-  const load = () => { try { return JSON.parse(localStorage.getItem(SENT) || "[]"); } catch (e) { return []; } };
-  const store = list => { try { localStorage.setItem(SENT, JSON.stringify(list.slice(0, 50))); } catch (e) {} };
-  let current = null;
+  const ls = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }, del: k => { try { localStorage.removeItem(k); } catch (e) {} } };
+  let token = ls.get(COL) || "", items = [], current = null;
+  try { items = JSON.parse(ls.get(LOCAL) || "[]"); } catch (e) { items = []; }
+  const keepLocal = () => ls.set(LOCAL, JSON.stringify(items.slice(0, 100)));
+  const api = (body) => fetch("/api/collection", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
 
   function card(r, fresh){
     const k = V[r.verdict] || "thin";
     const pro = PRO.code ? `<button class="locked pro" type="button" data-sbd>Dig into it</button>`
-      : `<button class="locked" type="button" data-sup><svg aria-hidden="true"><use href="#i-lock"/></svg>Dig into it with Pro</button>`;
+      : `<button class="btn btn-primary v-buy" type="button" data-sup>Get the full breakdown · A$1.99/wk</button>`;
     return `<div class="verdict v-${k}${fresh ? " fresh" : ""}">
-      <div class="v-top"><span class="v-stamp">${tag(k)}${r.locked ? tag("gate") : ""}</span><span class="tag tag-topic">${esc(r.topic)}</span><span class="v-plat">${esc(PLAT[r.platform] || "")}</span></div>
+      <div class="v-top"><span class="v-stamp">${tag(k)}${r.locked ? tag("gate") : ""}</span><span class="tag tag-topic">${esc(r.topic)}</span><span class="v-plat">${esc(PLAT[r.platform] || "")}${r.via === "dm" ? " · sent by DM" : ""}</span></div>
       <h4>${esc(r.title)}</h4>
+      ${r.hidden ? `<p class="v-dig"><span>What the reel didn't tell you</span>${esc(r.hidden)}</p>` : ""}
       ${r.move ? `<p class="v-move"><span>Your move</span>${esc(r.move)}</p>` : ""}
       ${r.why ? `<p class="v-why">${esc(r.why)}</p>` : ""}
-      ${r.dig && !r.bd ? `<p class="v-dig"><span>Sorty can dig into</span>${esc(r.dig)}</p>` : ""}
+      ${r.dig && !r.bd && !r.hidden ? `<p class="v-dig"><span>Sorty can dig into</span>${esc(r.dig)}</p>` : ""}
+      ${!PRO.code && r.caption && !r.bd ? `<p class="v-pro">Pro breaks it down: the real tools and prices, 3 steps to a first result, a cheaper option and the catch, checked against the web. Cancel any time.</p>` : ""}
       <div class="actions">${r.url && /^https:\/\//.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Open reel<span class="sr"> (opens in a new tab)</span></a>` : ""}${r.caption ? pro : ""}</div>
       ${r.bd ? bdHTML(r.bd) : ""}
     </div>`;
   }
   function renderList(){
-    const list = load();
-    $("#sent").hidden = !list.length;
-    $("#sent-n").textContent = list.length ? `(${list.length})` : "";
-    const counts = { go: 0, thin: 0, warn: 0 }; list.forEach(r => counts[V[r.verdict] || "thin"]++);
-    $("#sent-list").innerHTML = list.map((r, i) => `<li><button type="button" data-open="${i}">${tag(V[r.verdict] || "thin")}<span class="s-title">${esc(r.title)}</span><span class="s-move">${esc(r.move || "")}</span></button></li>`).join("");
+    $("#sent").hidden = !items.length && !token;
+    $("#sent-n").textContent = items.length ? `(${items.length})` : "";
+    $("#sent-title").textContent = token ? "Your Sorty collection" : "Sent to Sorty";
+    $("#sent-link").hidden = !token;
+    $("#sent-list").innerHTML = items.length ? items.map((r, i) => `<li><button type="button" data-open="${i}">${tag(V[r.verdict] || "thin")}<span class="s-title">${esc(r.title)}</span><span class="s-move">${esc(r.move || "")}</span></button></li>`).join("")
+      : `<li class="s-empty">Nothing here yet. Paste a reel above, or DM any reel to @savesortai on Instagram.</li>`;
   }
   function show(r, fresh){ current = r; out.innerHTML = card(r, fresh); }
+
+  async function loadCollection(openId){
+    if (!token) return;
+    try {
+      const res = await fetch("/api/collection?c=" + encodeURIComponent(token)), d = await res.json();
+      if (!res.ok) { if (res.status === 404) { ls.del(COL); token = ""; } renderList(); return; }
+      const web = items.filter(x => !x.id);  // anything sent on this device before it had a collection
+      items = d.items || [];
+      for (const x of web) { const a = await api({ c: token, action: "add", item: x }).catch(() => null); if (a && a.item) items.unshift(a.item); }
+      keepLocal(); renderList();
+      if (openId) { const r = items.find(x => x.id === openId); if (r) { show(r, true); $("#try").scrollIntoView({ block: "start" }); } }
+    } catch (e) { renderList(); }
+  }
 
   async function send(text){
     text = (text || "").trim();
@@ -436,8 +456,10 @@ try { restoreReport(); } catch (e) { console.error(e); }
         if (d.needCaption) { input.value = ""; input.placeholder = "Paste the reel's caption here…"; input.focus(); }
         return;
       }
-      const r = { platform: d.platform, url: d.url, caption: d.caption, title: d.title, topic: d.topic, verdict: d.verdict, locked: d.locked, move: d.move, why: d.why, dig: d.dig, at: Date.now() };
-      const list = load().filter(x => !(r.url && x.url === r.url)); list.unshift(r); store(list);
+      let r = { platform: d.platform, url: d.url, caption: d.caption, title: d.title, topic: d.topic, verdict: d.verdict, locked: d.locked, move: d.move, why: d.why, dig: d.dig, at: Date.now() };
+      // keep it in the collection (makes one on first use, so the list opens on any device)
+      try { const a = await api({ c: token || "new", action: "add", item: r }); if (a && a.item) { if (a.c && a.c !== token) { token = a.c; ls.set(COL, token); } r = { ...a.item, dig: d.dig }; } } catch (e) {}
+      items = items.filter(x => !(r.url && x.url === r.url)); items.unshift(r); keepLocal();
       show(r, true); renderList(); input.value = ""; input.placeholder = "Paste the next one…";
     } catch (e) { out.innerHTML = `<p class="send-err">Couldn't reach SaveSort. Check your connection and try again.</p>`; }
     finally { go.disabled = false; go.textContent = "Sort it"; }
@@ -461,10 +483,23 @@ try { restoreReport(); } catch (e) { console.error(e); }
     } catch (err) { current.bd = { error: "Couldn't reach SaveSort. Check your connection and try again." }; }
     show(current);
   });
-  $("#sent-list").addEventListener("click", e => { const b = e.target.closest("[data-open]"); if (!b) return; const r = load()[Number(b.dataset.open)]; if (r) { show(r); out.scrollIntoView({ block: "nearest" }); } });
-  $("#sent-clear").addEventListener("click", () => { try { localStorage.removeItem(SENT); } catch (e) {} out.innerHTML = ""; current = null; renderList(); });
-  renderList();
-  // savesortai.com/?u=LINK (or ?url= / ?text=, as phone share sheets send it): sort it straight away
+  $("#sent-list").addEventListener("click", e => { const b = e.target.closest("[data-open]"); if (!b) return; const r = items[Number(b.dataset.open)]; if (r) { show(r); out.scrollIntoView({ block: "nearest" }); } });
+  $("#sent-link").addEventListener("click", async () => {
+    const url = location.origin + "/?c=" + token;
+    try { await navigator.clipboard.writeText(url); $("#sent-link").textContent = "Link copied"; } catch (e) { prompt("Your private collection link:", url); }
+    setTimeout(() => { $("#sent-link").textContent = "Copy my collection link"; }, 2500);
+  });
+  $("#sent-clear").addEventListener("click", async () => {
+    if (token && !confirm("Delete your whole Sorty collection? This can't be undone.")) return;
+    if (token) { try { await api({ c: token, action: "clear" }); } catch (e) {} ls.del(COL); token = ""; }
+    ls.del(LOCAL); items = []; out.innerHTML = ""; current = null; renderList();
+  });
+
   const q = new URLSearchParams(location.search), shared = q.get("u") || q.get("url") || q.get("text");
-  if (shared) { history.replaceState(null, "", location.pathname + "#try"); input.value = shared; $("#try").scrollIntoView({ block: "start" }); send(shared); }
+  const qc = q.get("c"), qr = q.get("r");
+  if (qc && /^[\w-]{8,20}\.[\w-]{12}$/.test(qc)) { token = qc; ls.set(COL, token); }
+  if (qc || shared) history.replaceState(null, "", location.pathname + "#try");
+  renderList();
+  loadCollection(qr);
+  if (shared) { input.value = shared; $("#try").scrollIntoView({ block: "start" }); send(shared); }
 })();

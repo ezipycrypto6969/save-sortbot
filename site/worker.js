@@ -5,6 +5,8 @@ import { onRequestPost as owner } from "./functions/api/owner.js";
 import { onRequestPost as link } from "./functions/api/link.js";
 import { onEvent, onStats } from "./functions/api/stats.js";
 import { onIG } from "./functions/api/ig.js";
+import { onCollection } from "./functions/api/collection.js";
+export { Collection } from "./functions/_collection.js";  // Durable Object: one private Sorty collection each
 import { json } from "./functions/_lib.js";
 export { Counter } from "./functions/_stats.js";  // Durable Object that holds the site counters
 
@@ -49,6 +51,7 @@ async function route(request, env, ctx) {
     if (url.pathname === "/api/activate" && request.method === "GET") return activate({ request, env, ctx });
     if (url.pathname === "/api/breakdown" && request.method === "POST") return breakdown({ request, env, ctx });
     if (url.pathname === "/api/link" && request.method === "POST") return link({ request, env, ctx });
+    if (url.pathname === "/api/collection" && (request.method === "GET" || request.method === "POST")) return onCollection({ request, env, ctx });
     if (url.pathname === "/api/ig" && (request.method === "GET" || request.method === "POST")) return onIG({ request, env, ctx });
     if (url.pathname === "/api/e" && request.method === "POST") return onEvent({ request, env, ctx });
     if (url.pathname === "/api/stats" && (request.method === "GET" || request.method === "POST")) return onStats({ request, env, ctx });

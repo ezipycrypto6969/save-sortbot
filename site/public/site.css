@@ -538,3 +538,9 @@ dialog.modal .row{display:flex;flex-wrap:wrap;gap:10px}
 .bd-src summary{cursor:pointer;font-size:14px;color:var(--muted);min-height:44px;display:flex;align-items:center}
 .bd-src ul{font-size:14px}
 .bd-loading{display:flex;align-items:center;gap:10px;margin:0;color:var(--muted);font-weight:600}
+.sent-acts{display:flex;gap:16px;flex-wrap:wrap}
+.sent-acts button{background:none;border:0;color:var(--muted);font:600 14px var(--body);text-decoration:underline;min-height:44px;cursor:pointer;padding:0}
+#sent-link{color:var(--sky-deep)}
+.s-empty{color:var(--muted);font-size:15px;padding:10px 2px}
+.v-pro{margin:0;font-size:14.5px;color:var(--muted)}
+.verdict .actions .v-buy{min-height:48px;margin-top:4px}@media (max-width:520px){.verdict .actions .v-buy{width:100%}}

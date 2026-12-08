@@ -11,6 +11,7 @@
 import { allowed } from "../_lib.js";
 import { judge, readLink } from "./link.js";
 import { count, note } from "../_stats.js";
+import { newToken, checkToken, box, cleanItem } from "../_collection.js";
 
 const enc = new TextEncoder();
 const LABEL = { worth_doing: "✅ Do it", needs_video: "▶️ Watch it", be_careful: "❌ Skip it" };
@@ -84,7 +85,7 @@ async function handle(env, ctx, ev) {
   if (reel) {
     // Instagram won't hand out other people's reel videos (checked 8 Dec 2026: "missing permissions"), so shared reels are
     // judged from the caption plus a web search for what the reel left out.
-    if ((reel.payload.title || "").trim()) src = { platform: "instagram", caption: reel.payload.title, title: "" };
+    if ((reel.payload.title || "").trim()) src = { platform: "instagram", caption: reel.payload.title, title: "", url: reel.payload.url || "" };
   }
   else if (!src && m.text) {
     const url = (m.text.match(/https?:\/\/\S+/) || [])[0];
@@ -104,6 +105,15 @@ async function handle(env, ctx, ev) {
   // Instagram turns anything like "HANDOFF.md" or "notes.ai" into a link. Swap the dot for a look-alike so only savesortai.com links.
   const noLink = t => String(t || "").replace(/([\w-])\.([a-z]{2,6})\b/gi, (m, a, ext) => /^savesortai\.com$/i.test(m) ? m : `${a}\u2024${ext}`);
   for (const k of ["title", "move", "why", "heard", "hidden", "dig"]) v[k] = noLink(v[k]);
+  // Save it to this sender's Sorty collection (no username or ID stored: the link is derived from their ID with our secret)
+  let link = "savesortai.com";
+  try {
+    const token = await newToken(env, "ig:" + from), id = await checkToken(env, token), c = id && box(env, id);
+    if (c) {
+      const item = await c.add(cleanItem({ ...v, via: "dm", platform: src.platform === "caption" ? "caption" : src.platform, url: src.url || "", caption: src.caption || src.title || "", at: Date.now() }));
+      link = `savesortai.com/?c=${token}&r=${item.id}`;
+    }
+  } catch (e) { note(env, ctx, "collection save failed: " + e); }
   const lines = [
     `${LABEL[v.verdict] || "▶️ Watch it"}${v.locked ? " · 🔒 Locked" : ""} · ${v.topic}`,
     v.title,
@@ -111,7 +121,7 @@ async function handle(env, ctx, ev) {
     v.why ? `Why: ${v.why}` : "",
     v.heard ? `\n👂 What they actually said: ${v.heard}` : "",
     v.hidden ? `\n🔎 What the reel didn't tell you: ${v.hidden}` : "",
-    "\nSort your whole saved tab free → savesortai.com",
+    `\n📚 Saved to your Sorty collection. Full Pro breakdown + all your saves:\n${link}`,
   ].filter(Boolean);
   return reply(env, from, lines.join("\n"));
 }
