@@ -488,7 +488,7 @@ try { restoreReport(); } catch (e) { console.error(e); }
   async function fullCheck(file, r){
     if (!file || !/^video\//.test(file.type || "video/")) { out.insertAdjacentHTML("afterbegin", `<p class="send-err">That isn't a video file. Save the reel as a video first.</p>`); return; }
     if (!r) { r = { platform: "video", title: file.name.replace(/\.[^.]+$/, "").slice(0, 60) || "Your video", topic: "Everything else", verdict: "needs_video", at: Date.now() }; }
-    if (!PRO.code) { r.fullState = ""; show(r); out.insertAdjacentHTML("beforeend", `<div class="v-upsell"><p><b>Full checks are Pro.</b> Sorty watches and listens to the whole video, then writes the step-by-step: what was said, what was shown, what you'll need, the cost and the catch.</p><button class="btn btn-primary" type="button" data-sup>Get Pro · A$1.99 a week</button></div>`); return; }
+    if (!PRO.code) { r.fullState = ""; show(r); out.insertAdjacentHTML("beforeend", `<div class="v-upsell"><p><b>Full checks are Pro.</b> Sorty watches and listens to the whole video, then writes the step-by-step: what was said, what was shown, what you'll need, the cost and the catch.</p><button class="btn btn-primary" type="button" data-sup>Get Pro · A$1.99 a week</button></div>`); out.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
     try {
       r.fullState = "Sorty is watching it…"; show(r);
       const { frames, duration } = await grabFrames(file);

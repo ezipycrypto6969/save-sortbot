@@ -564,3 +564,4 @@ dialog.modal .row{display:flex;flex-wrap:wrap;gap:10px}
 .bd-heard{list-style:none;padding:0}
 .st-d{display:block;color:var(--muted);font-size:15px}
 @media (max-width:520px){.full-row .btn{width:100%;white-space:normal}}
+.vh-file{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none}
