@@ -2,7 +2,7 @@
   "id": "2026-12-08-3-shops-shut-at-9",
   "post_at": "2026-12-08T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -151,5 +151,14 @@
     "avg": 8.0,
     "rounds": 2
   },
-  "checked_at": "2026-12-06T15:09:38+08:00"
+  "checked_at": "2026-12-06T15:09:38+08:00",
+  "posted_at": "2026-12-08T11:26:46+00:00",
+  "media_id": "18021024626970983",
+  "permalink": "https://www.instagram.com/reel/Dgr5KJpTA9C/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "fq-PMK1fICE",
+    "url": "https://youtube.com/shorts/fq-PMK1fICE",
+    "posted_at": "2026-12-08T11:26:50+00:00"
+  }
 }
