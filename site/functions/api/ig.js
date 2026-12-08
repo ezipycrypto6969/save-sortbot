@@ -3,7 +3,7 @@
 // GET  /api/ig → Meta's webhook check (hub.challenge).   POST /api/ig → message events (signed with the app secret).
 // Cloudflare secrets needed (all three, or this stays switched off):
 //   IG_VERIFY_TOKEN  any random string; type the same one into Meta's webhook setup
-//   IG_APP_SECRET    the Meta app's "Instagram app secret" (checks the webhook really came from Meta)
+//   IG_APP_SECRET    the "Instagram app secret" (checks the webhook really came from Meta); optional META_APP_SECRET = App settings → Basic → App secret
 //   IG_DM_TOKEN      Instagram user access token for the SaveSort account with instagram_business_manage_messages
 // Nothing is stored: the reel's caption passes through to Claude and the reply goes back to the sender.
 import { allowed } from "../_lib.js";
@@ -14,12 +14,17 @@ const enc = new TextEncoder();
 const LABEL = { worth_doing: "✅ Do it", needs_video: "▶️ Watch it", be_careful: "❌ Skip it" };
 
 async function validSignature(env, raw, header) {
-  if (!env.IG_APP_SECRET || !header || !header.startsWith("sha256=")) return false;
-  const key = await crypto.subtle.importKey("raw", enc.encode(env.IG_APP_SECRET), { name: "HMAC", hash: "SHA-256" }, false, ["verify"]);
+  if (!header || !header.startsWith("sha256=")) return false;
   const hex = header.slice(7);
   if (!/^[0-9a-f]{64}$/i.test(hex)) return false;
   const sig = new Uint8Array(hex.match(/../g).map(h => parseInt(h, 16)));
-  return crypto.subtle.verify("HMAC", key, sig, enc.encode(raw));
+  // Meta may sign with the Instagram app secret or the main app secret, so accept either (IG_APP_SECRET, META_APP_SECRET).
+  for (const secret of [env.IG_APP_SECRET, env.META_APP_SECRET].filter(Boolean)) {
+    const key = await crypto.subtle.importKey("raw", enc.encode(secret.trim()), { name: "HMAC", hash: "SHA-256" }, false, ["verify"]);
+    if (await crypto.subtle.verify("HMAC", key, sig, enc.encode(raw))) return true;
+  }
+  console.log("ig: webhook signature didn't match IG_APP_SECRET or META_APP_SECRET");
+  return false;
 }
 
 async function reply(env, to, text) {
