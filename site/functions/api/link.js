@@ -12,8 +12,9 @@ Field rules:
 - "topic": exactly one of: ${TOPICS.join(", ")}.
 - "move": the ONE thing to do next, as an instruction, max 14 words. For Watch it: what to look for in the video. For Skip it: what to do instead.
 - "why": one short sentence, max 18 words, why it got that verdict. A little dry wit is fine, never mean to the viewer.
+- "dig": the most useful question this reel leaves unanswered, that a deeper look (searching the web for the real source, price and free alternatives) would answer. Max 12 words, as a question, e.g. "Is the 'free guide' already public on GitHub?" Never claim the answer.
 Reply with JSON only, no prose, no code fences:
-{"title": "", "topic": "", "verdict": "worth_doing|needs_video|be_careful", "locked": false, "move": "", "why": ""}`;
+{"title": "", "topic": "", "verdict": "worth_doing|needs_video|be_careful", "locked": false, "move": "", "why": "", "dig": ""}`;
 
 let trace = [];  // what the fetchers saw, returned only with ?debug=1 so we can see why a platform failed
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
@@ -88,6 +89,24 @@ async function instagram(link) {
   return null;
 }
 
+// Judge one reel from its caption/title. Shared with the Instagram DM bot (api/ig.js).
+export async function judge(env, src) {
+  const text = [src.title && `Title: ${src.title}`, src.caption && `Caption: ${src.caption.slice(0, 2000)}`].filter(Boolean).join("\n");
+  const res = await askJSON(env, { system: SYSTEM, user: `The saved reel (${src.platform === "caption" ? "caption pasted by the user" : src.platform}):\n"""${text}"""`, maxTokens: 500, need: "verdict", tag: "link" });
+  if (res.data) {
+    if (!["worth_doing", "needs_video", "be_careful"].includes(res.data.verdict)) res.data.verdict = "needs_video";
+    if (!TOPICS.includes(res.data.topic)) res.data.topic = "Everything else";
+  }
+  return res;
+}
+
+// Fetch a TikTok/YouTube/Instagram link's caption. Returns { platform, url, caption, title } or null.
+export async function readLink(raw) {
+  const link = parseLink(raw);
+  if (!link) return null;
+  try { const got = await ({ tiktok, youtube, instagram })[link.platform](link); return got ? { platform: link.platform, ...got } : null; } catch { return null; }
+}
+
 export async function onRequestPost({ request, env, ctx }) {
   let body; try { body = await request.json(); } catch { return json({ error: "Bad request" }, 400); }
   const input = String(body.input || "").trim().slice(0, 2200);
@@ -111,14 +130,11 @@ export async function onRequestPost({ request, env, ctx }) {
     }
     src = { platform: link.platform, ...got };
   }
-  const text = [src.title && `Title: ${src.title}`, src.caption && `Caption: ${src.caption.slice(0, 2000)}`].filter(Boolean).join("\n");
-  const res = await askJSON(env, { system: SYSTEM, user: `The saved reel (${src.platform === "caption" ? "caption pasted by the user" : src.platform}):\n"""${text}"""`, maxTokens: 400, need: "verdict", tag: "link" });
+  const res = await judge(env, src);
   if (res.error) return json({ error: res.error }, res.status || 502);
   const v = res.data;
-  if (!["worth_doing", "needs_video", "be_careful"].includes(v.verdict)) v.verdict = "needs_video";
-  if (!TOPICS.includes(v.topic)) v.topic = "Everything else";
   count(env, ctx, "link_ok");
   return json({ platform: src.platform, url: src.url, caption: (src.caption || src.title).slice(0, 1500),
     title: String(v.title || src.title || "Saved reel").slice(0, 80), topic: v.topic, verdict: v.verdict, locked: !!v.locked,
-    move: String(v.move || "").slice(0, 160), why: String(v.why || "").slice(0, 200) });
+    move: String(v.move || "").slice(0, 160), why: String(v.why || "").slice(0, 200), dig: String(v.dig || "").slice(0, 140) });
 }

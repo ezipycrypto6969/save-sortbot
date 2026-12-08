@@ -1,0 +1,80 @@
+// Instagram DM bot: someone shares a reel to SaveSort's Instagram in a DM → Sorty replies with the verdict.
+// Meta's official Instagram Messaging webhooks send shared reels as an "ig_reel" attachment with the caption ("title").
+// GET  /api/ig → Meta's webhook check (hub.challenge).   POST /api/ig → message events (signed with the app secret).
+// Cloudflare secrets needed (all three, or this stays switched off):
+//   IG_VERIFY_TOKEN  any random string; type the same one into Meta's webhook setup
+//   IG_APP_SECRET    the Meta app's "Instagram app secret" (checks the webhook really came from Meta)
+//   IG_DM_TOKEN      Instagram user access token for the SaveSort account with instagram_business_manage_messages
+// Nothing is stored: the reel's caption passes through to Claude and the reply goes back to the sender.
+import { allowed } from "../_lib.js";
+import { judge, readLink } from "./link.js";
+import { count } from "../_stats.js";
+
+const enc = new TextEncoder();
+const LABEL = { worth_doing: "✅ Do it", needs_video: "▶️ Watch it", be_careful: "❌ Skip it" };
+
+async function validSignature(env, raw, header) {
+  if (!env.IG_APP_SECRET || !header || !header.startsWith("sha256=")) return false;
+  const key = await crypto.subtle.importKey("raw", enc.encode(env.IG_APP_SECRET), { name: "HMAC", hash: "SHA-256" }, false, ["verify"]);
+  const hex = header.slice(7);
+  if (!/^[0-9a-f]{64}$/i.test(hex)) return false;
+  const sig = new Uint8Array(hex.match(/../g).map(h => parseInt(h, 16)));
+  return crypto.subtle.verify("HMAC", key, sig, enc.encode(raw));
+}
+
+async function reply(env, to, text) {
+  const v = env.IG_API_VERSION || "v24.0";
+  const r = await fetch(`https://graph.instagram.com/${v}/me/messages`, {
+    method: "POST",
+    headers: { authorization: `Bearer ${env.IG_DM_TOKEN}`, "content-type": "application/json" },
+    body: JSON.stringify({ recipient: { id: to }, message: { text: text.slice(0, 990) } }),
+  });
+  if (!r.ok) console.log(`ig: send failed ${r.status} ${(await r.text()).slice(0, 300)}`);
+}
+
+async function handle(env, ctx, ev) {
+  const from = ev.sender && ev.sender.id, m = ev.message;
+  if (!from || !m || m.is_echo || m.is_deleted) return;
+  if (!await allowed(env.LINK_LIMIT, "ig:" + from)) return reply(env, from, "Sorty needs a breather 😮‍💨 Send the next one in a minute.");
+  let src = null;
+  const reel = (m.attachments || []).find(a => a && ["ig_reel", "reel", "ig_post", "share"].includes(a.type) && a.payload);
+  if (reel && (reel.payload.title || "").trim()) src = { platform: "instagram", caption: reel.payload.title, title: "" };
+  else if (m.text) {
+    const url = (m.text.match(/https?:\/\/\S+/) || [])[0];
+    if (url) src = await readLink(url);
+    else if (m.text.trim().length > 40) src = { platform: "caption", caption: m.text.trim(), title: "" };
+  }
+  if (!src) {
+    if (reel) return reply(env, from, "That reel has no caption, so there's nothing for Sorty to judge. Watch it and decide yourself 👀");
+    return reply(env, from, "Send me a reel (tap ➤ Share on any reel, then pick SaveSort) or paste a TikTok/YouTube link, and I'll tell you if it's worth your time.");
+  }
+  count(env, ctx, "link");
+  const res = await judge(env, src);
+  if (res.error) return reply(env, from, "Sorty's brain is offline for a sec. Try again in a few minutes.");
+  count(env, ctx, "link_ok");
+  const v = res.data;
+  const lines = [
+    `${LABEL[v.verdict] || "▶️ Watch it"}${v.locked ? " · 🔒 Locked" : ""} · ${v.topic}`,
+    v.title,
+    v.move ? `\nYour move: ${v.move}` : "",
+    v.why ? `Why: ${v.why}` : "",
+    v.dig ? `\nSorty can dig into: ${v.dig}\nFull breakdown → savesortai.com` : "\nSort your whole saved tab free → savesortai.com",
+  ].filter(Boolean);
+  return reply(env, from, lines.join("\n"));
+}
+
+export async function onIG({ request, env, ctx }) {
+  const url = new URL(request.url);
+  if (request.method === "GET") {
+    const ok = env.IG_VERIFY_TOKEN && url.searchParams.get("hub.mode") === "subscribe" && url.searchParams.get("hub.verify_token") === env.IG_VERIFY_TOKEN;
+    return ok ? new Response(url.searchParams.get("hub.challenge") || "", { status: 200 }) : new Response("Forbidden", { status: 403 });
+  }
+  const raw = await request.text();
+  if (!await validSignature(env, raw, request.headers.get("x-hub-signature-256"))) return new Response("Bad signature", { status: 401 });
+  if (!env.IG_DM_TOKEN) return new Response("OK");  // not switched on yet
+  let body; try { body = JSON.parse(raw); } catch { return new Response("OK"); }
+  const events = (body.entry || []).flatMap(e => e.messaging || []);
+  // Answer Meta straight away (it retries slow webhooks) and do the work in the background.
+  ctx.waitUntil(Promise.all(events.map(ev => handle(env, ctx, ev).catch(e => console.log("ig: " + e)))));
+  return new Response("OK");
+}

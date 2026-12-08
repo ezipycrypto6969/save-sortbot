@@ -342,15 +342,19 @@ async function activate(){
 const VERDICT = { worth_doing: ["go","Do it"], needs_video: ["thin","Watch it"], be_careful: ["warn","Skip it"] };
 function bdHTML(b){
   if (b.error) return `<div class="bd"><p class="err">${esc(b.error)}</p></div>`;
-  if (b.loading) return `<div class="bd"><p>Writing your breakdown…</p></div>`;
-  const tools = (b.tools||[]).filter(t => t && t.name).slice(0, 3).map(t => `<li>${t.url && /^https:\/\//.test(t.url) ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a>` : esc(t.name)}${t.note ? ` · ${esc(t.note)}` : ""}</li>`).join("");
+  if (b.loading) return `<div class="bd"><p class="bd-loading"><span class="v-spin" aria-hidden="true"></span>Sorty is digging: checking the real source, prices and free alternatives…</p></div>`;
+  const link = (u, t) => u && /^https:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="sr"> (opens in a new tab)</span></a>` : esc(t);
+  const tools = (b.tools||[]).filter(t => t && t.name).slice(0, 3).map(t => `<li>${link(t.url, t.name)}${t.price ? ` <span class="bd-price">${esc(t.price)}</span>` : ""}${t.note ? ` · ${esc(t.note)}` : ""}</li>`).join("");
+  const src = (b._sources||[]).slice(0, 5).map(x => `<li>${link(x.url, x.title)}</li>`).join("");
   return `<div class="bd bd5">
+    ${b.hidden?`<p class="bd-hidden"><span>What the reel didn't tell you</span>${esc(b.hidden)}</p>`:""}
+    ${b.unlocked?`<p class="bd-unlocked"><span>Unlocked, no comment needed</span>${esc(b.unlocked)}</p>`:""}
     ${b.move?`<p class="bd-move"><span>Your move</span>${esc(b.move)}</p>`:""}
-    ${b.what?`<p>${esc(b.what)}</p>`:""}
     ${(b.steps||[]).length?`<ol class="bd-steps">${b.steps.slice(0, 5).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`:""}
     ${tools?`<ul class="bd-tools">${tools}</ul>`:""}
-    <div class="bd-kv">${b.cost?`<div><h5>Cost</h5><p>${esc(b.cost)}</p></div>`:""}${b.catch?`<div class="catch"><h5>The catch</h5><p>${esc(b.catch)}</p></div>`:""}</div>
-    <p class="fine">AI-written from the reel's caption. Check prices and rules before you spend money.</p></div>`;
+    <div class="bd-kv">${b.time?`<div><h5>Time to a first result</h5><p>${esc(b.time)}</p></div>`:""}${b.cost?`<div><h5>Cost</h5><p>${esc(b.cost)}</p></div>`:""}${b.better?`<div><h5>Better or cheaper</h5><p>${esc(b.better)}</p></div>`:""}${b.catch?`<div class="catch"><h5>The catch</h5><p>${esc(b.catch)}</p></div>`:""}</div>
+    ${src?`<details class="bd-src"><summary>Checked ${b._sources.length} source${b._sources.length===1?"":"s"}</summary><ul>${src}</ul></details>`:""}
+    <p class="fine">AI-written from the reel's caption${b._searched?" and a web search":""}. Check prices and rules before you spend money.</p></div>`;
 }
 async function breakdown(btn){
   const r = REPORT[Number(btn.closest(".item").dataset.i)]; if (!r || r.bd && !r.bd.error) return;
@@ -396,13 +400,14 @@ try { restoreReport(); } catch (e) { console.error(e); }
 
   function card(r, fresh){
     const k = V[r.verdict] || "thin";
-    const pro = PRO.code ? `<button class="locked pro" type="button" data-sbd>Break it down</button>`
-      : `<button class="locked" type="button" data-sup><svg aria-hidden="true"><use href="#i-lock"/></svg>Full breakdown with Pro</button>`;
+    const pro = PRO.code ? `<button class="locked pro" type="button" data-sbd>Dig into it</button>`
+      : `<button class="locked" type="button" data-sup><svg aria-hidden="true"><use href="#i-lock"/></svg>Dig into it with Pro</button>`;
     return `<div class="verdict v-${k}${fresh ? " fresh" : ""}">
       <div class="v-top"><span class="v-stamp">${tag(k)}${r.locked ? tag("gate") : ""}</span><span class="tag tag-topic">${esc(r.topic)}</span><span class="v-plat">${esc(PLAT[r.platform] || "")}</span></div>
       <h4>${esc(r.title)}</h4>
       ${r.move ? `<p class="v-move"><span>Your move</span>${esc(r.move)}</p>` : ""}
       ${r.why ? `<p class="v-why">${esc(r.why)}</p>` : ""}
+      ${r.dig && !r.bd ? `<p class="v-dig"><span>Sorty can dig into</span>${esc(r.dig)}</p>` : ""}
       <div class="actions">${r.url && /^https:\/\//.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Open reel<span class="sr"> (opens in a new tab)</span></a>` : ""}${r.caption ? pro : ""}</div>
       ${r.bd ? bdHTML(r.bd) : ""}
     </div>`;
@@ -431,7 +436,7 @@ try { restoreReport(); } catch (e) { console.error(e); }
         if (d.needCaption) { input.value = ""; input.placeholder = "Paste the reel's caption here…"; input.focus(); }
         return;
       }
-      const r = { platform: d.platform, url: d.url, caption: d.caption, title: d.title, topic: d.topic, verdict: d.verdict, locked: d.locked, move: d.move, why: d.why, at: Date.now() };
+      const r = { platform: d.platform, url: d.url, caption: d.caption, title: d.title, topic: d.topic, verdict: d.verdict, locked: d.locked, move: d.move, why: d.why, dig: d.dig, at: Date.now() };
       const list = load().filter(x => !(r.url && x.url === r.url)); list.unshift(r); store(list);
       show(r, true); renderList(); input.value = ""; input.placeholder = "Paste the next one…";
     } catch (e) { out.innerHTML = `<p class="send-err">Couldn't reach SaveSort. Check your connection and try again.</p>`; }
