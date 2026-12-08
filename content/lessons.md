@@ -1,5 +1,7 @@
 # Reel lessons (updated Sat 5 Dec 2026, by the analyst)
 
+> **Owner decision, 8 Dec 2026:** 1 story reel a day at 7:30pm Perth replaces 3 template reels a day. Reason: ~100 template reels got a median ~150 views, 5–7% watched and 0 followers, while the story reels held people about 3× longer. Non-story reels queued for 3am/7am were set to `held`. Judge stories on Instagram views, % watched and follows.
+
 Data: `stats/summary.md` (4 Dec 09:25 Perth) + queue `stats`. Judged this week = posted 29 Nov–1 Dec (8 reels); 2–4 Dec are early signs. Instagram posting works again from 29 Nov (the 26–28 Nov reels were skipped on IG). **Those 10 skipped reels are live on YouTube and TikTok but have no stats** (`status: skipped` isn't collected), so `midnight-algorithm` (story), `ten-second-find` (crazy-hook) and `watch-them-sort` (before-after) can't be judged.
 
 **How to read the numbers.** TikTok gives nearly every reel 70–330 views and 1.2–3.5 s watched whatever it is; 1 new follower ever. Judge on Instagram views + IG avg watch and YouTube views. Ignore `156-zero` / `full-tutorial` >100% watched (glitches). IG avg watch on under 10 views is noise.

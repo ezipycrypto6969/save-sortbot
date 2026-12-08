@@ -8,6 +8,11 @@
   // Rate limits (per Cloudflare location): breakdowns 10 a minute per Pro member and per IP; owner/activate 5 a minute per IP.
   "ratelimits": [
     { "name": "BD_LIMIT", "namespace_id": "7301", "simple": { "limit": 10, "period": 60 } },
-    { "name": "OWNER_LIMIT", "namespace_id": "7302", "simple": { "limit": 5, "period": 60 } }
-  ]
+    { "name": "OWNER_LIMIT", "namespace_id": "7302", "simple": { "limit": 5, "period": 60 } },
+    // Free "paste a link" verdicts: 6 a minute per IP, so nobody can drain the Claude API credit.
+    { "name": "LINK_LIMIT", "namespace_id": "7303", "simple": { "limit": 6, "period": 60 } }
+  ],
+  // Site counters (visits, sorts, links, Pro): one SQLite Durable Object. Counts only, no personal data.
+  "durable_objects": { "bindings": [{ "name": "COUNTER", "class_name": "Counter" }] },
+  "migrations": [{ "tag": "v1-counter", "new_sqlite_classes": ["Counter"] }]
 }

@@ -30,6 +30,18 @@ window.addEventListener("unhandledrejection", e => { const el = document.getElem
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const tag = k => `<span class="tag ${TAGS[k][0]}">${TAGS[k][1]}</span>`;
 
+/* site counters: adds 1 to a daily total on our own server. No IDs, no cookies, no links or captions. */
+function track(ev){ try { const b = new Blob([ev], {type: "text/plain"}); if (!(navigator.sendBeacon && navigator.sendBeacon("/api/e", b))) fetch("/api/e", {method: "POST", body: ev, keepalive: true}); } catch (e) {} }
+(function(){  // one visit per tab session, tagged with the kind of site it came from
+  try { if (sessionStorage.getItem("ss-v")) return; sessionStorage.setItem("ss-v", "1"); } catch (e) {}
+  const utm = (new URLSearchParams(location.search).get("utm_source") || "").toLowerCase();
+  let ref = ""; try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+  const s = utm + " " + ref;
+  const src = /instagram|\big\b/.test(s) ? "ig" : /tiktok|\btt\b/.test(s) ? "tt" : /youtube|youtu\.be|\byt\b/.test(s) ? "yt"
+    : /google|bing|duckduckgo|yahoo|ecosia|brave|perplexity|chatgpt/.test(s) ? "search" : ref && !/savesortai\.com$/.test(ref) ? "other" : "direct";
+  track("visit:" + src);
+})();
+
 /* marquee */
 (function(){
   const half = Math.ceil(QUOTES.length/2);
@@ -128,7 +140,7 @@ function parseJSON(str){
 /* report */
 let REPORT = [], fTopic = "all", fLabel = "all";
 function buildReport(items, isSample, quiet){
-  if (!isSample && !quiet) { rememberReport(items); const lr = document.getElementById("lastrun"); if (lr) lr.classList.remove("on"); }
+  if (!isSample && !quiet) { track("sort"); rememberReport(items); const lr = document.getElementById("lastrun"); if (lr) lr.classList.remove("on"); }
   REPORT = items.map(x => Object.assign({}, x, classify(x.caption)));
   fTopic = "all"; fLabel = "all";
   $("#r-sample").hidden = !isSample;
@@ -175,7 +187,7 @@ function renderItems(){
 $("#r-topics").addEventListener("click", e => { const b = e.target.closest(".bar"); if (!b) return; fTopic = b.dataset.t; renderTopics(); renderItems(); });
 $("#r-filters").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; fLabel = b.dataset.l; renderFilters(); renderItems(); });
 $("#r-items").addEventListener("click", e => {
-  if (e.target.closest("[data-up]")) { if (CONFIG.link) location.href = CONFIG.link; else $("#upsell").scrollIntoView({behavior:"smooth", block:"center"}); }
+  if (e.target.closest("[data-up]")) { track("pro_click"); if (CONFIG.link) location.href = CONFIG.link; else $("#upsell").scrollIntoView({behavior:"smooth", block:"center"}); }
   const b = e.target.closest("[data-bd]"); if (b) breakdown(b);
 });
 
@@ -227,7 +239,7 @@ const drop = $("#drop");
 ["dragenter","dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
 ["dragleave","drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
 drop.addEventListener("drop", e => handleFile(e.dataTransfer.files[0]));
-$("#sample").addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); buildReport(SAMPLE.map(([caption,url]) => ({caption, url, user:""})), true); });
+$("#sample").addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); track("sample"); buildReport(SAMPLE.map(([caption,url]) => ({caption, url, user:""})), true); });
 
 /* drop the zip anywhere on the page */
 let dragDepth = 0;
@@ -331,13 +343,13 @@ const VERDICT = { worth_doing: ["go","Do it"], needs_video: ["thin","Watch it"],
 function bdHTML(b){
   if (b.error) return `<div class="bd"><p class="err">${esc(b.error)}</p></div>`;
   if (b.loading) return `<div class="bd"><p>Writing your breakdown…</p></div>`;
-  const tools = (b.tools||[]).filter(t => t && t.name).map(t => `<li>${t.url && /^https:\/\//.test(t.url) ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a>` : esc(t.name)}${t.note ? ` · ${esc(t.note)}` : ""}</li>`).join("");
-  return `<div class="bd">
-    <p>${esc(b.what||"")}</p>
-    ${tools?`<h5>Tools</h5><ul>${tools}</ul>`:""}
-    ${(b.steps||[]).length?`<h5>Steps</h5><ol>${b.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`:""}
-    ${b.cost?`<h5>Cost</h5><p>${esc(b.cost)}</p>`:""}
-    ${b.catch?`<h5>The catch</h5><p>${esc(b.catch)}</p>`:""}
+  const tools = (b.tools||[]).filter(t => t && t.name).slice(0, 3).map(t => `<li>${t.url && /^https:\/\//.test(t.url) ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a>` : esc(t.name)}${t.note ? ` · ${esc(t.note)}` : ""}</li>`).join("");
+  return `<div class="bd bd5">
+    ${b.move?`<p class="bd-move"><span>Your move</span>${esc(b.move)}</p>`:""}
+    ${b.what?`<p>${esc(b.what)}</p>`:""}
+    ${(b.steps||[]).length?`<ol class="bd-steps">${b.steps.slice(0, 5).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`:""}
+    ${tools?`<ul class="bd-tools">${tools}</ul>`:""}
+    <div class="bd-kv">${b.cost?`<div><h5>Cost</h5><p>${esc(b.cost)}</p></div>`:""}${b.catch?`<div class="catch"><h5>The catch</h5><p>${esc(b.catch)}</p></div>`:""}</div>
     <p class="fine">AI-written from the reel's caption. Check prices and rules before you spend money.</p></div>`;
 }
 async function breakdown(btn){
@@ -356,6 +368,7 @@ async function breakdown(btn){
   } catch (e) { r.bd = { error: "Couldn't reach SaveSort. Check your connection and try again." }; }
   renderItems();
 }
+["#pro-buy", "#upsell-btn"].forEach(id => { const el = $(id); if (el) el.addEventListener("click", () => { if (!PRO.code && CONFIG.link) track("pro_click"); }); });
 try { proButtons(); activate(); owner(); } catch (e) { console.error(e); }
 try { restoreReport(); } catch (e) { console.error(e); }
 
@@ -368,4 +381,85 @@ try { restoreReport(); } catch (e) { console.error(e); }
     board.style.transform = `rotateY(${-13 + x * 10}deg) rotateX(${7 - y * 8}deg) rotateZ(.6deg)`;
   });
   stage.addEventListener("pointerleave", () => { board.style.transform = ""; });
+})();
+
+/* "Send it to Sorty": paste one reel link (TikTok, YouTube, Instagram) or its caption, get an instant verdict.
+   Also works from a link like savesortai.com/?u=REEL_LINK (for share buttons and phone shortcuts). */
+(function(){
+  const form = $("#send"); if (!form) return;
+  const input = $("#send-in"), go = $("#send-go"), out = $("#send-out"), pasteBtn = $("#send-paste");
+  const SENT = "savesort-sent", V = { worth_doing: "go", needs_video: "thin", be_careful: "warn" };
+  const PLAT = { tiktok: "TikTok", youtube: "YouTube", instagram: "Instagram", caption: "Caption" };
+  const load = () => { try { return JSON.parse(localStorage.getItem(SENT) || "[]"); } catch (e) { return []; } };
+  const store = list => { try { localStorage.setItem(SENT, JSON.stringify(list.slice(0, 50))); } catch (e) {} };
+  let current = null;
+
+  function card(r, fresh){
+    const k = V[r.verdict] || "thin";
+    const pro = PRO.code ? `<button class="locked pro" type="button" data-sbd>Break it down</button>`
+      : `<button class="locked" type="button" data-sup><svg aria-hidden="true"><use href="#i-lock"/></svg>Full breakdown with Pro</button>`;
+    return `<div class="verdict v-${k}${fresh ? " fresh" : ""}">
+      <div class="v-top"><span class="v-stamp">${tag(k)}${r.locked ? tag("gate") : ""}</span><span class="tag tag-topic">${esc(r.topic)}</span><span class="v-plat">${esc(PLAT[r.platform] || "")}</span></div>
+      <h4>${esc(r.title)}</h4>
+      ${r.move ? `<p class="v-move"><span>Your move</span>${esc(r.move)}</p>` : ""}
+      ${r.why ? `<p class="v-why">${esc(r.why)}</p>` : ""}
+      <div class="actions">${r.url && /^https:\/\//.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Open reel<span class="sr"> (opens in a new tab)</span></a>` : ""}${r.caption ? pro : ""}</div>
+      ${r.bd ? bdHTML(r.bd) : ""}
+    </div>`;
+  }
+  function renderList(){
+    const list = load();
+    $("#sent").hidden = !list.length;
+    $("#sent-n").textContent = list.length ? `(${list.length})` : "";
+    const counts = { go: 0, thin: 0, warn: 0 }; list.forEach(r => counts[V[r.verdict] || "thin"]++);
+    $("#sent-list").innerHTML = list.map((r, i) => `<li><button type="button" data-open="${i}">${tag(V[r.verdict] || "thin")}<span class="s-title">${esc(r.title)}</span><span class="s-move">${esc(r.move || "")}</span></button></li>`).join("");
+  }
+  function show(r, fresh){ current = r; out.innerHTML = card(r, fresh); }
+
+  async function send(text){
+    text = (text || "").trim();
+    const link = text.match(/https?:\/\/(?:[\w-]+\.)*(?:tiktok\.com|youtube\.com|youtu\.be|instagram\.com)\/\S+/i);
+    if (link && text.length - link[0].length < 120) text = link[0];  // "Check this out https://…" from a share sheet → just the link
+    if (!text) { out.innerHTML = `<p class="send-err">Paste a reel link or its caption first.</p>`; input.focus(); return; }
+    go.disabled = true; go.textContent = "Sorting…";
+    out.innerHTML = `<div class="verdict loading" role="status"><span class="v-spin" aria-hidden="true"></span>Sorty is reading it…</div>`;
+    try {
+      const res = await fetch("/api/link", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ input: text }) });
+      const d = await res.json();
+      if (!res.ok || d.error) {
+        out.innerHTML = `<p class="send-err">${esc(d.error || "Something went wrong. Try again.")}</p>`;
+        if (d.needCaption) { input.value = ""; input.placeholder = "Paste the reel's caption here…"; input.focus(); }
+        return;
+      }
+      const r = { platform: d.platform, url: d.url, caption: d.caption, title: d.title, topic: d.topic, verdict: d.verdict, locked: d.locked, move: d.move, why: d.why, at: Date.now() };
+      const list = load().filter(x => !(r.url && x.url === r.url)); list.unshift(r); store(list);
+      show(r, true); renderList(); input.value = ""; input.placeholder = "Paste the next one…";
+    } catch (e) { out.innerHTML = `<p class="send-err">Couldn't reach SaveSort. Check your connection and try again.</p>`; }
+    finally { go.disabled = false; go.textContent = "Sort it"; }
+  }
+  form.addEventListener("submit", e => { e.preventDefault(); send(input.value); });
+  input.addEventListener("paste", () => setTimeout(() => { if (/^https?:\/\/\S+$/.test(input.value.trim())) send(input.value); }, 0));  // a pasted link sorts itself
+  if (navigator.clipboard && navigator.clipboard.readText) {
+    pasteBtn.hidden = false;
+    pasteBtn.addEventListener("click", async () => { try { const t = await navigator.clipboard.readText(); if (t) { input.value = t; send(t); } else input.focus(); } catch (e) { input.focus(); } });
+  }
+  out.addEventListener("click", async e => {
+    if (e.target.closest("[data-sup]")) { track("pro_click"); if (CONFIG.link) location.href = CONFIG.link; return; }
+    if (!e.target.closest("[data-sbd]") || !current || (current.bd && !current.bd.error)) return;
+    current.bd = { loading: true }; show(current);
+    try {
+      const res = await fetch("/api/breakdown", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ code: PRO.code, caption: current.caption, url: current.url }) });
+      const d = await res.json();
+      if (d.code && d.code !== PRO.code) saveCode(d.code);
+      if (res.status === 403) saveCode("");
+      current.bd = d.breakdown || { error: d.error || "Something went wrong. Try again." };
+    } catch (err) { current.bd = { error: "Couldn't reach SaveSort. Check your connection and try again." }; }
+    show(current);
+  });
+  $("#sent-list").addEventListener("click", e => { const b = e.target.closest("[data-open]"); if (!b) return; const r = load()[Number(b.dataset.open)]; if (r) { show(r); out.scrollIntoView({ block: "nearest" }); } });
+  $("#sent-clear").addEventListener("click", () => { try { localStorage.removeItem(SENT); } catch (e) {} out.innerHTML = ""; current = null; renderList(); });
+  renderList();
+  // savesortai.com/?u=LINK (or ?url= / ?text=, as phone share sheets send it): sort it straight away
+  const q = new URLSearchParams(location.search), shared = q.get("u") || q.get("url") || q.get("text");
+  if (shared) { history.replaceState(null, "", location.pathname + "#try"); input.value = shared; $("#try").scrollIntoView({ block: "start" }); send(shared); }
 })();

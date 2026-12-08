@@ -31,7 +31,9 @@ The sorting happens entirely in the visitor's browser. The file is never uploade
 
 - **Free sorter (live):** sorts by topic, labels Do it / Watch it / Skip it, flags Locked ("comment GUIDE" / DM gating), runs in the browser, no limit, re-sort any time, remembers the last report on the device only.
 - **Pro (live):** A$1.99 a week through a Stripe Payment Link, no free trial. AI breakdowns (what it is, tools, steps, cost, the catch) written from a reel's caption with Anthropic's Claude. Pro code to use it on other devices. Cancel any time; full refund within 14 days of a charge.
-- **Does not exist (never promise):** TikTok or YouTube saves, watching videos or transcripts, an app, monthly refresh, accounts.
+- **Send it to Sorty (live, free, 8 Dec 2026):** paste ONE TikTok, YouTube Shorts or Instagram link (or a caption) into the box at the top of `#try`; the server reads that reel's public caption/title and Claude gives an instant verdict (Do it / Watch it / Skip it, Locked, topic, "your move"). Rate limited 6 a minute per IP. The list of sent reels stays in the visitor's browser. Also works from `savesortai.com/?u=REEL_LINK`.
+- **Site counters (live, 8 Dec 2026):** daily totals only (visits by source, sample, sorts, links, breakdowns, Pro clicks, new Pro) in a Durable Object. Owner view: `savesortai.com/api/stats` (owner key). JSON for n8n: POST `/api/stats` with `{"key": OWNER_KEY}`.
+- **Does not exist (never promise):** sorting a whole TikTok or YouTube saved list, watching videos or transcripts, an app, monthly refresh, accounts.
 - No third-party requests: self-hosted fonts (Bricolage Grotesque, Figtree), no analytics, strict CSP in `site/public/_headers`.
 - Page hooks used by the reel capture script must keep their names: `#try`, `#drop`, `#file`, `#report`, `#r-stats .rstat`, `#r-topics .bar`, `.chip[data-l]`, `.nav`, `SAMPLE`, `buildReport`.
 - Build-enforced SEO rules: title ≤ 60 characters, description 70–160, one h1, alt text on images, posts link to `/#try` and another post.

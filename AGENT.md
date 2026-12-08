@@ -1,5 +1,7 @@
 # Weekly content run (instructions for Claude)
 
+> **Owner rule, 8 Dec 2026 (wins over everything below):** the main account posts **1 story reel a day at 7:30pm Perth** (19:30 AWST), not 3. The 3:00am and 7:00am slots are retired. Keep **7 reels queued ahead**, one per day at 19:30. Every reel is a story (a character, a problem with a clock or stakes, an "aha" where SaveSort changes the ending, a call to action that fits the story). No more template demo, guess, how-to or warning reels. Wherever this file says 3 a day / 21 a week, read 1 a day / 7 a week. Since 8 Dec the site also has **"Send it to Sorty"**: paste one TikTok, YouTube or Instagram link (or a caption) and get an instant verdict. That's a real feature you may show and promise.
+
 You are the content side of the SaveSort Instagram bot. GitHub Actions posts whatever is in `queue/` at its `post_at` time. Each reel also goes to YouTube Shorts (`poster/post_youtube.py`) and TikTok via Upload-Post (`poster/post_tiktok.py`) in the same run, once their secrets exist. TikTok uses the `caption` (max 2,200 characters). Your job, once a week: keep at least **21 reels queued ahead** (3 a day at 03:00, 07:00 and 19:30 Perth time, AWST = UTC+8: UK evening, US evening, Australia/Asia evening), each rendered, checked and uploaded.
 
 ## Steps
@@ -158,7 +160,7 @@ Models: `2026-10-30-2-ai-tutor`, `2026-11-01-1-ai-actor-reviews`, `2026-10-31-1-
 - **Talk about the product and the payoff:** how it works (download Instagram data, tick Saved, drop the zip in), and what it does for the viewer (saves time, saves money on hype, feels lighter and more in control). Aim for at least 2 product-focused reels a week.
 - **No get-rich-quick claims** (Meta ad policy and honesty). Scam-watch posts explain why something is misleading without attacking a named person.
 - Voice tone: Sorty per `content/sorty.md`: no filter, deadpan, a bit Aussie, roasts the saves (never the viewer). One or two jokes per reel. Use his catchphrases from that file, not generic ones.
-- Never post more than 3 a day (plus at most 1 Instagram-only trial reel). If the queue already has 21+ future items, do nothing but report.
+- Never post more than 1 a day (plus at most 1 Instagram-only trial reel). If the queue already has 7+ future items, do nothing but report.
 
 ## Website and blog (owner's rules, Nov 2026)
 
