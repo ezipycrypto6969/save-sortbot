@@ -2,7 +2,7 @@
   "id": "2026-12-09-3-party-saturday",
   "post_at": "2026-12-09T19:30:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -142,5 +142,14 @@
     "avg": 8.0,
     "rounds": 3
   },
-  "checked_at": "2026-12-06T15:09:38+08:00"
+  "checked_at": "2026-12-06T15:09:38+08:00",
+  "posted_at": "2026-12-09T11:27:21+00:00",
+  "media_id": "17924234202462565",
+  "permalink": "https://www.instagram.com/reel/Dgud_SSNfkA/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "R4Ydo2pXWSs",
+    "url": "https://youtube.com/shorts/R4Ydo2pXWSs",
+    "posted_at": "2026-12-09T11:27:23+00:00"
+  }
 }
