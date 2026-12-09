@@ -158,21 +158,21 @@
   },
   "stats": {
     "instagram": {
-      "views": 2,
-      "reach": 2,
-      "likes": 1,
+      "views": 4,
+      "reach": 3,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 3.4
+      "avg_watch_s": 6.8
     },
     "youtube": {
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0
     },
-    "total_views": 5,
-    "total_engagement": 1,
-    "updated": "2026-12-08T11:13:16+00:00"
+    "total_views": 8,
+    "total_engagement": 2,
+    "updated": "2026-12-09T11:55:36+00:00"
   }
 }
