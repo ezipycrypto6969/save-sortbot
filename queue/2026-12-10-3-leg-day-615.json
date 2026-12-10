@@ -2,7 +2,7 @@
   "id": "2026-12-10-3-leg-day-615",
   "post_at": "2026-12-10T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -151,5 +151,14 @@
     "avg": 8.0,
     "rounds": 3
   },
-  "checked_at": "2026-12-06T15:09:38+08:00"
+  "checked_at": "2026-12-06T15:09:38+08:00",
+  "posted_at": "2026-12-10T11:27:06+00:00",
+  "media_id": "18420754291080719",
+  "permalink": "https://www.instagram.com/reel/DgxCz-Th_Id/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "SCUcjF7mKus",
+    "url": "https://youtube.com/shorts/SCUcjF7mKus",
+    "posted_at": "2026-12-10T11:27:08+00:00"
+  }
 }
