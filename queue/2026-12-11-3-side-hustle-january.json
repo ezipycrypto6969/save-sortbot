@@ -2,7 +2,7 @@
   "id": "2026-12-11-3-side-hustle-january",
   "post_at": "2026-12-11T19:30:00+08:00",
   "format": "demo",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -152,5 +152,14 @@
     "avg": 8.13,
     "rounds": 2
   },
-  "checked_at": "2026-12-06T15:09:38+08:00"
+  "checked_at": "2026-12-06T15:09:38+08:00",
+  "posted_at": "2026-12-11T11:27:16+00:00",
+  "media_id": "17997733014059264",
+  "permalink": "https://www.instagram.com/reel/DgznmbOMFIb/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "XtfAqcgAP18",
+    "url": "https://youtube.com/shorts/XtfAqcgAP18",
+    "posted_at": "2026-12-11T11:27:19+00:00"
+  }
 }
