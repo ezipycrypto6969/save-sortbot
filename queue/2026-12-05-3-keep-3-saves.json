@@ -197,18 +197,16 @@
       "comments": 0
     },
     "tiktok": {
-      "views": 86,
+      "views": 89,
       "likes": 2,
       "comments": 0,
       "shares": 0,
-      "saved": 0,
       "new_followers": 0,
-      "profile_views": 0,
-      "avg_watch_s": 2.41,
-      "full_watch_rate": 0.0102
+      "avg_watch_s": 2.36,
+      "full_watch_rate": 0.01
     },
-    "total_views": 96,
+    "total_views": 99,
     "total_engagement": 2,
-    "updated": "2026-12-11T15:42:24+00:00"
+    "updated": "2026-12-12T15:02:31+00:00"
   }
 }
