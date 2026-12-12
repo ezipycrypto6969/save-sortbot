@@ -6,24 +6,39 @@ The Sunday content run reads this with `stats/summary.md` and updates it every w
 
 | Style | What it is | Model reels | Weekly slots |
 |---|---|---|---|
-| `base` | Owner's main format. The saved-reel problem first (with a number), SaveSort shown by scene 3, then useful info only as proof of what SaveSort found. Product-first (AGENT.md). | `2026-11-10-3-guess-useful`, `2026-10-31-1-guess-30`, `2026-11-10-2-export-saves`, `2026-11-08-3-junk-drawer`, `2026-11-01-2-find-that-reel`, `2026-11-16-2-study-tips`, `2026-11-19-3-before-2027`, `2026-11-25-1-who-sees-saves` (real question). Story shape: `2026-11-14-ep01-gym-bro`, `2026-11-14-ep02-10k-bet` | 17 (incl. 3 clock stories at 19:30, 2 real-question, 0 guess, 0 download/zip topics, 5 "result-first" tests; from 7 Dec). Clock-story model: `2026-12-03-3-gym-at-6` |
-| `funny-ad` | Funny product ad. Sorty, one running joke, quick walkthrough of the sorter, strong end card. | `2026-11-13-2-mate-40-reels`, `2026-11-09-2-lost-and-found`, `2026-10-29-3-rip-saved-tab` | 1 (07:00; cut 21 Nov, 28 Nov and 5 Dec: worst regular style 4 weeks running, median 120 views vs base 158). Model now: `2026-12-01-2-january-workouts` |
+| `base` | Owner's main format. The saved-reel problem first (with a number), SaveSort shown by scene 3, then useful info only as proof of what SaveSort found. Product-first (AGENT.md). | `2026-11-10-3-guess-useful`, `2026-10-31-1-guess-30`, `2026-11-10-2-export-saves`, `2026-11-08-3-junk-drawer`, `2026-11-01-2-find-that-reel`, `2026-11-16-2-study-tips`, `2026-11-19-3-before-2027`, `2026-11-25-1-who-sees-saves` (real question). Story shape: `2026-11-14-ep01-gym-bro`, `2026-11-14-ep02-10k-bet` | 7 (from 14 Dec): all stories at 19:30 (owner rule 8 Dec), each a different situation and scene order; 3 tagged `"test": "question-story"`, 4 with `"cta": "dm"`. Story models: `2026-12-03-3-gym-at-6` (shape only, don't copy its lines), `2026-11-29-2b-nice-rental`, Sorty Ep 1/2 |
+| `funny-ad` | Funny product ad. Sorty, one running joke, quick walkthrough of the sorter, strong end card. | `2026-11-13-2-mate-40-reels`, `2026-11-09-2-lost-and-found`, `2026-10-29-3-rip-saved-tab` | 0 (paused 12 Dec: owner rule 8 Dec allows only story reels. A funny story still counts as `base`. Before that: cut 4 weeks running as worst regular style, median 120 views vs base 158) |
 
 ## Experiments
 
 Each week runs 3 experiment reels (1 to 3 new styles). Name them `exp-<short-name>`. Record each one here: start week, idea, result.
 
+**From 14 Dec (owner rule, 1 story a day): no separate experiment styles.** Tests run inside the 7 stories as `"test"` tags (see `content/lessons.md`): `question-story` (3 reels), plus the `dm` call to action (4 reels).
+
 | Style | Started | Idea | Status | Result |
 |---|---|---|---|---|
-| `exp-before-after` | week of 2 Nov 2026 | The messy saved tab, then the sorted SaveSort list (real screens only). 1 slot. | running, 1 slot | 5 Dec: still 2 judged. `watch-them-sort` was skipped on IG and its YT/TikTok stats aren't collected; `3-minutes-vs-1-tap` (1 day) 57 views, IG 6. Fewer than 3 judged, so it keeps 1 slot. 28 Nov: 2 judged: `before-after` 66, `one-pile` 257 views; engagement 7.6% / 3.9% vs base 3.5%, so it beats base on 2 reels and keeps running. But IG views only 12 and 6: the wins are TikTok, which treats every reel alike. Kept at 1 slot (not raised) for that reason. `watch-them-sort` (26 Nov) not on Instagram yet (poster failure). 21 Nov: 1 judged (`before-after` 66 views, 7.6%); `one-pile` (1 day) 184 views but IG 5 / 1.4 s. Fewer than 3 judged, so it keeps running. 14 Nov: `before-after` (2 days) 63 views, IG 11 / 2.2 s. 0 judged; judge Sat 21 Nov. Week of 16 Nov: `one-pile` Week of 23 Nov: `watch-them-sort` (pile grid → drop → after topics screen; no chips visible). |
-| `exp-signs` | week of 7 Dec 2026 | "3 signs your saved tab is a junk drawer": a `count` 3-2-1 about the viewer's pile, SaveSort shown by scene 3, sorted screen as the fix. | starting, 1 slot | — |
-| `exp-myth-fact` | week of 7 Dec 2026 | One common belief about Instagram saves ("people get told when you save their post"), then the Help-Centre fact, then SaveSort sorting the pile. Not AI topics. | starting, 1 slot | — |
 
 ## Experiment ideas (general public, marketing-focused, no fake people or testimonials)
+
+All must now be stories (owner rule 8 Dec). Ideas that fit:
+- `question-story`: the story's open question is a real Instagram question, answered by the end (testing from 14 Dec).
+- Named everyday character vs "you": same story shape, compare IG avg watch.
+- Sorty as the character (like the episodes) in a 30 s engine reel.
+
+Older ideas (template formats, on hold):
 
 - `exp-challenge`: "I did one saved reel a day for a week" style, only with real, checkable results.
 - `exp-question`: asks viewers one question to comment ("How many saves do you have?").
 - `exp-stitch`: reacts to a common type of reel (paraphrased, no real creator named).
+
+## Style results (12 Dec 2026)
+
+- **TikTok off since 6 Dec**: Upload-Post paused uploads (failed subscription payment). No TikTok numbers after the 6 Dec 7am reel.
+- Reach fell again: IG median 8 views per reel (2–8 Dec), was 11; YouTube median ~10, 0 on the last 3. 0 shares, 0 follows on every reel.
+- `base`: 16 judged this week. Best: `gym-at-6` IG 105 / 6.5 s, `year-in-saves` IG 41, `who-sees-collections` IG 20 / 6.0 s. Worst: `waiting-on-email` IG 1, `ai-tools-pile` IG 2, `caption-says-nothing` IG 2. Clock stories: 1 of 4 broke through; the two copies of `gym-at-6` got IG 5 and 16. Real-question reels held best on IG (6.0–7.1 s, 4 reels).
+- `funny-ad`: 1 judged (`morning-routines` IG 27 / 5.0 s). Paused by the owner's story-only rule.
+- `exp-before-after` (`156-one-tap` IG 3), `exp-signs` (`three-signs` IG 19 / 1.8 s) retired; `exp-myth-fact` never posted (held when the owner moved to 1 story a day).
+- Hook types (IG views, this week): story 105 / 5 / 16 (early), question 1–20, bold-claim 3–41, stakes 7–8, confession 2–27, warning 5–8, countdown 19.
 
 ## Style results (5 Dec 2026)
 
@@ -68,5 +83,8 @@ Each week runs 3 experiment reels (1 to 3 new styles). Name them `exp-<short-nam
 
 | Style | Ran | Why retired |
 |---|---|---|
+| `exp-before-after` | 2 Nov – 8 Dec 2026 (5 judged) | Median 70 views, IG never above 12 (`156-one-tap` IG 3, `3-minutes-vs-1-tap` IG 7). Its wins were TikTok-only. Ended with template formats by the owner's 8 Dec story-only rule. |
+| `exp-signs` | 7 Dec 2026 (1 judged) | `three-signs` 19 views, IG 1.8 s avg watch (weak hold). Template format, ended by the owner's 8 Dec rule. |
+| `exp-myth-fact` | planned 10 Dec 2026 (0 posted) | `collections-myth` was held when the owner moved to 1 story a day. Never judged. Its idea (a real question answered) lives on in `question-story`. |
 | `exp-crazy-hook` | 9 Nov – 5 Dec 2026 (4 judged; `keep-3-saves` 5 Dec is the last) | Lost on both views and engagement two weeks running: `unsave-regret` 133 views / 3.8%, `one-pile-warning` 145 / 0.7% (base 158 / 3.7%). Weakest IG hold of any style (2.2–2.9 s). Only `do-not-open` ever won, and that was TikTok views. |
 | `exp-pov` | 2 Nov – 5 Dec 2026 (5 judged) | Lost both this week: `pov-one-night` 132 views / 3.0% (base 158 / 3.7%) and failed its YouTube test (2 YT views, target 100). Median over its run 132 views. What worked in it (the viewer as "you" in a moment) now lives in the base clock stories. |
