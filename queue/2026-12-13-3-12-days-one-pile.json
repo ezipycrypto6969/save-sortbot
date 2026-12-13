@@ -133,5 +133,24 @@
     "video_id": "7lzS7nJLfgQ",
     "url": "https://youtube.com/shorts/7lzS7nJLfgQ",
     "posted_at": "2026-12-13T11:26:20+00:00"
+  },
+  "stats": {
+    "instagram": {
+      "views": 1,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 0.0
+    },
+    "youtube": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "total_views": 1,
+    "total_engagement": 0,
+    "updated": "2026-12-13T13:48:31+00:00"
   }
 }
