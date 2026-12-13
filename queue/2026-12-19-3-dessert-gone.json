@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-19-3-dessert-gone",
+  "post_at": "2026-12-19T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "Ask Sorty first",
+  "cta": "dm",
+  "niche": "kitchen",
+  "test": "question-story",
+  "hook_type": "stakes",
+  "hook_formula": "The Deadline",
+  "hook_score": 77.8,
+  "fx": {
+    "hook": "WHY DID IT VANISH?"
+  },
+  "yt_title": "Why did my saved reel disappear",
+  "caption": "Dessert's due tomorrow. Your saved reel vanished.\n\nWhy? The creator deleted it, or the account went private. A save is just a pointer, so it goes too.\n\nSend a reel to Sorty and its verdict stays in your own private collection. Not sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up.\n\n#christmasdessert #savedreels #instagramtips #christmasparty #savesort",
+  "yt_description": "Why did my saved reel disappear? Usually the creator deleted it or made the account private.\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #savedreels #instagramtips #christmasdessert",
+  "tiktok_caption": "Dessert's due tomorrow. Your saved reel vanished.\n\nWhy? The creator deleted it, or the account went private.\n\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nHas a saved reel ever vanished on you?\n\nSorty's voice is AI. The story is made up.\n\n#christmasdessert #savedreels #instagramtips #christmasparty #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Dessert due.\n*Reel's gone.*",
+      "vo": "Dessert's due tomorrow. Your saved reel vanished.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Work party.\n*You're on dessert.*",
+      "vo": "Work Christmas party tomorrow. You're on dessert. Saved it in October. Never opened it.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "SAVES, SORTED",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-OTHER.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 376.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "sad"
+      },
+      "vo": "Saved in October. Checked Everything else. Then every pile. No dessert."
+    },
+    {
+      "type": "title",
+      "text": "Where did\n*it go?*",
+      "vo": "So why do saved reels just vanish? No warning. No note.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Deleted.\n*Or private.*",
+      "vo": "The creator deleted it. Or went private. Your save goes too.",
+      "mood": "suspicious",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "You didn't save it.\n*You abandoned it.*",
+      "vo": "You didn't save it. You abandoned it. In October. It moved out in November.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "Sent to Sorty?\n*Verdict stays.*",
+      "vo": "Sent it to Sorty first? The verdict stays in your private collection.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Save it.\n*Then DM it.*",
+      "mood": "happy",
+      "vo": "Not sure about a reel? DM it to @savesortai the day you save it. Free verdict."
+    },
+    {
+      "type": "end",
+      "line": "DM the reel\n*to @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "ig_caption": "Dessert's due tomorrow. Your saved reel vanished.\n\nWhy? The creator deleted it, or the account went private. A save is just a pointer, so it goes too.\n\nSend a reel to Sorty and its verdict stays in your own private collection. Not sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up.\n\n#christmasdessert #savedreels #instagramtips #christmasparty #savesort",
+  "cover_offset_ms": 3296,
+  "duration": 30.102
+}

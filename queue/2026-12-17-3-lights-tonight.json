@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-17-3-lights-tonight",
+  "post_at": "2026-12-17T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "Ask Sorty first",
+  "cta": "dm",
+  "niche": "home",
+  "test": "question-story",
+  "hook_type": "stakes",
+  "hook_formula": "The Deadline",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "WHERE DID IT GO?"
+  },
+  "yt_title": "How to find a reel you watched but didn't save",
+  "caption": "Watched the Christmas lights reel. Didn't save it. Lights go up tonight.\n\nFind it: profile, menu, Your activity, Watch history. Sort by date or filter by account.\n\nThen check it before you buy anything. Not sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up.\n\n#christmaslights #instagramtips #watchhistory #savedreels #savesort",
+  "yt_description": "How to find a reel you watched but didn't save: Instagram profile, menu, Your activity, Watch history.\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #instagramtips #watchhistory #christmaslights",
+  "tiktok_caption": "Watched the Christmas lights reel. Didn't save it. Lights go up tonight.\n\nOn Instagram: profile, menu, Your activity, Watch history.\n\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nWhat's the reel you can never find again?\n\nSorty's voice is AI. The story is made up.\n\n#christmaslights #instagramtips #watchhistory #savedreels #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Watched it.\n*Didn't save it.*",
+      "vo": "You watched it. Didn't save it. Lights tonight.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Lights at 7.\n*Reel? Gone.*",
+      "vo": "You're doing the lights at 7. Ladder's out. The how-to reel? Gone.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "SAVES, SORTED",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-OTHER.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 376.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "sad"
+      },
+      "vo": "Saved ones I sort. Watched ones? Not my department. Here's the trick."
+    },
+    {
+      "type": "title",
+      "text": "Your activity.\n*Watch history.*",
+      "vo": "Profile. Menu. Your activity. Watch history.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Reels you\n*watched.*",
+      "vo": "Reels you've watched. Sort by date, or filter by account.",
+      "mood": "happy",
+      "payoff": true
+    },
+    {
+      "type": "title",
+      "text": "Found it.\n*Buy the clips?*",
+      "vo": "Found it. Now, buy the clips it shows? Or DM it first?",
+      "bg": "cobalt"
+    },
+    {
+      "type": "react",
+      "quote": "No-drill gutter clips, step by step",
+      "label": "THE LIGHTS REEL",
+      "mood": "happy",
+      "verdict": "DO IT",
+      "verdictColor": "go",
+      "vo": "Okay. This one's actually real. Rare. Do it.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Ladder up.\n*Lights on by 8.*",
+      "vo": "Ladder up. Clips on. Lights glowing by 8. The neighbours are furious.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Not sure?\n*DM it to me.*",
+      "mood": "happy",
+      "vo": "Not sure about a reel? DM it to @savesortai. Sorty replies with a verdict. Free."
+    },
+    {
+      "type": "end",
+      "line": "DM the reel\n*to @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "ig_caption": "Watched the Christmas lights reel. Didn't save it. Lights go up tonight.\n\nFind it: profile, menu, Your activity, Watch history. Sort by date or filter by account.\n\nThen check it before you buy anything. Not sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up.\n\n#christmaslights #instagramtips #watchhistory #savedreels #savesort",
+  "cover_offset_ms": 2932,
+  "duration": 30.365
+}

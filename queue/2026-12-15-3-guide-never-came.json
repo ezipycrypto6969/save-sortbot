@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-15-3-guide-never-came",
+  "post_at": "2026-12-15T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "Ask Sorty first",
+  "cta": "dm",
+  "niche": "money",
+  "hook_type": "stakes",
+  "hook_formula": "Mid-Sentence Start",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "WHERE'S THE GUIDE?"
+  },
+  "yt_title": "How to check a side hustle reel before you try it",
+  "caption": "Commented GUIDE three days ago. Still no DM?\n\nThe plan was never in the reel. It was behind your comment. Sorty calls that Locked: 22 of 156 saves in our sample report.\n\nNot sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#sidehustle #commentguide #savedreels #instagramtips #savesort",
+  "yt_description": "How to check a side hustle reel before you try it.\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #sidehustle #commentguide #savedreels",
+  "tiktok_caption": "Commented GUIDE three days ago. Still no DM?\n\nThe plan was never in the reel. Sorty calls that Locked: 22 of 156 saves in our sample report.\n\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nEver waited on a GUIDE DM that never came?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#sidehustle #commentguide #savedreels #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Commented GUIDE.\n*Still nothing?*",
+      "vo": "You commented GUIDE. Three days. Still no DM?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "2:14 AM.\n*Three days ago.*",
+      "vo": "Rewind. 2:14 AM, three days ago. You saved it.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "screen",
+      "label": "SIDE HUSTLES",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-BIZ.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 816.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "suspicious"
+      },
+      "vo": "Side hustles. The 2 AM pile. Nine of them in ours."
+    },
+    {
+      "type": "talk",
+      "text": "Don't comment.\n*Send it to me.*",
+      "vo": "Okay. Let's see the damage. Next time, don't comment. Send it to me.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "react",
+      "quote": "Comment GUIDE for my free plan",
+      "label": "THE 2 AM REEL",
+      "mood": "smug",
+      "verdict": "LOCKED",
+      "verdictColor": "gate",
+      "vo": "Locked. The plan was never in the reel. Your comment was the plan.",
+      "min": 3.6
+    },
+    {
+      "type": "stat",
+      "value": 22,
+      "label": "Locked, of 156",
+      "color": "warn",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "Our sample report: 22 of 156 saves were Locked. All waiting on a comment.",
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Your move:\n*stop waiting.*",
+      "vo": "Your move: stop waiting on a DM. Look for the free version, or skip it.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "Not sure?\n*DM it to me.*",
+      "mood": "happy",
+      "vo": "Not sure about a reel? DM it to @savesortai. Sorty replies with a verdict. Free."
+    },
+    {
+      "type": "end",
+      "line": "DM the reel\n*to @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "ig_caption": "Commented GUIDE three days ago. Still no DM?\n\nThe plan was never in the reel. It was behind your comment. Sorty calls that Locked: 22 of 156 saves in our sample report.\n\nNot sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#sidehustle #commentguide #savedreels #instagramtips #savesort",
+  "cover_offset_ms": 3445,
+  "duration": 30.691
+}

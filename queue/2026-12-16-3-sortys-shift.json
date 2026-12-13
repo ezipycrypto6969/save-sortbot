@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-16-3-sortys-shift",
+  "post_at": "2026-12-16T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "Ask Sorty first",
+  "cta": "link",
+  "niche": "general",
+  "hook_type": "bold-claim",
+  "hook_formula": "The Reveal",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "156 IN. HOW MANY REAL?"
+  },
+  "yt_title": "What happens when you sort 156 saved reels",
+  "caption": "You saved them. Sorty sorts them.\n\nOne shift, our sample report: 156 saves in. 30 Do it, 65 Watch it, 10 Skip it, 22 Locked.\n\nWant your own piles? Sort your saves free, link in bio.\n\nSorty's voice is AI. Sorty's shift is a cartoon; our sample report (156 saves) is real.\n\n#savedreels #instagramtips #organisation #declutter #savesort",
+  "yt_description": "What happens when you sort 156 saved reels: 30 Do it, 65 Watch it, 10 Skip it, 22 Locked (our sample report).\nSort yours free in your browser: savesortai.com\n\n#Shorts #savedreels #instagramtips #declutter",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Sorty's shift.\n*156 saves.*",
+      "vo": "Sorty's shift starts now. 156 saves on the desk.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Shift ends at 8.\n*Paid per save.*",
+      "vo": "7:30 PM. The Algorithm dumped these. Shift ends at 8. Paid per save.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "OUR SAMPLE: 156",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-OTHER.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 376.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Our sample report. 156 in. First pile, go."
+    },
+    {
+      "type": "title",
+      "text": "48 in\n*Everything else.*",
+      "vo": "48 in Everything else. Not a topic. A junk drawer with a charger in it.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "10 Skip it.\n*Cap.*",
+      "vo": "10 Skip it. Cap. Straight in the bin. 7:48.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "title",
+      "text": "65 Watch it.\n*Steps in the video.*",
+      "vo": "65 Watch it. All voiceover, no written steps.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "talk",
+      "text": "22 Locked.\n*Comment to unlock.*",
+      "vo": "22 Locked. Comment GUIDE to see it? No thanks.",
+      "mood": "smug"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "8 PM. And 30 Do it. The good pile.",
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "end",
+      "line": "Sorted.\n*Go do one.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sorted. Now go do one. Sort yours free at savesortai.com."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 4708,
+  "duration": 31.017
+}

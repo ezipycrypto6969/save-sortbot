@@ -30,10 +30,10 @@ Each answers one real question about Instagram saves. Only use an answer you can
 - Can you see saved posts on a computer? (instagram.com → profile → Saved) [used 2026-12-05]
 - Is it safe to sort saves online? (no login, nothing uploaded) [used 2026-12-02]
 - Can you search inside Saved? (seo-log 15 Nov says no; confirm on a primary source first)
-- What happens to a save when the creator deletes the reel? (unconfirmed on Instagram's pages; don't use until it is)
+- What happens to a save when the creator deletes the reel? (unconfirmed on Instagram's pages; don't use until it is) [used 2026-12-19]
 - Do saves move to a new phone? (they're on your account; find a citable source first)
 - Can you share a collection with a friend? (collaborative collections; help.instagram.com/iphone-app/3129045784070725)
-- Does the creator get notified when you save? (no; creators see a count only)
+- Does the creator get notified when you save? (no; creators see a count only) [used 2026-12-14]
 
 ## Beat-the-clock moments and saves questions (added 6 Dec 2026)
 Everyday moments with a time on screen (clock-story shape, `2026-12-03-3-gym-at-6`), plus questions checked against Instagram's own pages. Never show a topic that doesn't exist (no Recipes, Gifts, Travel, Home, Kids topic).

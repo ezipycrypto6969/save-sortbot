@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-14-3-can-she-see",
+  "post_at": "2026-12-14T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "Ask Sorty first",
+  "cta": "link",
+  "niche": "gym",
+  "test": "question-story",
+  "hook_type": "question",
+  "hook_formula": "The Verbatim Question",
+  "hook_score": 81.4,
+  "fx": {
+    "hook": "DOES SHE GET TOLD?"
+  },
+  "yt_title": "Does Instagram tell someone when you save their reel",
+  "caption": "Saved your gym mate's workout reel. Does Instagram tell her?\n\nNo. Creators can see how many people saved a post, never who.\n\nSo stop panicking and actually do the workout. Sort your saves free and find the ones worth doing. Link in bio.\n\nSorty's voice is AI. The story is made up.\n\n#savedreels #instagramtips #gymtok #workout #savesort",
+  "yt_description": "Does Instagram tell someone when you save their reel? No: creators see a save count, not who saved it.\nSort your saved reels by topic, free in your browser: savesortai.com\n\n#Shorts #instagramtips #savedreels #gym",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Saved her workout.\n*Can she see?*",
+      "vo": "Saved your gym mate's workout? Can she see?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Class at 6.\n*She'll be there.*",
+      "vo": "Class is at 6 tomorrow. She'll be right there. Front row.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "HEALTH & LIFESTYLE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LIFE.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 904.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Your saves, sorted. Gym stuff lands in Health and lifestyle."
+    },
+    {
+      "type": "title",
+      "text": "She checks\n*her Insights.*",
+      "vo": "Tonight she checks her Insights. Does your name show up?",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "No names.\n*Just a number.*",
+      "vo": "No. Creators only see how many saved it. Never who.",
+      "mood": "smug",
+      "payoff": true
+    },
+    {
+      "type": "title",
+      "text": "You're a number.\n*Relax.*",
+      "vo": "You're a number. Relax. I've been a number for years. Paid per save.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "react",
+      "quote": "20-minute leg day, no equipment",
+      "label": "HER SAVED REEL",
+      "mood": "happy",
+      "verdict": "DO IT",
+      "verdictColor": "go",
+      "vo": "I don't judge. I sort. Then I judge. This one? Do it.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "20 minutes.\n*No equipment.*",
+      "vo": "20 minutes, no equipment. Even I can do it. And I deadlift a phone.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "6 AM.\n*Do the reel.*",
+      "vo": "So at 6, you're not hiding. You're doing her leg day. Next to her.",
+      "bg": "ink"
+    },
+    {
+      "type": "end",
+      "line": "Find yours.\n*Free.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Got saves you meant to do? Find your Do its free at savesortai.com."
+    }
+  ],
+  "review": {
+    "avg": 8.13,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3023,
+  "duration": 30.251
+}

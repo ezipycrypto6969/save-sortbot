@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-18-3-bread-court",
+  "post_at": "2026-12-18T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "Ask Sorty first",
+  "cta": "dm",
+  "niche": "kitchen",
+  "hook_type": "question",
+  "hook_formula": "Head To Head",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "REAL OR FAKE?"
+  },
+  "yt_title": "Why does a recipe reel have no steps in the caption",
+  "caption": "Brunch Sunday. The group chat says your saved bread reel is fake.\n\nSorty's verdict: Watch it. The steps are in the video, not the caption. 65 of 156 saves in our sample report were Watch it.\n\nNot sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#bread #recipereels #groupchat #savedreels #savesort",
+  "yt_description": "Why does a recipe reel have no steps in the caption? Because they are in the video.\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #bread #recipereels #savedreels",
+  "tiktok_caption": "Brunch Sunday. The group chat says your saved bread reel is fake.\n\nSorty's verdict: Watch it. The steps are in the video, not the caption.\n\nNot sure about a reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nWhose side are you on?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#bread #recipereels #groupchat #savedreels #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Brunch Sunday.\n*Bread's fake?*",
+      "vo": "Brunch Sunday. Your saved bread reel? Fake?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Group chat:\n*\"That's AI.\"*",
+      "vo": "The group chat says it's AI. You say real. Bets are on. Loser brings juice.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "SORTY'S DAY JOB",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-OTHER.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 376.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "smug"
+      },
+      "vo": "Sorty's day job: sorting saves by topic. Tonight? Bread court."
+    },
+    {
+      "type": "react",
+      "quote": "4-ingredient crusty bread",
+      "label": "THE BREAD REEL",
+      "mood": "suspicious",
+      "verdict": "WATCH IT",
+      "verdictColor": "gate",
+      "vo": "No steps in the caption. Just a voiceover. Watch it. The recipe's in the video.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Real or AI?\n*Watch the steps.*",
+      "vo": "Real or AI? Can't tell from a caption. So you both watch the steps.",
+      "bg": "ink"
+    },
+    {
+      "type": "stat",
+      "value": 65,
+      "label": "Watch it, of 156",
+      "color": "warn",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "Our sample report: 65 of 156 were Watch it.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Group chat:\n*\"...ok fair.\"*",
+      "vo": "Flour, water, salt, yeast. Real steps. The chat goes quiet.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "Not sure?\n*DM it to me.*",
+      "mood": "happy",
+      "vo": "Not sure about a reel? DM it to @savesortai. Sorty replies with a verdict. Free."
+    },
+    {
+      "type": "end",
+      "line": "DM the reel\n*to @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "ig_caption": "Brunch Sunday. The group chat says your saved bread reel is fake.\n\nSorty's verdict: Watch it. The steps are in the video, not the caption. 65 of 156 saves in our sample report were Watch it.\n\nNot sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#bread #recipereels #groupchat #savedreels #savesort",
+  "cover_offset_ms": 3118,
+  "duration": 30.916
+}

@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-20-3-saves-wrapped",
+  "post_at": "2026-12-20T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "Ask Sorty first",
+  "cta": "link",
+  "niche": "general",
+  "hook_type": "bold-claim",
+  "hook_formula": "Nobody Tells You",
+  "hook_score": 77.8,
+  "fx": {
+    "hook": "THE SLIDE NOBODY POSTS"
+  },
+  "yt_title": "New Year goals you already saved: where to find them",
+  "caption": "Year's ending. Your saves never got opened.\n\nMia sorts her saved reels and picks one Do it for January. Our sample report, for scale: 156 saves, 30 Do it, 65 Watch it, 10 Skip it, 22 Locked.\n\nWant your own numbers? Sort your saves free, link in bio.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#yearinreview #newyeargoals #savedreels #instagramtips #savesort",
+  "yt_description": "New Year goals you already saved: sort your Instagram saves by topic and find the ones worth doing.\nFree in your browser: savesortai.com\n\n#Shorts #newyeargoals #savedreels #yearinreview",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Year's ending.\n*Saves unopened.*",
+      "vo": "Year's ending. Your saves never got opened.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Uni's out.\n*Recaps everywhere.*",
+      "vo": "Uni's out. Mia's feed is all year recaps. She wants one for her saves.",
+      "mood": "smug"
+    },
+    {
+      "type": "screen",
+      "label": "OUR SAMPLE REPORT",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-AI.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 464.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Show me the saves. For scale, ours: AI and tools, 33."
+    },
+    {
+      "type": "title",
+      "text": "Every save's mood:\n*\"Start Monday.\"*",
+      "vo": "The mood of every save: I'll start Monday.",
+      "bg": "ink"
+    },
+    {
+      "type": "react",
+      "quote": "Beginner 5K plan, week by week",
+      "label": "MIA'S PICK",
+      "mood": "happy",
+      "verdict": "DO IT",
+      "verdictColor": "go",
+      "vo": "Mia sorts her own saves. Her pick: a 5K plan, steps in the caption. Do it.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "22 Locked.\n*Top genre: hostage.*",
+      "vo": "Our sample had 22 Locked behind a comment. Top genre: hostage situation.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "Our sample's slide nobody posts: 30 Do it, of 156.",
+      "payoff": true,
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "One for\n*January.*",
+      "vo": "Not 30. One. Mia's January starts with week one. Monday, for real.",
+      "bg": "cobalt"
+    },
+    {
+      "type": "end",
+      "line": "Your numbers?\n*Free.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Want your own numbers? Sort your saves free at savesortai.com."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3117,
+  "duration": 30.87
+}
