@@ -53,3 +53,14 @@ The SEO worker (`SEO.md`) adds an entry here every week: what went live, the sea
 - **Checks:** build passed (15 pages, 8 posts); new post ~640 words; links checked. 390/768/1440 px screenshots of the new post and the updated organise post: no sideways scroll (scrollWidth = viewport), smallest text 14px, body 18–20px, no console errors (served over http). Lighthouse not installed here, not run.
 - **Noticed:** the sorter has no "workout" keyword, so a caption like "leg day workout 🔥" may miss Health & lifestyle. Product suggestion for the owner: add workout|exercise|squat to the LIFE pattern (not done here: SEO worker doesn't touch app.js).
 - **Next ideas:** how to see reels you liked on Instagram (pairs with Fri 11 reel; path is Your activity → Interactions → Likes, 300 most recent); what happens when you unsave a post (pairs with Mon 7 reel).
+
+## 2026-12-13: save recipes from Instagram reels
+
+- **Published:** `save-recipes-from-instagram-reels` ("How to save recipes from Instagram reels"). Target phrase: **how to save recipes from instagram reels** (also "saved recipe reel disappeared", "comment RECIPE reel").
+- **Why this one:** the CMO's D7 suggestion (`marketing/drafts/2026-12-12/seo-page.md`), on our idea list since 11 Nov, never written. Pairs with this week's kitchen stories (Fri 18 bread, Sat 19 vanished dessert reel). First post to mention the Instagram DM bot (@savesortai) and the Send it to Sorty box.
+- **Ranking now:** recipe-app pages (cooklang.org, deglaze.app, flavorish.ai, stashcook, plantoeat, Pestle on techcrunch.com). All sell an app; none covers vanished saves or "comment RECIPE" gating.
+- **Facts checked against:** a saved reel goes when the creator deletes it or goes private (contextbolt.com/blog/instagram-saved-posts, lilachbullock.com/how-to-find-saved-reels-on-instagram, unfollr.com); collection steps reuse wording already checked in the workout and organise posts; DM bot and website check per PRODUCT.md (free check reads the caption and searches the web, doesn't watch the video). Topic rule from `site/public/app.js`: no recipe topic, so the post says recipes land in whichever topic matches or Everything else. Numbers: 156, 65 Watch it, 22 Locked (our sample report).
+- **Cut / softened:** "the recipe is often on their website" → "may already be"; no speed promise for the DM reply.
+- **Updated:** `comment-for-the-guide-reels`: one line linking the new post; `updated` 2026-12-13.
+- **Checks:** build passed (16 pages, 9 posts); ~650 words; 390/768/1440 px: no sideways scroll, smallest text 14px, body 18–20px, no console errors (served over http). Lighthouse not installed here, not run.
+- **Next ideas:** how to find a reel you watched but didn't save (Watch history: sort by date or filter by account; pairs with Thu 17 reel); does Instagram tell someone when you save their reel (largely covered by `can-people-see-what-you-save-instagram`; fold in, don't duplicate).
