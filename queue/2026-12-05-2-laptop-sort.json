@@ -185,7 +185,7 @@
       "avg_watch_s": 3.5
     },
     "youtube": {
-      "views": 17,
+      "views": 20,
       "likes": 0,
       "comments": 0
     },
@@ -197,11 +197,11 @@
       "saved": 1,
       "new_followers": 1,
       "profile_views": 0,
-      "avg_watch_s": 3.14,
+      "avg_watch_s": 2.43,
       "full_watch_rate": 0.0043
     },
-    "total_views": 210,
+    "total_views": 213,
     "total_engagement": 5,
-    "updated": "2026-12-13T13:48:31+00:00"
+    "updated": "2026-12-14T14:50:21+00:00"
   }
 }
