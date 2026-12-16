@@ -2,7 +2,7 @@
   "id": "2026-12-16-3-sortys-shift",
   "post_at": "2026-12-16T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-12-13T15:08:55+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -116,5 +116,14 @@
     "rounds": 2
   },
   "cover_offset_ms": 4708,
-  "duration": 31.017
+  "duration": 31.017,
+  "posted_at": "2026-12-16T11:27:07+00:00",
+  "media_id": "18122860451135960",
+  "permalink": "https://www.instagram.com/reel/DhAfk-Oh9WG/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "p9ZTrHsWwS0",
+    "url": "https://youtube.com/shorts/p9ZTrHsWwS0",
+    "posted_at": "2026-12-16T11:27:10+00:00"
+  }
 }
