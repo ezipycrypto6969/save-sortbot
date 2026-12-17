@@ -1,4 +1,4 @@
-# Reel performance (updated Wed 16 Dec 2026 19:54 Perth)
+# Reel performance (updated Thu 17 Dec 2026 14:31 Perth)
 
 Views and engagement are summed across Instagram, YouTube and TikTok. Engagement = likes + comments + shares + saves.
 Only reels at least 3 days old count towards style results (marked ✓).
@@ -7,7 +7,7 @@ Only reels at least 3 days old count towards style results (marked ✓).
 
 | Style | Judged reels | Median views | Median engagement rate | Best reel |
 |---|---|---|---|---|
-| exp-crazy-hook | 5 | 167 | 3.0% | Don't open your Instagram saved reels until you sort them |
+| exp-crazy-hook | 5 | 167 | 2.9% | Don't open your Instagram saved reels until you sort them |
 | exp-pov | 5 | 161 | 5.0% | How to go through old Instagram saves fast |
 | base | 78 | 144 | 3.2% | How to clean up your Instagram saved reels |
 | funny-ad | 13 | 141 | 4.8% | How to make a workout plan from saved reels |
@@ -20,112 +20,112 @@ Avg watch = average seconds watched (TikTok, else Instagram); % watched = avg wa
 
 | ✓ | Reel | Style | Hook | Slot | Days | Views | IG | YT | TikTok | Eng. rate | Length s | Avg watch s | % watched | Queue file |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ✓ | How to clean up your Instagram saved reels | base | stakes | 7:30pm | 27 | 632 | 104 | 40 | 488 | 1.1% | 31 | 2.05 | 7% | 2026-11-19-3-before-2027 |
-| ✓ | Where to find saved posts on Instagram | base | question | 7:30pm | 12 | 513 | 11 | 27 | 475 | 0.8% | 31 | 2.63 | 8% | 2026-12-04-3-where-are-saves |
-| ✓ | How to go through old Instagram saves fast | exp-pov | pov | 7am | 21 | 474 | 4 | 470 | - | 1.1% | 31 | 9.0 | 29% | 2026-11-25-2-pov-never-opened |
-| ✓ | How to find a reel you saved on Instagram | base | bold-claim | 7:30pm | 24 | 468 | 11 | 55 | 402 | 1.1% | 32 | 1.46 | 5% | 2026-11-22-3-find-a-saved-reel |
+| ✓ | How to clean up your Instagram saved reels | base | stakes | 7:30pm | 27 | 633 | 104 | 40 | 489 | 1.1% | 31 | 2.05 | 7% | 2026-11-19-3-before-2027 |
+| ✓ | Where to find saved posts on Instagram | base | question | 7:30pm | 12 | 533 | 11 | 27 | 495 | 0.8% | 31 | 2.63 | 8% | 2026-12-04-3-where-are-saves |
+| ✓ | How to go through old Instagram saves fast | exp-pov | pov | 7am | 22 | 476 | 4 | 472 | - | 1.1% | 31 | 9.0 | 29% | 2026-11-25-2-pov-never-opened |
+| ✓ | How to find a reel you saved on Instagram | base | bold-claim | 7:30pm | 24 | 473 | 11 | 55 | 407 | 1.1% | 32 | 1.46 | 5% | 2026-11-22-3-find-a-saved-reel |
 | ✓ | Sorty Ep 2: He Bet $10K He Couldn't Sort 67,569 Saved Reels | base |  | 7:30pm | 32 | 385 | 136 | 22 | 227 | 2.9% | 0 | 6.07 | - | 2026-11-14-ep02-10k-bet |
-| ✓ | Can people see what you save on Instagram | base | question | 3am | 21 | 377 | 135 | 67 | 175 | 1.3% | 33 | 2.11 | 6% | 2026-11-25-1-who-sees-saves |
-| ✓ | Why did I save this? How to sort Instagram saves by topic | base | confession | 3am | 22 | 373 | 4 | 144 | 225 | 3.2% | 31 | 1.63 | 5% | 2026-11-24-1-forgot-why |
-| ✓ | Don't open your Instagram saved reels until you sort them | exp-crazy-hook | crazy-warning | 3am | 33 | 366 | 6 | 7 | 353 | 4.4% | 30 | 3.3 | 11% | 2026-11-13-1-do-not-open |
+| ✓ | Can people see what you save on Instagram | base | question | 3am | 22 | 378 | 136 | 67 | 175 | 1.3% | 33 | 2.11 | 6% | 2026-11-25-1-who-sees-saves |
+| ✓ | Why did I save this? How to sort Instagram saves by topic | base | confession | 3am | 23 | 373 | 4 | 144 | 225 | 3.2% | 31 | 1.63 | 5% | 2026-11-24-1-forgot-why |
+| ✓ | Don't open your Instagram saved reels until you sort them | exp-crazy-hook | crazy-warning | 3am | 34 | 366 | 6 | 7 | 353 | 4.4% | 30 | 3.3 | 11% | 2026-11-13-1-do-not-open |
 | ✓ | Sorty Ep 1: The Gym Bro's 4,317 Saved Reels (how to sort you | base |  | 17:50 | 32 | 348 | 146 | 17 | 185 | 7.2% | 0 | 2.3 | - | 2026-11-14-ep01-gym-bro |
 | ✓ | How to find a gift idea you saved on Instagram | base | stakes | 7:30pm | 34 | 331 | 35 | 6 | 290 | 3.0% | 31 | 1.61 | 5% | 2026-11-12-3-gift-idea |
 | ✓ | I saved 156 reels. Guess how many were worth doing | base |  | 7:30pm | 47 | 327 | 117 | 36 | 174 | 2.4% | 31 | 1.72 | 6% | 2026-10-31-1-guess-30 |
 | ✓ | How to find a saved workout fast | base | story | 7:30pm | 13 | 327 | 105 | 2 | 220 | 3.4% | 31 | 3.02 | 10% | 2026-12-03-3-gym-at-6 |
-| ✓ | How to spot hype in your Instagram saved reels | base | confession | 3am | 32 | 313 | 119 | 62 | 132 | 2.9% | 31 | 1.55 | 5% | 2026-11-14-1-10-lied |
-| ✓ | How to sort a messy Instagram saved tab | exp-before-after | question | 3am | 26 | 306 | 6 | 47 | 253 | 3.6% | 30 | 1.98 | 7% | 2026-11-20-1-one-pile |
-| ✓ | How to download your saved reels from Instagram | base | stakes | 7am | 36 | 285 | 18 | 79 | 188 | 2.5% | 30 | 2.06 | 7% | 2026-11-10-2-export-saves |
-| ✓ | I saved 156 Instagram reels. How many were actually useful? | base | guess | 7:30pm | 35 | 272 | 130 | 25 | 117 | 3.3% | 31 | 1.95 | 6% | 2026-11-10-3-guess-useful |
+| ✓ | How to spot hype in your Instagram saved reels | base | confession | 3am | 33 | 313 | 119 | 62 | 132 | 2.9% | 31 | 1.55 | 5% | 2026-11-14-1-10-lied |
+| ✓ | How to sort a messy Instagram saved tab | exp-before-after | question | 3am | 27 | 306 | 6 | 47 | 253 | 2.9% | 30 | 1.98 | 7% | 2026-11-20-1-one-pile |
+| ✓ | How to download your saved reels from Instagram | base | stakes | 7am | 37 | 285 | 18 | 79 | 188 | 2.5% | 30 | 2.06 | 7% | 2026-11-10-2-export-saves |
+| ✓ | I saved 156 Instagram reels. How many were actually useful? | base | guess | 7:30pm | 36 | 272 | 130 | 25 | 117 | 3.3% | 31 | 1.95 | 6% | 2026-11-10-3-guess-useful |
 | ✓ | How to see which Instagram saves are worth it | base | guess | 7:30pm | 30 | 268 | 94 | 10 | 164 | 2.6% | 31 | 1.77 | 6% | 2026-11-16-3-guess-do-it |
-| ✓ | How to spot scam courses in your Instagram saved reels | base | story | 12:55 | 17 | 268 | 132 | 12 | 124 | 3.7% | 19 | 2.31 | 12% | 2026-11-29-2b-nice-rental |
-| ✓ | You saved that reel months ago. Here's how to find it | base | stakes | 7am | 45 | 267 | 72 | 83 | 112 | 3.0% | 32 | 1.19 | 4% | 2026-11-01-2-find-that-reel |
-| ✓ | I saved 156 Instagram reels and never opened one. Here's wha | base | confession | 3am | 37 | 263 | 35 | 80 | 148 | 3.0% | 31 | 1.67 | 5% | 2026-11-09-1-opened-none |
-| ✓ | How to organize your Instagram saved reels | base | question | 7am | 30 | 246 | 122 | 37 | 87 | 2.4% | 30 | 2.95 | 10% | 2026-11-16-2-study-tips |
-| ✓ | How to make a workout plan from saved reels | funny-ad | confession | 7am | 15 | 236 | 27 | 5 | 204 | 3.4% | 32 | 2.47 | 8% | 2026-12-01-2-january-workouts |
-| ✓ | How to see your saved reels on Instagram | funny-ad | bold-claim | 7am | 29 | 232 | 57 | 14 | 161 | 2.2% | 30 | 1.27 | 4% | 2026-11-17-2-later-never |
+| ✓ | How to spot scam courses in your Instagram saved reels | base | story | 12:55 | 18 | 268 | 132 | 12 | 124 | 3.7% | 19 | 2.31 | 12% | 2026-11-29-2b-nice-rental |
+| ✓ | You saved that reel months ago. Here's how to find it | base | stakes | 7am | 46 | 267 | 72 | 83 | 112 | 3.0% | 32 | 1.19 | 4% | 2026-11-01-2-find-that-reel |
+| ✓ | I saved 156 Instagram reels and never opened one. Here's wha | base | confession | 3am | 38 | 263 | 35 | 80 | 148 | 3.0% | 31 | 1.67 | 5% | 2026-11-09-1-opened-none |
+| ✓ | How to organize your Instagram saved reels | base | question | 7am | 31 | 246 | 122 | 37 | 87 | 2.4% | 30 | 2.95 | 10% | 2026-11-16-2-study-tips |
+| ✓ | How to make a workout plan from saved reels | funny-ad | confession | 7am | 16 | 236 | 27 | 5 | 204 | 3.4% | 32 | 2.47 | 8% | 2026-12-01-2-january-workouts |
+| ✓ | How to see your saved reels on Instagram | funny-ad | bold-claim | 7am | 30 | 232 | 57 | 14 | 161 | 2.2% | 30 | 1.27 | 4% | 2026-11-17-2-later-never |
 | ✓ | What took over your saved reels? Find out in seconds | base | crazy-funeral | 7:30pm | 40 | 230 | 47 | 23 | 160 | 3.0% | 33 | 1.09 | 3% | 2026-11-06-3-took-over |
-| ✓ | How to sort your Instagram saved reels by topic | exp-pov | pov | 3am | 28 | 224 | 10 | 39 | 175 | 3.1% | 33 | 2.35 | 7% | 2026-11-18-1-pov-january |
-| ✓ | How to tidy up your Instagram saved posts | base | stakes | 7am | 23 | 222 | 18 | 49 | 155 | 4.5% | 31 | 1.8 | 6% | 2026-11-23-2-six-weeks-left |
-| ✓ | How to organize your Instagram saved reels by topic | base | stakes | 7:30pm | 37 | 219 | 52 | 77 | 90 | 3.2% | 32 | 1.52 | 5% | 2026-11-08-3-junk-drawer |
+| ✓ | How to sort your Instagram saved reels by topic | exp-pov | pov | 3am | 29 | 224 | 10 | 39 | 175 | 3.1% | 33 | 2.35 | 7% | 2026-11-18-1-pov-january |
+| ✓ | How to tidy up your Instagram saved posts | base | stakes | 7am | 24 | 222 | 18 | 49 | 155 | 4.5% | 31 | 1.8 | 6% | 2026-11-23-2-six-weeks-left |
+| ✓ | How to organize your Instagram saved reels by topic | base | stakes | 7:30pm | 38 | 219 | 52 | 77 | 90 | 3.2% | 32 | 1.52 | 5% | 2026-11-08-3-junk-drawer |
 | ✓ | How to find a workout reel you saved on Instagram | base | question | 7:30pm | 37 | 219 | 130 | 17 | 72 | 4.1% | 30 | 2.26 | 7% | 2026-11-09-3-find-workout |
-| ✓ | How to see Instagram saved posts on a computer | base | bold-claim | 7am | 11 | 217 | 5 | 20 | 192 | 2.3% | 31 | 2.43 | 8% | 2026-12-05-2-laptop-sort |
-| ✓ | How to make a to-do list from your Instagram saves | base | question | 7am | 28 | 216 | 22 | 5 | 189 | 3.2% | 30 | 2.08 | 7% | 2026-11-18-2-to-do-list |
-| ✓ | How to find old saved posts on Instagram | base | callout | 7am | 26 | 211 | 9 | 57 | 145 | 2.4% | 30 | 1.2 | 4% | 2026-11-20-2-trip-one-day |
-| ✓ | How to clear out old Instagram saves and keep the good ones | base | warning | 7am | 10 | 203 | 8 | 12 | 183 | 2.0% | 31 | 2.45 | 8% | 2026-12-06-2-before-you-unsave |
-| ✓ | How to sort your Instagram saved reels by topic (free) | base | bold-claim | 3am | 31 | 197 | 15 | 50 | 132 | 3.6% | 32 | 2.25 | 7% | 2026-11-14-3-watch-it-sort |
+| ✓ | How to see Instagram saved posts on a computer | base | bold-claim | 7am | 12 | 217 | 5 | 20 | 192 | 2.3% | 31 | 2.43 | 8% | 2026-12-05-2-laptop-sort |
+| ✓ | How to make a to-do list from your Instagram saves | base | question | 7am | 29 | 216 | 22 | 5 | 189 | 3.2% | 30 | 2.08 | 7% | 2026-11-18-2-to-do-list |
+| ✓ | How to find old saved posts on Instagram | base | callout | 7am | 27 | 211 | 9 | 57 | 145 | 2.4% | 30 | 1.2 | 4% | 2026-11-20-2-trip-one-day |
+| ✓ | How to clear out old Instagram saves and keep the good ones | base | warning | 7am | 11 | 203 | 8 | 12 | 183 | 2.0% | 31 | 2.45 | 8% | 2026-12-06-2-before-you-unsave |
+| ✓ | How to sort your Instagram saved reels by topic (free) | base | bold-claim | 3am | 32 | 197 | 15 | 50 | 132 | 3.6% | 32 | 2.25 | 7% | 2026-11-14-3-watch-it-sort |
 | ✓ | How to see what you saved on Instagram this year | base | bold-claim | 7:30pm | 14 | 197 | 41 | 67 | 89 | 4.1% | 32 | 1.45 | 5% | 2026-12-02-3-year-in-saves |
-| ✓ | How to organize saved posts on Instagram | funny-ad | warning | 7am | 24 | 192 | 11 | 54 | 127 | 2.6% | 30 | 1.9 | 6% | 2026-11-22-2-algorithm-wins |
+| ✓ | How to organize saved posts on Instagram | funny-ad | warning | 7am | 25 | 194 | 11 | 55 | 128 | 2.6% | 30 | 1.9 | 6% | 2026-11-22-2-algorithm-wins |
 | ✓ | How to find study reels you saved on Instagram | base | story | 7:30pm | 23 | 186 | 29 | 49 | 108 | 2.7% | 31 | 1.7 | 5% | 2026-11-23-3-exam-at-9 |
-| ✓ | How to find a saved reel with no caption | base | question | 3am | 11 | 186 | 2 | 0 | 184 | 1.1% | 31 | 2.39 | 8% | 2026-12-05-1-caption-says-nothing |
-| ✓ | How to organize saved workout reels on Instagram | funny-ad | callout | 7am | 27 | 181 | 57 | 8 | 116 | 2.2% | 30 | 1.38 | 5% | 2026-11-19-2-47-workouts-done |
+| ✓ | How to find a saved reel with no caption | base | question | 3am | 12 | 186 | 2 | 0 | 184 | 1.1% | 31 | 2.39 | 8% | 2026-12-05-1-caption-says-nothing |
+| ✓ | How to organize saved workout reels on Instagram | funny-ad | callout | 7am | 28 | 181 | 57 | 8 | 116 | 2.2% | 30 | 1.38 | 5% | 2026-11-19-2-47-workouts-done |
 | ✓ | How to download your saved reels from Instagram | base | stakes | 7:30pm | 29 | 179 | 10 | 46 | 123 | 2.2% | 30 | 2.14 | 7% | 2026-11-17-3-get-your-file |
 | ✓ | Got 500 saved reels? Here's how many are actually useful | base | question | 7:30pm | 44 | 178 | 48 | 21 | 109 | 3.9% | 31 | 1.3 | 4% | 2026-11-02-3-got-500 |
 | ✓ | Stop saving reels until you do this | base | crazy-warning | 7:30pm | 43 | 171 | 44 | 16 | 111 | 4.1% | 31 | 1.35 | 4% | 2026-11-03-3-stop-saving |
-| ✓ | Before you unsave Instagram saved posts, do this first | exp-crazy-hook | crazy-warning | 3am | 23 | 169 | 12 | 20 | 137 | 3.0% | 31 | 1.73 | 6% | 2026-11-23-1-unsave-regret |
+| ✓ | Before you unsave Instagram saved posts, do this first | exp-crazy-hook | crazy-warning | 3am | 24 | 171 | 12 | 20 | 139 | 2.9% | 31 | 1.73 | 6% | 2026-11-23-1-unsave-regret |
 | ✓ | POV: you save reel number 500 'for later' | funny-ad | crazy-callout | 7:30pm | 41 | 167 | 30 | 19 | 118 | 3.6% | 33 | 0.77 | 2% | 2026-11-05-3-pov-later |
-| ✓ | How to go through your Instagram saved reels | exp-crazy-hook | crazy-challenge | 3am | 30 | 167 | 27 | 49 | 91 | 3.0% | 30 | 2.11 | 7% | 2026-11-16-1-name-3-saves |
-| ✓ | That happy customer in the ad might not be real | base | question | 7am | 46 | 166 | 30 | 16 | 120 | 4.8% | 30 | 1.53 | 5% | 2026-11-01-1-ai-actor-reviews |
-| ✓ | What to do while you wait for your Instagram data | base | question | 7am | 13 | 162 | 1 | 10 | 151 | 2.5% | 31 | 1.61 | 5% | 2026-12-03-2-waiting-on-email |
+| ✓ | How to go through your Instagram saved reels | exp-crazy-hook | crazy-challenge | 3am | 31 | 167 | 27 | 49 | 91 | 3.0% | 30 | 2.11 | 7% | 2026-11-16-1-name-3-saves |
+| ✓ | That happy customer in the ad might not be real | base | question | 7am | 47 | 166 | 30 | 16 | 120 | 4.8% | 30 | 1.53 | 5% | 2026-11-01-1-ai-actor-reviews |
+| ✓ | What to do while you wait for your Instagram data | base | question | 7am | 14 | 162 | 1 | 10 | 151 | 2.5% | 31 | 1.61 | 5% | 2026-12-03-2-waiting-on-email |
 | ✓ | How to go through hundreds of saved reels quickly | exp-pov | pov | 7:30pm | 16 | 161 | 46 | 16 | 99 | 5.0% | 31 | 1.54 | 5% | 2026-11-30-3-pov-one-night |
-| ✓ | How to actually use your Instagram saved reels | base | callout | 3am | 25 | 158 | 12 | 22 | 124 | 2.5% | 31 | 1.97 | 6% | 2026-11-21-1-saved-500-honest |
-| ✓ | Comment GUIDE reels: how to spot them in your Instagram save | base | confession | 7am | 31 | 154 | 34 | 9 | 111 | 4.5% | 32 | 1.58 | 5% | 2026-11-15-1-22-gated |
-| ✓ | Why are Instagram saved posts so hard to find | exp-crazy-hook | crazy-warning | 3am | 16 | 150 | 6 | 16 | 128 | 2.0% | 30 | 1.82 | 6% | 2026-11-30-1-one-pile-warning |
+| ✓ | How to actually use your Instagram saved reels | base | callout | 3am | 26 | 158 | 12 | 22 | 124 | 2.5% | 31 | 1.97 | 6% | 2026-11-21-1-saved-500-honest |
+| ✓ | Comment GUIDE reels: how to spot them in your Instagram save | base | confession | 7am | 32 | 154 | 34 | 9 | 111 | 4.5% | 32 | 1.58 | 5% | 2026-11-15-1-22-gated |
+| ✓ | Why are Instagram saved posts so hard to find | exp-crazy-hook | crazy-warning | 3am | 17 | 150 | 6 | 16 | 128 | 2.0% | 30 | 1.82 | 6% | 2026-11-30-1-one-pile-warning |
 | ✓ | How to clean up Instagram saves before the new year | base | stakes | 7:30pm | 15 | 147 | 7 | 27 | 113 | 4.1% | 32 | 2.84 | 9% | 2026-12-01-3-31-days-to-2027 |
 | ✓ | 156 saved reels. Only 30 were useful | base | crazy-funeral | 7:30pm | 42 | 146 | 31 | 18 | 97 | 4.8% | 33 | 2.12 | 6% | 2026-11-04-3-30-useful |
 | ✓ | RIP my saved tab. Cause of death: watch later | funny-ad |  | 7:30pm | 48 | 145 | 46 | 10 | 89 | 4.8% | 32 | 1.16 | 4% | 2026-10-29-3-rip-saved-tab |
 | ✓ | Your saved tab is a junk drawer. Here's the 60 second fix | base | stakes | 7:30pm | 46 | 143 | 122 | 16 | 5 | 4.9% | 37 | 1.6 | 4% | 2026-10-31-3-junk-drawer-fix |
 | ✓ | How to find saved reels you still need to watch | base | guess | 7:30pm | 22 | 143 | 5 | 61 | 77 | 3.5% | 31 | 2.6 | 8% | 2026-11-24-3-guess-watch-it |
-| ✓ | How to stick to a morning routine you saved | funny-ad | confession | 7am | 12 | 141 | 27 | 0 | 114 | 5.7% | 31 | 1.65 | 5% | 2026-12-04-2-morning-routines |
-| ✓ | How to turn saved reels into a weekly plan | base | stakes | 3am | 10 | 136 | 7 | 1 | 128 | 2.2% | 31 | 1.33 | 4% | 2026-12-06-1-do-one-this-week |
-| ✓ | How to find Instagram reels you watched vs reels you saved | base | question | 7am | 34 | 135 | 29 | 99 | 7 | 4.4% | 31 | 2.85 | 9% | 2026-11-12-2-watched-vs-saved |
-| ✓ | I let an app sort my 156 saved reels | base |  | 7:30pm | 49 | 134 | 123 | 11 | - | 6.0% | 48 | 6.3 | 13% | 2026-10-27-2-watch-it-sort |
+| ✓ | How to stick to a morning routine you saved | funny-ad | confession | 7am | 13 | 141 | 27 | 0 | 114 | 5.7% | 31 | 1.65 | 5% | 2026-12-04-2-morning-routines |
+| ✓ | How to turn saved reels into a weekly plan | base | stakes | 3am | 11 | 137 | 7 | 1 | 129 | 2.2% | 31 | 1.33 | 4% | 2026-12-06-1-do-one-this-week |
+| ✓ | How to find Instagram reels you watched vs reels you saved | base | question | 7am | 35 | 135 | 29 | 99 | 7 | 4.4% | 31 | 2.85 | 9% | 2026-11-12-2-watched-vs-saved |
+| ✓ | I let an app sort my 156 saved reels | base |  | 7:30pm | 50 | 134 | 123 | 11 | - | 6.0% | 48 | 6.3 | 13% | 2026-10-27-2-watch-it-sort |
 | ✓ | How to find a recipe you saved on Instagram | base | question | 7:30pm | 35 | 129 | 12 | 13 | 104 | 4.7% | 31 | 1.55 | 5% | 2026-11-11-3-find-recipe |
-| ✓ | How to clean up your saved reels on Instagram | base | callout | 3am | 29 | 128 | 7 | 5 | 116 | 3.1% | 31 | 2.54 | 8% | 2026-11-17-1-saved-300-honest |
-| ✓ | Got 500 saved reels on Instagram? Sort them by topic free | base | stakes | 7am | 35 | 127 | 15 | 19 | 93 | 6.3% | 31 | 2.17 | 7% | 2026-11-11-2-got-500 |
-| ✓ | Got 100+ saved reels? Most of them say nothing | base |  | 3am | 47 | 124 | 12 | 16 | 96 | 4.8% | 0 | 1.08 | - | 2026-11-01-3-needs-the-video |
+| ✓ | How to clean up your saved reels on Instagram | base | callout | 3am | 30 | 128 | 7 | 5 | 116 | 3.1% | 31 | 2.54 | 8% | 2026-11-17-1-saved-300-honest |
+| ✓ | Got 500 saved reels on Instagram? Sort them by topic free | base | stakes | 7am | 36 | 127 | 15 | 19 | 93 | 6.3% | 31 | 2.17 | 7% | 2026-11-11-2-got-500 |
+| ✓ | Got 100+ saved reels? Most of them say nothing | base |  | 3am | 48 | 124 | 12 | 16 | 96 | 4.8% | 0 | 1.08 | - | 2026-11-01-3-needs-the-video |
 | ✓ | How to declutter your Instagram saved posts | base | stakes | 7:30pm | 17 | 122 | 16 | 13 | 93 | 2.5% | 30 | 0.95 | 3% | 2026-11-29-3-done-by-tonight |
-| ✓ | I saved 156 reels. I watched none of them again | base | confession | 3am | 45 | 116 | 20 | 23 | 73 | 6.0% | 34 | 40.57 | 119% | 2026-11-01-1-156-zero |
-| ✓ | If you sell anything, you need proof. Here's how to get it | base | bold-claim | 3am | 46 | 113 | 11 | 7 | 95 | 7.1% | 33 | 1.53 | 5% | 2026-11-03-3-proof-sells |
-| ✓ | How to find AI apps you saved on Instagram | base | confession | 3am | 12 | 113 | 2 | 11 | 100 | 2.7% | 31 | 1.9 | 6% | 2026-12-04-1-ai-tools-pile |
-| ✓ | How to spot comment GUIDE reels in your saves | base | guess | 7:30pm | 26 | 112 | 14 | 6 | 92 | 3.6% | 31 | 2.68 | 9% | 2026-11-20-3-guess-locked |
-| ✓ | POV: you can't find the recipe you saved on Instagram | exp-pov | pov | 3am | 36 | 109 | 28 | 16 | 65 | 6.4% | 32 | 1.47 | 5% | 2026-11-10-1-pov-dinner |
-| ✓ | How to find old saved reels on Instagram | funny-ad | bold-claim | 7am | 25 | 105 | 14 | 91 | - | 2.9% | 32 | 4.0 | 13% | 2026-11-21-2-saved-at-2am |
-| ✓ | Saved workouts you never did? Sort your saved reels free | funny-ad | question | 3am | 35 | 101 | 35 | 6 | 60 | 6.9% | 30 | 3.93 | 13% | 2026-11-11-1-47-workouts |
-| ✓ | The house side hustle that can land you in legal trouble | base |  | 7am | 47 | 100 | 7 | 7 | 86 | 7.0% | 0 | 2.48 | - | 2026-10-30-3-house-flip-fee |
-| ✓ | Is it safe to sort Instagram saves online | base | warning | 7am | 14 | 100 | 5 | 6 | 89 | 3.0% | 31 | 1.15 | 4% | 2026-12-02-2-nothing-uploaded |
-| ✓ | How to decide which Instagram saves to keep | exp-crazy-hook | crazy-challenge | 7:30pm | 11 | 100 | 8 | 2 | 90 | 2.0% | 31 | 1.97 | 6% | 2026-12-05-3-keep-3-saves |
-| ✓ | What's in your Instagram data download | base | bold-claim | 3am | 15 | 95 | 5 | 16 | 74 | 3.2% | 31 | 1.75 | 6% | 2026-12-01-1-zip-one-file |
-| ✓ | How to put Instagram saved posts in folders | base | question | 7am | 16 | 94 | 7 | 87 | - | 1.1% | 31 | 6.2 | 20% | 2026-11-30-2-folders-for-saves |
-| ✓ | POV: your friend has 1,000 saved reels on Instagram | exp-pov | pov | 7am | 32 | 87 | 16 | 1 | 70 | 9.2% | 30 | 2.33 | 8% | 2026-11-14-2-pov-friend-1000 |
-| ✓ | Friend sends you too many reels? Sort your saved reels free | funny-ad | stakes | 7am | 33 | 86 | 72 | 5 | 9 | 8.1% | 31 | 2.22 | 7% | 2026-11-13-2-mate-40-reels |
-| ✓ | Can't find a reel you saved for later? Sort them all free | funny-ad | stakes | 7am | 37 | 82 | 61 | 8 | 13 | 8.5% | 31 | 1.82 | 6% | 2026-11-09-2-lost-and-found |
+| ✓ | I saved 156 reels. I watched none of them again | base | confession | 3am | 46 | 116 | 20 | 23 | 73 | 6.0% | 34 | 40.57 | 119% | 2026-11-01-1-156-zero |
+| ✓ | If you sell anything, you need proof. Here's how to get it | base | bold-claim | 3am | 47 | 113 | 11 | 7 | 95 | 7.1% | 33 | 1.53 | 5% | 2026-11-03-3-proof-sells |
+| ✓ | How to spot comment GUIDE reels in your saves | base | guess | 7:30pm | 26 | 113 | 14 | 6 | 93 | 3.5% | 31 | 2.68 | 9% | 2026-11-20-3-guess-locked |
+| ✓ | How to find AI apps you saved on Instagram | base | confession | 3am | 13 | 113 | 2 | 11 | 100 | 2.7% | 31 | 1.9 | 6% | 2026-12-04-1-ai-tools-pile |
+| ✓ | POV: you can't find the recipe you saved on Instagram | exp-pov | pov | 3am | 37 | 109 | 28 | 16 | 65 | 6.4% | 32 | 1.47 | 5% | 2026-11-10-1-pov-dinner |
+| ✓ | How to find old saved reels on Instagram | funny-ad | bold-claim | 7am | 26 | 106 | 14 | 92 | - | 2.8% | 32 | 4.0 | 13% | 2026-11-21-2-saved-at-2am |
+| ✓ | Saved workouts you never did? Sort your saved reels free | funny-ad | question | 3am | 36 | 101 | 35 | 6 | 60 | 6.9% | 30 | 3.93 | 13% | 2026-11-11-1-47-workouts |
+| ✓ | Is it safe to sort Instagram saves online | base | warning | 7am | 15 | 101 | 5 | 6 | 90 | 3.0% | 31 | 1.15 | 4% | 2026-12-02-2-nothing-uploaded |
+| ✓ | How to decide which Instagram saves to keep | exp-crazy-hook | crazy-challenge | 7:30pm | 11 | 101 | 8 | 2 | 91 | 2.0% | 31 | 1.97 | 6% | 2026-12-05-3-keep-3-saves |
+| ✓ | The house side hustle that can land you in legal trouble | base |  | 7am | 48 | 100 | 7 | 7 | 86 | 7.0% | 0 | 2.48 | - | 2026-10-30-3-house-flip-fee |
+| ✓ | What's in your Instagram data download | base | bold-claim | 3am | 16 | 95 | 5 | 16 | 74 | 3.2% | 31 | 1.75 | 6% | 2026-12-01-1-zip-one-file |
+| ✓ | How to put Instagram saved posts in folders | base | question | 7am | 17 | 94 | 7 | 87 | - | 1.1% | 31 | 6.2 | 20% | 2026-11-30-2-folders-for-saves |
+| ✓ | POV: your friend has 1,000 saved reels on Instagram | exp-pov | pov | 7am | 33 | 87 | 16 | 1 | 70 | 9.2% | 30 | 2.33 | 8% | 2026-11-14-2-pov-friend-1000 |
+| ✓ | Friend sends you too many reels? Sort your saved reels free | funny-ad | stakes | 7am | 34 | 86 | 72 | 5 | 9 | 8.1% | 31 | 2.22 | 7% | 2026-11-13-2-mate-40-reels |
+| ✓ | Can't find a reel you saved for later? Sort them all free | funny-ad | stakes | 7am | 38 | 82 | 61 | 8 | 13 | 8.5% | 31 | 1.82 | 6% | 2026-11-09-2-lost-and-found |
 | ✓ | How many saved Instagram reels say nothing without the video | base | guess | 7:30pm | 33 | 77 | 61 | 8 | 8 | 9.1% | 31 | 1.13 | 4% | 2026-11-13-3-guess-nothing |
-| ✓ | How to sort your Instagram saves without logging in | base | bold-claim | 3am | 27 | 74 | 56 | 18 | - | 4.1% | 31 | 3.8 | 12% | 2026-11-19-1-no-login |
-| ✓ | Instagram saved reels before and after sorting them by topic | exp-before-after | stakes | 3am | 34 | 71 | 12 | 10 | 49 | 8.5% | 33 | 1.82 | 6% | 2026-11-12-1-before-after |
-| ✓ | How to review your Instagram saved reels | base | bold-claim | 3am | 24 | 68 | 28 | 40 | - | 4.4% | 31 | 4.7 | 15% | 2026-11-22-1-says-nothing |
-| ✓ | How to find one saved reel without scrolling | exp-before-after | bold-claim | 3am | 13 | 68 | 7 | 43 | 18 | 5.9% | 31 | 1.33 | 4% | 2026-12-03-1-3-minutes-vs-1-tap |
-| ✓ | How to actually use your saved reels (full tutorial) | base |  | 7am | 49 | 61 | 24 | 37 | - | 8.2% | 46 | 59.5 | 129% | 2026-10-28-2-full-tutorial |
+| ✓ | How to sort your Instagram saves without logging in | base | bold-claim | 3am | 28 | 74 | 56 | 18 | - | 4.1% | 31 | 3.8 | 12% | 2026-11-19-1-no-login |
+| ✓ | Instagram saved reels before and after sorting them by topic | exp-before-after | stakes | 3am | 35 | 71 | 12 | 10 | 49 | 8.5% | 33 | 1.82 | 6% | 2026-11-12-1-before-after |
+| ✓ | How to review your Instagram saved reels | base | bold-claim | 3am | 25 | 68 | 28 | 40 | - | 4.4% | 31 | 4.7 | 15% | 2026-11-22-1-says-nothing |
+| ✓ | How to find one saved reel without scrolling | exp-before-after | bold-claim | 3am | 14 | 68 | 7 | 43 | 18 | 5.9% | 31 | 1.33 | 4% | 2026-12-03-1-3-minutes-vs-1-tap |
+| ✓ | How to actually use your saved reels (full tutorial) | base |  | 7am | 50 | 61 | 24 | 37 | - | 8.2% | 46 | 59.5 | 129% | 2026-10-28-2-full-tutorial |
 | ✓ | How to organize your Instagram saved reels by topic | base | stakes | 7:30pm | 38 | 61 | 61 | - | - | 4.9% | 32 | 3.5 | 11% | 2026-11-08-3-junk-drawer-b |
 | ✓ | Still can't find a reel you saved? Sort your Instagram saves | funny-ad | stakes | 7:30pm | 31 | 60 | 46 | 11 | 3 | 5.0% | 31 | 1.1 | 4% | 2026-11-15-2-lost-found-closes |
-| ✓ | Who can see your saved collections on Instagram | base | question | 3am | 14 | 57 | 20 | 37 | - | 1.8% | 31 | 6.0 | 19% | 2026-12-02-1-who-sees-collections |
-| ✓ | AI features my saved reels made up | base |  | 3am | 48 | 50 | 20 | 30 | - | 8.0% | 31 | 1.5 | 5% | 2026-10-29-2-ai-myths |
+| ✓ | Who can see your saved collections on Instagram | base | question | 3am | 15 | 57 | 20 | 37 | - | 1.8% | 31 | 6.0 | 19% | 2026-12-02-1-who-sees-collections |
+| ✓ | AI features my saved reels made up | base |  | 3am | 49 | 50 | 20 | 30 | - | 8.0% | 31 | 1.5 | 5% | 2026-10-29-2-ai-myths |
 | ✓ | Best way to go through saved reels before Christmas | base | stakes | 7:30pm | 3 | 45 | 42 | 3 | - | 0.0% | 31 | 6.7 | 22% | 2026-12-13-3-12-days-one-pile |
 | ✓ | Best way to organise Instagram saved reels | base | bold-claim | 7:30pm | 10 | 35 | 10 | 25 | - | 0.0% | 31 | 2.2 | 7% | 2026-12-06-3-one-pile-tonight |
-| ✓ | AI side hustles from my saves: real or hype? | base |  | 3am | 49 | 34 | 21 | 13 | - | 11.8% | 38 | 4.0 | 10% | 2026-10-28-1-ai-hustles |
+| ✓ | AI side hustles from my saves: real or hype? | base |  | 3am | 50 | 34 | 21 | 13 | - | 11.8% | 38 | 4.0 | 10% | 2026-10-28-1-ai-hustles |
 | ✓ | What happens when you unsave a post on Instagram | base | question | 7:30pm | 9 | 32 | 17 | 15 | - | 3.1% | 31 | 7.1 | 23% | 2026-12-07-3-unsave-gone |
 | ✓ | How to find motivation reels you saved | base | story | 7:30pm | 4 | 31 | 18 | 13 | - | 0.0% | 32 | 1.8 | 6% | 2026-12-12-3-alarm-at-5 |
 |  | Does Instagram tell someone when you save their reel | base | question | 7:30pm | 2 | 26 | 10 | 16 | - | 0.0% | 30 | 2.0 | 7% | 2026-12-14-3-can-she-see |
 | ✓ | How to back up your Instagram saved reels | base | bold-claim | 7:30pm | 21 | 23 | 7 | 16 | - | 17.4% | 31 | 5.8 | 19% | 2026-11-25-3-download-them |
-| ✓ | How to sort saved reels by topic | exp-before-after | bold-claim | 3am | 8 | 20 | 3 | 17 | - | 10.0% | 32 | 5.7 | 18% | 2026-12-08-1-156-one-tap |
-| ✓ | Signs your saved tab is out of control | exp-signs | countdown | 7am | 9 | 19 | 19 | 0 | - | 5.3% | 30 | 1.8 | 6% | 2026-12-07-2-three-signs |
-| ✓ | Boring businesses that actually pay | base |  | 7am | 48 | 18 | 10 | 8 | - | 22.2% | 41 | 2.0 | 5% | 2026-10-30-1-boring-business |
+| ✓ | How to sort saved reels by topic | exp-before-after | bold-claim | 3am | 9 | 21 | 3 | 18 | - | 9.5% | 32 | 5.7 | 18% | 2026-12-08-1-156-one-tap |
+| ✓ | Signs your saved tab is out of control | exp-signs | countdown | 7am | 10 | 19 | 19 | 0 | - | 5.3% | 30 | 1.8 | 6% | 2026-12-07-2-three-signs |
+| ✓ | Boring businesses that actually pay | base |  | 7am | 49 | 18 | 10 | 8 | - | 22.2% | 41 | 2.0 | 5% | 2026-10-30-1-boring-business |
 | ✓ | Stop paying for free stuff | base |  | 7:30pm | 49 | 16 | 9 | 7 | - | 25.0% | 36 | 1.3 | 4% | 2026-10-29-1-free-tools |
-| ✓ | How to find learning reels you saved | base | question | 7am | 8 | 16 | 4 | 12 | - | 12.5% | 30 | 6.8 | 22% | 2026-12-08-2-learn-by-january |
+| ✓ | How to find learning reels you saved | base | question | 7am | 9 | 16 | 4 | 12 | - | 12.5% | 30 | 6.8 | 22% | 2026-12-08-2-learn-by-january |
 | ✓ | How to find a leg day workout you saved | base | story | 7:30pm | 6 | 16 | 16 | 0 | - | 0.0% | 32 | 4.5 | 14% | 2026-12-10-3-leg-day-615 |
-| ✓ | Where do saved reels go on Instagram | funny-ad | bold-claim | 7am | 22 | 13 | 2 | 11 | - | 23.1% | 31 | 2.2 | 7% | 2026-11-24-2-sorty-broke |
+| ✓ | Where do saved reels go on Instagram | funny-ad | bold-claim | 7am | 23 | 13 | 2 | 11 | - | 23.1% | 31 | 2.2 | 7% | 2026-11-24-2-sorty-broke |
+|  | What happens when you sort 156 saved reels | base | bold-claim | 7:30pm | 0 | 11 | 10 | 1 | - | 0.0% | 31 | 2.3 | 7% | 2026-12-16-3-sortys-shift |
 |  | How to check a side hustle reel before you try it | base | stakes | 7:30pm | 1 | 10 | 10 | 0 | - | 0.0% | 31 | 1.6 | 5% | 2026-12-15-3-guide-never-came |
-| ✓ | Where is that recipe reel I saved | base | stakes | 3am | 9 | 8 | 8 | 0 | - | 12.5% | 32 | 2.4 | 8% | 2026-12-07-1-dinner-at-7 |
+| ✓ | Where is that recipe reel I saved | base | stakes | 3am | 10 | 8 | 8 | 0 | - | 12.5% | 32 | 2.4 | 8% | 2026-12-07-1-dinner-at-7 |
 | ✓ | Where did I save that gift idea | base | stakes | 7:30pm | 7 | 7 | 7 | 0 | - | 0.0% | 31 | 2.1 | 7% | 2026-12-09-3-party-saturday |
 | ✓ | How to find money tips you saved | base | story | 7:30pm | 8 | 6 | 5 | 1 | - | 0.0% | 32 | 14.9 | 47% | 2026-12-08-3-shops-shut-at-9 |
 | ✓ | How to sort side hustle reels you saved | base | question | 7:30pm | 5 | 4 | 4 | 0 | - | 0.0% | 31 | 2.2 | 7% | 2026-12-11-3-side-hustle-january |
-|  | What happens when you sort 156 saved reels | base | bold-claim | 7:30pm | 0 | 0 | 0 | 0 | - | 0.0% | 31 | 0.0 | - | 2026-12-16-3-sortys-shift |

@@ -1,4 +1,4 @@
-# Niche account performance (updated Wed 16 Dec 2026 19:55 Perth)
+# Niche account performance (updated Thu 17 Dec 2026 14:32 Perth)
 
 Views and engagement summed across Instagram, TikTok and YouTube. Engagement = likes + comments + shares + saves. ✓ = 3+ days old.
 
