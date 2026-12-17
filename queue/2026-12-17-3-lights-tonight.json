@@ -2,7 +2,7 @@
   "id": "2026-12-17-3-lights-tonight",
   "post_at": "2026-12-17T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-12-13T15:08:55+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -123,5 +123,14 @@
   },
   "ig_caption": "Watched the Christmas lights reel. Didn't save it. Lights go up tonight.\n\nFind it: profile, menu, Your activity, Watch history. Sort by date or filter by account.\n\nThen check it before you buy anything. Not sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up.\n\n#christmaslights #instagramtips #watchhistory #savedreels #savesort",
   "cover_offset_ms": 2932,
-  "duration": 30.365
+  "duration": 30.365,
+  "posted_at": "2026-12-17T11:26:24+00:00",
+  "media_id": "18646998598059440",
+  "permalink": "https://www.instagram.com/reel/DhDES0LhdEb/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "-s0W8EYtuM4",
+    "url": "https://youtube.com/shorts/-s0W8EYtuM4",
+    "posted_at": "2026-12-17T11:26:28+00:00"
+  }
 }
