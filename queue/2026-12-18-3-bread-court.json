@@ -2,7 +2,7 @@
   "id": "2026-12-18-3-bread-court",
   "post_at": "2026-12-18T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-12-13T15:08:55+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -122,5 +122,14 @@
   },
   "ig_caption": "Brunch Sunday. The group chat says your saved bread reel is fake.\n\nSorty's verdict: Watch it. The steps are in the video, not the caption. 65 of 156 saves in our sample report were Watch it.\n\nNot sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#bread #recipereels #groupchat #savedreels #savesort",
   "cover_offset_ms": 3118,
-  "duration": 30.916
+  "duration": 30.916,
+  "posted_at": "2026-12-18T11:26:24+00:00",
+  "media_id": "17921896392540679",
+  "permalink": "https://www.instagram.com/reel/DhFpEqaQ5OR/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "l_HB0TgpxQY",
+    "url": "https://youtube.com/shorts/l_HB0TgpxQY",
+    "posted_at": "2026-12-18T11:26:27+00:00"
+  }
 }
