@@ -6,14 +6,14 @@ The Sunday content run reads this with `stats/summary.md` and updates it every w
 
 | Style | What it is | Model reels | Weekly slots |
 |---|---|---|---|
-| `base` | Owner's main format. The saved-reel problem first (with a number), SaveSort shown by scene 3, then useful info only as proof of what SaveSort found. Product-first (AGENT.md). | `2026-11-10-3-guess-useful`, `2026-10-31-1-guess-30`, `2026-11-10-2-export-saves`, `2026-11-08-3-junk-drawer`, `2026-11-01-2-find-that-reel`, `2026-11-16-2-study-tips`, `2026-11-19-3-before-2027`, `2026-11-25-1-who-sees-saves` (real question). Story shape: `2026-11-14-ep01-gym-bro`, `2026-11-14-ep02-10k-bet` | 7 (from 14 Dec): all stories at 19:30 (owner rule 8 Dec), each a different situation and scene order; 3 tagged `"test": "question-story"`, 4 with `"cta": "dm"`. Story models: `2026-12-03-3-gym-at-6` (shape only, don't copy its lines), `2026-11-29-2b-nice-rental`, Sorty Ep 1/2 |
+| `base` | Owner's main format. The saved-reel problem first (with a number), SaveSort shown by scene 3, then useful info only as proof of what SaveSort found. Product-first (AGENT.md). | `2026-11-10-3-guess-useful`, `2026-10-31-1-guess-30`, `2026-11-10-2-export-saves`, `2026-11-08-3-junk-drawer`, `2026-11-01-2-find-that-reel`, `2026-11-16-2-study-tips`, `2026-11-19-3-before-2027`, `2026-11-25-1-who-sees-saves` (real question). Story shape: `2026-11-14-ep01-gym-bro`, `2026-11-14-ep02-10k-bet` | 7 (21–27 Dec): all stories at 19:30 (owner rule 8 Dec), each a different situation and scene order; 4 tagged `"test": "moment"`, 3 `"test": "question-story"`, 2 `"test": "other-person"` (a reel may carry two), 4 with `"cta": "dm"`. Story models: `2026-12-13-3-12-days-one-pile` (shared moment + small plan + one real number), `2026-12-18-3-bread-court` (early), `2026-11-29-2b-nice-rental`, Sorty Ep 1/2. Shape only, never copy lines |
 | `funny-ad` | Funny product ad. Sorty, one running joke, quick walkthrough of the sorter, strong end card. | `2026-11-13-2-mate-40-reels`, `2026-11-09-2-lost-and-found`, `2026-10-29-3-rip-saved-tab` | 0 (paused 12 Dec: owner rule 8 Dec allows only story reels. A funny story still counts as `base`. Before that: cut 4 weeks running as worst regular style, median 120 views vs base 158) |
 
 ## Experiments
 
 Each week runs 3 experiment reels (1 to 3 new styles). Name them `exp-<short-name>`. Record each one here: start week, idea, result.
 
-**From 14 Dec (owner rule, 1 story a day): no separate experiment styles.** Tests run inside the 7 stories as `"test"` tags (see `content/lessons.md`): `question-story` (3 reels), plus the `dm` call to action (4 reels).
+**From 14 Dec (owner rule, 1 story a day): no separate experiment styles.** Tests run inside the 7 stories as `"test"` tags (see `content/lessons.md`). 21–27 Dec: `moment` (4, new), `question-story` (3, 2nd week), `other-person` (2, new), plus the `dm` call to action (4, 2nd week).
 
 | Style | Started | Idea | Status | Result |
 |---|---|---|---|---|
@@ -22,14 +22,24 @@ Each week runs 3 experiment reels (1 to 3 new styles). Name them `exp-<short-nam
 
 All must now be stories (owner rule 8 Dec). Ideas that fit:
 - `question-story`: the story's open question is a real Instagram question, answered by the end (testing from 14 Dec).
+- `moment`: opens on a date or event nearly everyone shares this week (testing from 21 Dec, after `12-days-one-pile`).
+- `other-person`: a friend, group chat or family member doubts you; SaveSort settles it (testing from 21 Dec, after `bread-court`).
 - Named everyday character vs "you": same story shape, compare IG avg watch.
-- Sorty as the character (like the episodes) in a 30 s engine reel.
+- Sorty as the character in a 30 s engine reel: tried once (`sortys-shift` 16 Dec, IG 10 / 2.3 s, read out the whole report). Only retry with a real story, not a numbers list.
 
 Older ideas (template formats, on hold):
 
 - `exp-challenge`: "I did one saved reel a day for a week" style, only with real, checkable results.
 - `exp-question`: asks viewers one question to comment ("How many saves do you have?").
 - `exp-stitch`: reacts to a common type of reel (paraphrased, no real creator named).
+
+## Style results (19 Dec 2026)
+
+- **TikTok still off** (since 6 Dec, Upload-Post payment). IG and YouTube only.
+- `base` (all stories): 5 judged (12–16 Dec). IG median 12 views (was 8), IG avg watch median 2.0 s (was ~3 s). 0 shares, 0 follows. Best: `12-days-one-pile` IG 42 / 6.7 s (Christmas countdown + one real number). Worst holds: `guide-never-came` 1.4 s (comment-GUIDE, side hustle), `alarm-at-5` 1.8 s (copy of `gym-at-6`, made-up twist), `can-she-see` 2.0 s. Early: `bread-court` IG 32 / 4.5 s in under a day, `lights-tonight` 5.6 s on IG 5.
+- Tests: `question-story` 2 posted (2.0 s judged, 5.6 s early): no answer yet. `dm` CTA 3 posted: 0 shares/follows; DMs unknown (owner to check).
+- Hook types (IG views / avg watch, judged): stakes 42 / 6.7 s and 12 / 1.4 s, story 18 / 1.8 s, question 10 / 2.0 s, bold-claim 10 / 2.3 s. Early: question 32 / 4.5 s, stakes 5 / 5.6 s.
+- `funny-ad` and experiment styles: none posted (owner story-only rule).
 
 ## Style results (12 Dec 2026)
 
