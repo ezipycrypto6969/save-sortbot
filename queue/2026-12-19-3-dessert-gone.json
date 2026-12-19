@@ -2,7 +2,7 @@
   "id": "2026-12-19-3-dessert-gone",
   "post_at": "2026-12-19T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-12-13T15:08:55+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -113,5 +113,14 @@
   },
   "ig_caption": "Dessert's due tomorrow. Your saved reel vanished.\n\nWhy? The creator deleted it, or the account went private. A save is just a pointer, so it goes too.\n\nSend a reel to Sorty and its verdict stays in your own private collection. Not sure about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked, and your move. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up.\n\n#christmasdessert #savedreels #instagramtips #christmasparty #savesort",
   "cover_offset_ms": 3296,
-  "duration": 30.102
+  "duration": 30.102,
+  "posted_at": "2026-12-19T11:26:34+00:00",
+  "media_id": "17950018869379218",
+  "permalink": "https://www.instagram.com/reel/DhIN2vjSKUq/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "1RW3LZT_-2k",
+    "url": "https://youtube.com/shorts/1RW3LZT_-2k",
+    "posted_at": "2026-12-19T11:26:36+00:00"
+  }
 }
