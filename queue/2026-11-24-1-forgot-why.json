@@ -211,12 +211,14 @@
       "likes": 6,
       "comments": 0,
       "shares": 0,
+      "saved": 0,
       "new_followers": 0,
+      "profile_views": 0,
       "avg_watch_s": 1.62,
       "full_watch_rate": 0
     },
     "total_views": 373,
     "total_engagement": 12,
-    "updated": "2026-12-18T05:51:01+00:00"
+    "updated": "2026-12-19T05:41:10+00:00"
   }
 }
