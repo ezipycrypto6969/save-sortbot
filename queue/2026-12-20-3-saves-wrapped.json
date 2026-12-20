@@ -2,7 +2,7 @@
   "id": "2026-12-20-3-saves-wrapped",
   "post_at": "2026-12-20T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "checked_at": "2026-12-13T15:08:55+08:00",
   "voice": "am_onyx*0.55+am_puck*0.45",
@@ -120,5 +120,14 @@
     "rounds": 2
   },
   "cover_offset_ms": 3117,
-  "duration": 30.87
+  "duration": 30.87,
+  "posted_at": "2026-12-20T11:26:42+00:00",
+  "media_id": "18018741878764085",
+  "permalink": "https://www.instagram.com/reel/DhKytBMNpus/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "g7Q5LQ3mZV8",
+    "url": "https://youtube.com/shorts/g7Q5LQ3mZV8",
+    "posted_at": "2026-12-20T11:26:44+00:00"
+  }
 }
