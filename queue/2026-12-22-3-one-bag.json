@@ -3,7 +3,7 @@
   "post_at": "2026-12-22T19:30:00+08:00",
   "format": "story",
   "status": "queued",
-  "check": "pending",
+  "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
   "speed": 1.22,
@@ -117,5 +117,6 @@
     "rounds": 2
   },
   "cover_offset_ms": 2741,
-  "duration": 30.419
+  "duration": 30.419,
+  "checked_at": "2026-12-20T15:30:00+08:00"
 }

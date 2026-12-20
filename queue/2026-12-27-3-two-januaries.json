@@ -2,8 +2,8 @@
   "id": "2026-12-27-3-two-januaries",
   "post_at": "2026-12-27T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
-  "check": "pending",
+  "status": "held",
+  "check": "failed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
   "speed": 1.22,
@@ -121,5 +121,9 @@
     "rounds": 3
   },
   "cover_offset_ms": 3610,
-  "duration": 33.445
+  "duration": 33.445,
+  "checked_at": "2026-12-20T15:30:00+08:00",
+  "hold_reasons": [
+    "Scene 8 vo ('Ask Instagram for your file today. By Friday, your whole plan's ready.') promises the export arrives within 5 days. Meta says a data export can take up to 30 days (cited in https://redact.dev/blog/instagram-data-file-download and https://pirg.org/resources/how-to-request-and-download-instagram-data/); small exports are often faster but there is no guarantee, so 'by Friday' can't be promised."
+  ]
 }

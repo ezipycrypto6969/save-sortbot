@@ -2,8 +2,8 @@
   "id": "2026-12-25-3-new-runners",
   "post_at": "2026-12-25T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
-  "check": "pending",
+  "status": "held",
+  "check": "failed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
   "speed": 1.22,
@@ -123,5 +123,9 @@
     "rounds": 3
   },
   "cover_offset_ms": 3642,
-  "duration": 31.271
+  "duration": 31.271,
+  "checked_at": "2026-12-20T15:30:00+08:00",
+  "hold_reasons": [
+    "Scene 3 vo ('The 5K reel is in Health and lifestyle') and yt_description ('How to find a running plan you saved on Instagram: sort your saves by topic and check Health & lifestyle'): false claim about how SaveSort sorts. The live sorter's Health & lifestyle rule (site/public/app.js TOPICS) matches health, sleep, gym, fitness, nutrition etc. but not 'run', 'running' or '5K'; the reel's own caption 'First 5K: walk-run, week 1' and typical captions like 'Couch to 5K running plan' land in Everything else, so viewers are sent to the wrong pile (same issue as the held 2026-12-09-1-guests-saturday)."
+  ]
 }
