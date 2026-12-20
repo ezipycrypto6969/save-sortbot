@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-24-3-pavlova",
+  "post_at": "2026-12-24T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "One save saves the day",
+  "cta": "dm",
+  "niche": "kitchen",
+  "test": [
+    "moment",
+    "other-person"
+  ],
+  "hook_type": "stakes",
+  "hook_formula": "The Deadline",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "CHRISTMAS EVE. NO RECIPE?"
+  },
+  "yt_title": "How to find Christmas recipe reels you saved",
+  "caption": "Christmas Eve. Your pavlova reel has no recipe. Mum's not impressed.\n\nSorty's verdict: Watch it. No steps in the caption, so you watch the video. 65 of 156 saves in our sample report were Watch it.\n\nRecipe or vibes? DM the reel to @savesortai. Sorty replies with a verdict. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#pavlova #christmasdessert #recipereels #savedreels #savesort",
+  "ig_caption": "Christmas Eve. Your pavlova reel has no recipe. Mum's not impressed.\n\nSorty's verdict: Watch it. No steps in the caption, so you watch the video. 65 of 156 saves in our sample report were Watch it.\n\nRecipe or vibes? DM the reel to @savesortai. Sorty replies with a verdict. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#pavlova #christmasdessert #recipereels #savedreels #savesort",
+  "yt_description": "How to find Christmas recipe reels you saved, and why some have no steps in the caption.\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #pavlova #christmasdessert #recipereels",
+  "tiktok_caption": "Christmas Eve. Your pavlova reel has no recipe. Mum's not impressed.\n\nSorty's verdict: Watch it. No steps in the caption, so you watch the video.\n\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nTeam Mum or team you?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#pavlova #christmasdessert #recipereels #savedreels #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Christmas Eve.\n*No recipe?*",
+      "vo": "Christmas Eve. Your pavlova reel has no recipe.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Mum:\n*\"That's not a recipe.\"*",
+      "vo": "Mum reads the caption. Just emojis. She says: that's not a recipe.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "THE SAVED PILE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "suspicious"
+      },
+      "vo": "You find it in your sorted saves. Mum crosses her arms.",
+      "min": 4.2
+    },
+    {
+      "type": "react",
+      "quote": "Easy Christmas pavlova",
+      "label": "MUM'S EVIDENCE",
+      "mood": "suspicious",
+      "verdict": "WATCH IT",
+      "verdictColor": "gate",
+      "vo": "You DM it to Sorty. No steps in the caption. Watch it.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "No steps.\n*Just vibes.*",
+      "vo": "Just vibes and a voiceover. Mum's smug. Sorty's smugger.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "Watch it\n*once. Properly.*",
+      "vo": "So you both watch it once. Properly. Mum takes notes.",
+      "bg": "ink"
+    },
+    {
+      "type": "stat",
+      "value": 65,
+      "label": "Watch it, of 156",
+      "color": "warn",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "Our sample report: 65 of 156 were Watch it.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Pavlova:\n*standing.*",
+      "vo": "Midnight. The pavlova stands. Mum says nothing. That's a win.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "Recipe or vibes?\n*DM the reel.*",
+      "vo": "Recipe or vibes? DM the reel to @savesortai.",
+      "mood": "happy"
+    },
+    {
+      "type": "end",
+      "line": "Christmas Eve.\n*DM @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  },
+  "cover_offset_ms": 3578,
+  "duration": 32.373
+}

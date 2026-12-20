@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-25-3-new-runners",
+  "post_at": "2026-12-25T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "One save saves the day",
+  "cta": "dm",
+  "niche": "gym",
+  "test": "moment",
+  "hook_type": "stakes",
+  "hook_formula": "The Deadline",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "CHRISTMAS DAY. 5K PLAN."
+  },
+  "yt_title": "How to find a running plan you saved on Instagram",
+  "caption": "Christmas Day. 3 PM. Everyone's asleep. Your saved 5K plan, finally.\n\nSorty's verdict: Do it. Week 1 is right there in the caption.\n\nGot a save you keep meaning to start? DM the reel to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#couchto5k #christmasday #running #savedreels #savesort",
+  "ig_caption": "Christmas Day. 3 PM. Everyone's asleep. Your saved 5K plan, finally.\n\nSorty's verdict: Do it. Week 1 is right there in the caption.\n\nGot a save you keep meaning to start? DM the reel to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#couchto5k #christmasday #running #savedreels #savesort",
+  "yt_description": "How to find a running plan you saved on Instagram: sort your saves by topic and check Health & lifestyle.\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #couchto5k #running #savedreels",
+  "tiktok_caption": "Christmas Day. 3 PM. Everyone's asleep. Your saved 5K plan, finally.\n\nSorty's verdict: Do it. Week 1 is right there in the caption.\n\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nWhat did you save months ago and never start?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#couchto5k #christmasday #running #savedreels #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Christmas Day.\n*Your 5K save.*",
+      "vo": "Christmas Day. Your saved 5K plan. Today.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "3 PM.\n*Everyone's asleep.*",
+      "vo": "3 PM. Everyone's asleep. New runners, still in the box.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "HEALTH & LIFESTYLE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LIFE.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 904.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "The 5K reel is in Health and lifestyle. Saved back in March.",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Saved: *March.*\nOpened: *never.*",
+      "vo": "Saved in March. Opened never. A classic.",
+      "bg": "ink"
+    },
+    {
+      "type": "react",
+      "quote": "First 5K: walk-run, week 1",
+      "label": "THE MARCH SAVE",
+      "mood": "happy",
+      "verdict": "DO IT",
+      "verdictColor": "go",
+      "vo": "From the couch, you DM Sorty. Week 1's in the caption: Do it.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "Pre-workout?\n*A sugar packet.*",
+      "vo": "Sorty's warming up too. Pre-workout: one sugar packet. He's ready.",
+      "mood": "smug"
+    },
+    {
+      "type": "title",
+      "text": "4 PM.\n*Out the door.*",
+      "vo": "4 PM. Shoes laced. Out the door. Week 1, day 1.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "title",
+      "text": "Day 1:\n*done.*",
+      "vo": "Everyone wakes up. You're back, red-faced. Day 1, done.",
+      "bg": "paper"
+    },
+    {
+      "type": "talk",
+      "text": "Saved one too?\n*DM the reel.*",
+      "vo": "Saved one too? DM the reel to @savesortai. Get your verdict.",
+      "mood": "happy"
+    },
+    {
+      "type": "end",
+      "line": "Christmas Day.\n*DM @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  },
+  "cover_offset_ms": 3642,
+  "duration": 31.271
+}

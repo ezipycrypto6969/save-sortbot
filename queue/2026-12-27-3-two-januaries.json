@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-27-3-two-januaries",
+  "post_at": "2026-12-27T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "One save saves the day",
+  "cta": "link",
+  "niche": "general",
+  "test": [
+    "moment",
+    "question-story"
+  ],
+  "hook_type": "stakes",
+  "hook_formula": "The Deadline",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "RESOLUTIONS START FRIDAY"
+  },
+  "yt_title": "How to get a list of everything you saved on Instagram",
+  "caption": "Resolutions start Friday. Your plan's in your saves.\n\nCan you get all your saves in one file? Yes: use Download your information on Instagram and tick Saved. Instagram emails you when it's ready.\n\n30 of 156 saves in our sample report were Do it. One a week covers most of 2027.\n\nAsk Instagram for your file today, sort it free. Link in bio.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#newyearsresolution #learnsomethingnew #savedreels #instagramtips #savesort",
+  "yt_description": "How to get a list of everything you saved on Instagram: use Download your information and tick Saved.\nThen sort it by topic, free in your browser: savesortai.com\n\n#Shorts #newyearsresolution #savedreels #instagramtips",
+  "tiktok_caption": "Resolutions start Friday. Your plan's in your saves.\n\nCan you get all your saves in one file? Yes: use Download your information and tick Saved.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nWhat's your 2027 resolution?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#newyearsresolution #learnsomethingnew #savedreels #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Resolutions start\n*Friday.*",
+      "vo": "Resolutions start Friday. Your plan's in your saves.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Every save,\n*one file?*",
+      "vo": "Priya's learning something new. Can she get every save in one file?",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "LEARNING",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-LEARN.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 640.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Yes. Download your information, tick Saved, sort it. One tap: Learning.",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Priya A: *asks today.*\nPriya B: *doesn't.*",
+      "vo": "Two Januaries. Priya A asks for her file today. Priya B doesn't.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Priya B:\n*\"Starting Monday.\"*",
+      "vo": "Priya B, still scrolling in March. Starting Monday. Every Monday.",
+      "mood": "sad"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156 (our sample)",
+      "color": "go",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "30 Do it, of 156. One a week: most of 2027.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Priya A:\n*lesson 1, done.*",
+      "vo": "January 4. Priya A finishes lesson 1. Priya B saves another one.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "Ask for it\n*today.*",
+      "vo": "Ask Instagram for your file today. By Friday, your whole plan's ready.",
+      "mood": "happy"
+    },
+    {
+      "type": "end",
+      "line": "Resolutions Friday.\n*Be Priya A.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Resolutions start Friday. Be Priya A. Sort free at savesortai.com."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  },
+  "cover_offset_ms": 3610,
+  "duration": 33.445
+}

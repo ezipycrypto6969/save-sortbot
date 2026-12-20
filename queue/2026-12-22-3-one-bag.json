@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-22-3-one-bag",
+  "post_at": "2026-12-22T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "One save saves the day",
+  "cta": "dm",
+  "niche": "travel",
+  "test": "other-person",
+  "hook_type": "question",
+  "hook_formula": "Head To Head",
+  "hook_score": 84.4,
+  "fx": {
+    "hook": "PACKING TRICK. FAKE?"
+  },
+  "yt_title": "How to check if a saved reel is real",
+  "caption": "Packing trick. Your brother says it's fake.\n\nSorty's verdict: Do it. The steps are right there in the caption. Only 30 of 156 saves in our sample report were Do it.\n\nFamily debate about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#packingtips #christmastravel #savedreels #instagramtips #savesort",
+  "ig_caption": "Packing trick. Your brother says it's fake.\n\nSorty's verdict: Do it. The steps are right there in the caption. Only 30 of 156 saves in our sample report were Do it.\n\nFamily debate about a reel? DM it to @savesortai. Sorty replies with Do it, Watch it, Skip it or Locked. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#packingtips #christmastravel #savedreels #instagramtips #savesort",
+  "yt_description": "How to check if a saved reel is real: are the steps in the caption?\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #packingtips #christmastravel #savedreels",
+  "tiktok_caption": "Packing trick. Your brother says it's fake.\n\nSorty's verdict: Do it. The steps are in the caption.\n\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nWhose side are you on?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#packingtips #christmastravel #savedreels #instagramtips #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Packing trick.\n*He says fake.*",
+      "vo": "Packing trick. Your brother says fake.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Brother:\n*\"Total cap.\"*",
+      "vo": "Trip's tomorrow. Your brother says the rolled clothes trick is cap.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "ROUND 1",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "smug"
+      },
+      "vo": "Round 1: you find it in your sorted saves. He shrugs.",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Round 2:\n*he sits on it.*",
+      "vo": "Round 2: he sits on his bag. It zips. He bows.",
+      "bg": "ink"
+    },
+    {
+      "type": "react",
+      "quote": "Roll it, don't fold it: 5 days, 1 bag",
+      "label": "THE PACKING REEL",
+      "mood": "suspicious",
+      "verdict": "DO IT",
+      "verdictColor": "go",
+      "vo": "Round 3: you DM it to Sorty. Steps in the caption. Do it.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "Actually real.\n*Rare.*",
+      "vo": "Okay. This one's actually real. Rare.",
+      "mood": "happy"
+    },
+    {
+      "type": "stat",
+      "value": 30,
+      "label": "Do it, of 156",
+      "color": "go",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "Our sample report: only 30 of 156 were Do it.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Rolled.\n*Zipped.*",
+      "vo": "Rolled, not folded. Your bag zips too. Brother goes quiet.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "Family debate?\n*DM the reel.*",
+      "vo": "Family debate? DM the reel to @savesortai. Sorty settles it.",
+      "mood": "happy"
+    },
+    {
+      "type": "end",
+      "line": "Packing trick?\n*DM @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 2741,
+  "duration": 30.419
+}

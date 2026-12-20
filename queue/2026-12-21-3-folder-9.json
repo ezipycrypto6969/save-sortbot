@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-21-3-folder-9",
+  "post_at": "2026-12-21T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "One save saves the day",
+  "cta": "link",
+  "niche": "home",
+  "test": "question-story",
+  "hook_type": "stakes",
+  "hook_formula": "The Callout",
+  "hook_score": 100.0,
+  "fx": {
+    "hook": "FOLDER 9. STILL LOST."
+  },
+  "yt_title": "Can you put Instagram saved reels in folders",
+  "caption": "Folder 9. Your gift idea's still lost.\n\nCan saved reels go in folders? Yes: Instagram calls them Collections. But you make every folder and file every save yourself.\n\nOr ask Instagram for your saves file today and sort the whole pile by topic, free. Link in bio.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#savedreels #instagramtips #christmasgifts #giftlist #savesort",
+  "yt_description": "Can you put Instagram saved reels in folders? Yes, Collections, but you build and fill each one yourself.\nOr sort every save by topic at once, free in your browser: savesortai.com\n\n#Shorts #savedreels #instagramtips #christmasgifts",
+  "tiktok_caption": "Folder 9. Your gift idea's still lost.\n\nCan saved reels go in folders? Yes, Collections. But you file every save yourself.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nHow many folders are you on?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#savedreels #instagramtips #christmasgifts #giftlist #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Folder 9.\n*Still lost.*",
+      "vo": "Folder 9. Your gift idea's still lost.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Gifts. Gifts 2.\n*Christmas stuff 2.*",
+      "vo": "4 days to Christmas. Jess's Collections: Gifts. Gifts 2. Christmas stuff 2.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "EVERYTHING ELSE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-OTHER.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 376.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Or drop the whole pile into SaveSort. Gift ideas? Everything else.",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Folders?\n*You build each.*",
+      "vo": "Can saves go in folders? Yes, Collections. But you build every one.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "You file them.\n*One by one.*",
+      "vo": "And you file every save yourself. One by one. Forever.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "talk",
+      "text": "Folder 9?\n*Abandoned.*",
+      "vo": "Folder 9 isn't a system. You didn't save it. You abandoned it.",
+      "mood": "smug"
+    },
+    {
+      "type": "stat",
+      "value": 156,
+      "label": "saves, sorted by topic",
+      "color": "go",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "Our sample report: 156 saves, sorted by topic at once.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Gift list:\n*found. Written.*",
+      "vo": "Jess taps Everything else. Gift idea found. List on the fridge.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "File today.\n*Find it in one tap.*",
+      "vo": "Ask Instagram for your file today. Find any save in one tap.",
+      "mood": "happy"
+    },
+    {
+      "type": "end",
+      "line": "Skip folder 9.\n*Sort free.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Sort your saves free at savesortai.com."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 3
+  },
+  "cover_offset_ms": 3080,
+  "duration": 33.689
+}

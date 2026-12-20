@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-23-3-cookie-recipe",
+  "post_at": "2026-12-23T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "One save saves the day",
+  "cta": "link",
+  "niche": "home",
+  "test": "question-story",
+  "hook_type": "question",
+  "hook_formula": "The Verbatim Question",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "WHERE'D THE RECIPE GO?"
+  },
+  "yt_title": "Where do saved reels go on Instagram",
+  "caption": "Your saved cookie recipe. Where did it go?\n\nSaved reels live at Profile, menu, Saved. One long grid.\n\nAsk Instagram for your saves file today and sort it by topic, free. Recipes land in Everything else. Link in bio.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#christmascookies #savedreels #instagramtips #recipereels #savesort",
+  "yt_description": "Where do saved reels go on Instagram? Profile, menu, Saved: one long grid.\nSort them by topic instead, free in your browser: savesortai.com\n\n#Shorts #savedreels #christmascookies #instagramtips",
+  "tiktok_caption": "Your saved cookie recipe. Where did it go?\n\nSaved reels live at Profile, menu, Saved. One long grid.\n\nHow to organise your Instagram saved reels, free at savesortai.com.\n\nWhat's the one save you can never find?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#christmascookies #savedreels #instagramtips #recipereels #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Cookie recipe.\n*Where'd it go?*",
+      "vo": "Your saved cookie recipe. Where did it go?",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Profile. Menu.\n*Saved.*",
+      "vo": "Christmas Eve's tomorrow. Sam scrolls Profile, menu, Saved. 2 years deep.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "SORTED BY TOPIC",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-OTHER.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 376.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "happy"
+      },
+      "vo": "Sam asked Instagram for her saves file last week. Sorted by topic.",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Scroll 2 years?\n*Or one topic?*",
+      "vo": "Scroll 2 years of saves, or check one topic? Easy pick.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "Let's see\n*the damage.*",
+      "vo": "Okay. Let's see the damage. Smoothies. Pasta. A candle someone swore by.",
+      "mood": "suspicious"
+    },
+    {
+      "type": "stat",
+      "value": 48,
+      "label": "Everything else, of 156",
+      "color": "warn",
+      "mascot": {
+        "pos": "tr",
+        "mood": "shocked"
+      },
+      "vo": "Our sample: 48 in Everything else. Not 156.",
+      "min": 3.6
+    },
+    {
+      "type": "talk",
+      "text": "Third scroll.\n*There it is.*",
+      "vo": "Sam checks Everything else. Third scroll. There it is.",
+      "mood": "shocked"
+    },
+    {
+      "type": "title",
+      "text": "Cookies:\n*in the oven.*",
+      "vo": "Found it. Cookies in the oven by 8 PM.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "File today.\n*Find it in one tap.*",
+      "vo": "Ask Instagram for your file today. Find any save in one tap.",
+      "mood": "happy"
+    },
+    {
+      "type": "end",
+      "line": "Where'd it go?\n*Sorted.*",
+      "pill": "savesortai.com",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Cookie recipe, found. Find yours free at savesortai.com."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 2984,
+  "duration": 32.316
+}

@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-26-3-two-dinners",
+  "post_at": "2026-12-26T19:30:00+08:00",
+  "format": "story",
+  "status": "queued",
+  "check": "pending",
+  "voice": "am_onyx*0.55+am_puck*0.45",
+  "pitch": 1.5,
+  "speed": 1.22,
+  "music": "sfx",
+  "style": "base",
+  "campaign": "One save saves the day",
+  "cta": "dm",
+  "niche": "kitchen",
+  "test": "moment",
+  "hook_type": "stakes",
+  "hook_formula": "Head To Head",
+  "hook_score": 80.8,
+  "fx": {
+    "hook": "BOXING DAY. TWO DINNERS."
+  },
+  "yt_title": "How to find leftover recipe reels you saved",
+  "caption": "Boxing Day. Your fridge. Two saved leftover dinners. Pick one.\n\nSorty's verdicts: the pie is Watch it (no steps in the caption). The fritters are Do it (every step is right there).\n\nTwo saves, one dinner? DM the reel to @savesortai. Sorty replies with a verdict. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#boxingday #leftovers #recipereels #savedreels #savesort",
+  "ig_caption": "Boxing Day. Your fridge. Two saved leftover dinners. Pick one.\n\nSorty's verdicts: the pie is Watch it (no steps in the caption). The fritters are Do it (every step is right there).\n\nTwo saves, one dinner? DM the reel to @savesortai. Sorty replies with a verdict. Free, nothing to unlock.\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#boxingday #leftovers #recipereels #savedreels #savesort",
+  "yt_description": "How to find leftover recipe reels you saved, and which ones actually have the steps.\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\n#Shorts #boxingday #leftovers #recipereels",
+  "tiktok_caption": "Boxing Day. Your fridge. Two saved leftover dinners. Pick one.\n\nSorty's verdicts: the pie is Watch it. The fritters are Do it.\n\nNot sure about a saved reel? Paste the link at savesortai.com and Sorty gives you a verdict. Free.\n\nPie or fritters?\n\nSorty's voice is AI. The story is made up; our sample report (156 saves) is real.\n\n#boxingday #leftovers #recipereels #savedreels #savesort",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Boxing Day.\n*Two dinners.*",
+      "vo": "Boxing Day. Your fridge. Two saved dinners.",
+      "bg": "paper",
+      "clean": true
+    },
+    {
+      "type": "talk",
+      "text": "Leftover ham.\n*6 PM.*",
+      "vo": "6 PM. Leftover ham. Two saved reels. One shot at dinner.",
+      "mood": "shocked"
+    },
+    {
+      "type": "screen",
+      "label": "EVERYTHING ELSE",
+      "segs": [
+        {
+          "shot": "topics.png",
+          "from": 0
+        },
+        {
+          "shot": "topics-OTHER.png",
+          "from": 0,
+          "t0": 0.35
+        }
+      ],
+      "taps": [
+        {
+          "at": 0.28,
+          "x": 390,
+          "y": 376.3
+        }
+      ],
+      "mascot": {
+        "pos": "pl",
+        "mood": "suspicious"
+      },
+      "vo": "Both are in Everything else. Fritters, or the pie?",
+      "min": 4.2
+    },
+    {
+      "type": "title",
+      "text": "Door 1: *fritters.*\nDoor 2: *pie.*",
+      "vo": "Door 1: ham fritters. Door 2: ham pie. Pick one. Now.",
+      "bg": "ink"
+    },
+    {
+      "type": "talk",
+      "text": "You picked\n*the pie.*",
+      "vo": "You picked the pie. Sorty: I don't judge. I sort. Then I judge.",
+      "mood": "smug"
+    },
+    {
+      "type": "react",
+      "quote": "Ham and cheese pie",
+      "label": "DOOR 2",
+      "mood": "sad",
+      "verdict": "WATCH IT",
+      "verdictColor": "gate",
+      "vo": "The pie: no steps in the caption. Just a sad lattice. Watch it.",
+      "min": 3.6
+    },
+    {
+      "type": "react",
+      "quote": "3-ingredient ham fritters",
+      "label": "DOOR 1",
+      "mood": "happy",
+      "verdict": "DO IT",
+      "verdictColor": "go",
+      "vo": "The fritters: every step in the caption. Do it.",
+      "min": 3.6
+    },
+    {
+      "type": "title",
+      "text": "Fritters.\n*Done by 7.*",
+      "vo": "Door 1 it is. Fritters on the table by 7.",
+      "bg": "cobalt",
+      "payoff": true
+    },
+    {
+      "type": "talk",
+      "text": "Two saves?\n*DM the reel.*",
+      "vo": "Two saves, one dinner? DM the reel to @savesortai. Get the verdict.",
+      "mood": "happy"
+    },
+    {
+      "type": "end",
+      "line": "Boxing Day.\n*DM @savesortai*",
+      "pill": "@savesortai",
+      "mascot": {
+        "pos": "tr",
+        "mood": "happy"
+      },
+      "vo": "Free. Nothing to unlock. DM the reel to @savesortai."
+    }
+  ],
+  "review": {
+    "avg": 8.0,
+    "rounds": 2
+  },
+  "cover_offset_ms": 3068,
+  "duration": 32.281
+}
