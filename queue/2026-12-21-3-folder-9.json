@@ -2,7 +2,7 @@
   "id": "2026-12-21-3-folder-9",
   "post_at": "2026-12-21T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -125,5 +125,14 @@
   },
   "cover_offset_ms": 3080,
   "duration": 33.689,
-  "checked_at": "2026-12-20T15:30:00+08:00"
+  "checked_at": "2026-12-20T15:30:00+08:00",
+  "posted_at": "2026-12-21T11:27:17+00:00",
+  "media_id": "18138470395784332",
+  "permalink": "https://www.instagram.com/reel/DhNXjlRNNBV/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "MEr56taQH3Y",
+    "url": "https://youtube.com/shorts/MEr56taQH3Y",
+    "posted_at": "2026-12-21T11:27:19+00:00"
+  }
 }
