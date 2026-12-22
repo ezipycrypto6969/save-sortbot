@@ -139,6 +139,10 @@ async function handle(env, ctx, ev) {
   return reply(env, from, msg);
 }
 
+// Owner paused all SaveSort automation on 22 Dec 2026: the DM bot answers Meta's checks but sends no replies.
+// Set this back to false (and push) to switch the bot on again.
+const DM_BOT_PAUSED = true;
+
 export async function onIG({ request, env, ctx }) {
   const url = new URL(request.url);
   if (request.method === "GET") {
@@ -147,7 +151,7 @@ export async function onIG({ request, env, ctx }) {
   }
   const raw = await request.text();
   if (!await validSignature(env, raw, request.headers.get("x-hub-signature-256"))) return new Response("Bad signature", { status: 401 });
-  if (!env.IG_DM_TOKEN) return new Response("OK");  // not switched on yet
+  if (!env.IG_DM_TOKEN || DM_BOT_PAUSED) return new Response("OK");  // not switched on, or paused by the owner
   let body; try { body = JSON.parse(raw); } catch { return new Response("OK"); }
   const events = (body.entry || []).flatMap(e => e.messaging || []);
   // Answer Meta straight away (it retries slow webhooks) and do the work in the background.
