@@ -2,7 +2,7 @@
   "id": "2026-12-23-3-cookie-recipe",
   "post_at": "2026-12-23T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -125,5 +125,14 @@
   },
   "cover_offset_ms": 2984,
   "duration": 32.316,
-  "checked_at": "2026-12-20T15:30:00+08:00"
+  "checked_at": "2026-12-20T15:30:00+08:00",
+  "posted_at": "2026-12-23T11:26:46+00:00",
+  "media_id": "18005877777033793",
+  "permalink": "https://www.instagram.com/reel/DhShFYvh0a-/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "vcMZiVklSGw",
+    "url": "https://youtube.com/shorts/vcMZiVklSGw",
+    "posted_at": "2026-12-23T11:26:48+00:00"
+  }
 }
