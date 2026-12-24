@@ -2,7 +2,7 @@
   "id": "2026-12-24-3-pavlova",
   "post_at": "2026-12-24T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -121,5 +121,14 @@
   },
   "cover_offset_ms": 3578,
   "duration": 32.373,
-  "checked_at": "2026-12-20T15:30:00+08:00"
+  "checked_at": "2026-12-20T15:30:00+08:00",
+  "posted_at": "2026-12-24T11:26:31+00:00",
+  "media_id": "18103099826396414",
+  "permalink": "https://www.instagram.com/reel/DhVF2t5PMbJ/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "liiWOro2SJU",
+    "url": "https://youtube.com/shorts/liiWOro2SJU",
+    "posted_at": "2026-12-24T11:26:33+00:00"
+  }
 }
