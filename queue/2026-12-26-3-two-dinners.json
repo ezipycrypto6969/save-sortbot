@@ -2,7 +2,7 @@
   "id": "2026-12-26-3-two-dinners",
   "post_at": "2026-12-26T19:30:00+08:00",
   "format": "story",
-  "status": "queued",
+  "status": "posted",
   "check": "passed",
   "voice": "am_onyx*0.55+am_puck*0.45",
   "pitch": 1.5,
@@ -128,5 +128,14 @@
   },
   "cover_offset_ms": 3068,
   "duration": 32.281,
-  "checked_at": "2026-12-20T15:30:00+08:00"
+  "checked_at": "2026-12-20T15:30:00+08:00",
+  "posted_at": "2026-12-26T11:26:15+00:00",
+  "media_id": "18420363040095519",
+  "permalink": "https://www.instagram.com/reel/DhaPakDBqWp/",
+  "youtube": {
+    "status": "posted",
+    "video_id": "3Ryh9wwsagw",
+    "url": "https://youtube.com/shorts/3Ryh9wwsagw",
+    "posted_at": "2026-12-26T11:26:17+00:00"
+  }
 }
